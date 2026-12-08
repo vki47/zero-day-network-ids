@@ -1,0 +1,10 @@
+{
+  "held_out": "Reconnaissance",
+  "seed": 43,
+  "model": "Autoencoder",
+  "fit_seconds": 7.754293599980883,
+  "all_scoring_seconds": 0.055275099992286414,
+  "graph_build_seconds_both_versions": 0.540019600011874,
+  "selected_epoch": 29,
+  "parameters": 19901
+}

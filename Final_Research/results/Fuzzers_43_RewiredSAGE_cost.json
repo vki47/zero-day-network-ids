@@ -1,0 +1,10 @@
+{
+  "held_out": "Fuzzers",
+  "seed": 43,
+  "model": "RewiredSAGE",
+  "fit_seconds": 8.609746099973563,
+  "all_scoring_seconds": 0.11136780004017055,
+  "graph_build_seconds_both_versions": 0.5036357000353746,
+  "selected_epoch": 3,
+  "parameters": 19265
+}

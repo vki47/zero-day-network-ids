@@ -1,0 +1,10 @@
+{
+  "held_out": "Backdoor",
+  "seed": 7,
+  "model": "RewiredSAGE",
+  "fit_seconds": 8.94093929999508,
+  "all_scoring_seconds": 0.13099809997947887,
+  "graph_build_seconds_both_versions": 0.5586446999805048,
+  "selected_epoch": 26,
+  "parameters": 19265
+}

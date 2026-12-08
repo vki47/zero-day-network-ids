@@ -1,0 +1,54 @@
+{
+  "benign_fold_reuse": [
+    {
+      "model": "Autoencoder",
+      "seed": 7,
+      "folds": 8,
+      "identical_test_scores": true
+    },
+    {
+      "model": "Autoencoder",
+      "seed": 19,
+      "folds": 8,
+      "identical_test_scores": true
+    },
+    {
+      "model": "Autoencoder",
+      "seed": 43,
+      "folds": 8,
+      "identical_test_scores": true
+    },
+    {
+      "model": "IsolationForest",
+      "seed": 7,
+      "folds": 8,
+      "identical_test_scores": true
+    },
+    {
+      "model": "IsolationForest",
+      "seed": 19,
+      "folds": 8,
+      "identical_test_scores": true
+    },
+    {
+      "model": "IsolationForest",
+      "seed": 43,
+      "folds": 8,
+      "identical_test_scores": true
+    }
+  ],
+  "baseline_rows": 144,
+  "feature_ablation_rows": 56,
+  "context_rows": 168,
+  "rolling_rows": 384,
+  "elapsed_seconds_this_invocation": 26.172088623046875,
+  "python": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "protocol": "post-review exploratory diagnostics; original results preserved",
+  "limitations": [
+    "Primary neural fits use one dataset; separate tabular external tests are in external_metrics.csv",
+    "Oracle context removal uses true labels",
+    "Oracle rolling requires verified benign labels after each completed window",
+    "kNN repetitions and benign-only family folds are not independent fits"
+  ]
+}

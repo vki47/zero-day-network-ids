@@ -1,0 +1,3008 @@
+{
+  "10.1109/SP.2010.25": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          7
+        ]
+      ],
+      "date-time": "2026-12-07T22:33:37Z",
+      "timestamp": 1796682817797,
+      "version": "4.11.3"
+    },
+    "reference-count": 66,
+    "publisher": "IEEE",
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [],
+    "published-print": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "DOI": "10.1109/sp.2010.25",
+    "type": "proceedings-article",
+    "created": {
+      "date-parts": [
+        [
+          2010,
+          7,
+          20
+        ]
+      ],
+      "date-time": "2010-07-20T14:45:51Z",
+      "timestamp": 1279637151000
+    },
+    "page": "305-316",
+    "source": "Crossref",
+    "is-referenced-by-count": 1811,
+    "title": [
+      "Outside the Closed World: On Using Machine Learning for Network Intrusion Detection"
+    ],
+    "prefix": "10.1109",
+    "author": [
+      {
+        "given": "Robin",
+        "family": "Sommer",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Vern",
+        "family": "Paxson",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "263",
+    "reference": [
+      {
+        "key": "ref39",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/1247715.1247717"
+      },
+      {
+        "key": "ref38",
+        "article-title": "Spamscatter: Characterizing Internet Scam Hosting Infrastructure",
+        "author": "anderson",
+        "year": "2007",
+        "journal-title": "Proc Usenix Security Symposium"
+      },
+      {
+        "key": "ref33",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1145/285243.285256",
+        "article-title": "Data Networks As Cascades: Investigating the Multifractal Nature of Internet WAN Traffic",
+        "author": "feldmann",
+        "year": "1998",
+        "journal-title": "Proc ACM Sigcomm"
+      },
+      {
+        "key": "ref32",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/90.554723"
+      },
+      {
+        "key": "ref31",
+        "article-title": "Lawrence Berkeley National Laboratory",
+        "author": "mellander",
+        "year": "2009",
+        "journal-title": "via personal communication"
+      },
+      {
+        "key": "ref30",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/1330107.1330150"
+      },
+      {
+        "key": "ref37",
+        "article-title": "The Unreasonable Effectiveness of Data",
+        "author": "haley",
+        "year": "2009",
+        "journal-title": "IEEE Intelligent Systems"
+      },
+      {
+        "key": "ref36",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/1452520.1452527"
+      },
+      {
+        "key": "ref35",
+        "article-title": "YouTube Traffic Characterization: A View From the Edge",
+        "author": "gill",
+        "year": "2008",
+        "journal-title": "Proceedings of the ACM SIGCOMM Internet Measurement Conference"
+      },
+      {
+        "key": "ref34",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/S1389-1286(99)00112-7"
+      },
+      {
+        "key": "ref60",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/948143.948144"
+      },
+      {
+        "key": "ref62",
+        "article-title": "Detecting Targeted Attacks Using Shadow Honeypots",
+        "author": "anagnostakis",
+        "year": "2005",
+        "journal-title": "Proc Usenix Security Symposium"
+      },
+      {
+        "key": "ref61",
+        "article-title": "BotHunter: Detecting Malware Infection Through IDS-Driven Dialog Correlation",
+        "author": "gu",
+        "year": "2007",
+        "journal-title": "Proc Usenix Security Symposium"
+      },
+      {
+        "key": "ref63",
+        "author": "provos",
+        "year": "2007",
+        "journal-title": "Virtual Honeypots From Botnet Tracking to Intrusion Detection"
+      },
+      {
+        "key": "ref28",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1007/978-3-642-02918-9_10",
+        "article-title": "Browser Fingerprinting from Coarse Traffic Summaries: Techniques and Implications",
+        "author": "yen",
+        "year": "2009",
+        "journal-title": "Detection of Intrusions and Malware and Vulnerability Assessment"
+      },
+      {
+        "key": "ref64",
+        "article-title": "Securing Mediated Trace Access Using Black-box Permutation Analysis",
+        "author": "mittal",
+        "year": "2009",
+        "journal-title": "Proc ACM Workshop on Hot Topics in Networks"
+      },
+      {
+        "key": "ref27",
+        "article-title": "Language Identification of Encrypted VoIP traffic: Alejandra y Roberto or Alice and Bob?",
+        "author": "wright",
+        "year": "2007",
+        "journal-title": "Proc Usenix Security Symposium"
+      },
+      {
+        "key": "ref65",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/1028788.1028824"
+      },
+      {
+        "key": "ref66",
+        "author": "fraser",
+        "year": "1998",
+        "journal-title": "Neural Network Follies"
+      },
+      {
+        "key": "ref29",
+        "article-title": "Robust De-anonymization of Large Sparse Datasets",
+        "author": "narayanan",
+        "year": "2008",
+        "journal-title": "IEEE Symposium on Security and Privacy"
+      },
+      {
+        "key": "ref2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/1029618.1029625"
+      },
+      {
+        "key": "ref1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/SECPRI.1997.601332"
+      },
+      {
+        "key": "ref20",
+        "year": "0"
+      },
+      {
+        "key": "ref22",
+        "author": "duda",
+        "year": "2001",
+        "journal-title": "Pattern Classification"
+      },
+      {
+        "key": "ref21",
+        "author": "witten",
+        "year": "2005",
+        "journal-title": "Data Mining Practical Machine Learning Tools and Techniques"
+      },
+      {
+        "key": "ref24",
+        "year": "2006",
+        "journal-title": "Greg Linden Data Mining Seminar"
+      },
+      {
+        "key": "ref23",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1145/319709.319710",
+        "article-title": "The Base-Rate Fallacy and Its Implications for the Difficulty of Intrusion Detection",
+        "author": "axelsson",
+        "year": "1999",
+        "journal-title": "Proc ACM Conference on Computer and Communications Security"
+      },
+      {
+        "key": "ref26",
+        "author": "sommer",
+        "year": "2005",
+        "journal-title": "Viable Network Intrusion Detection in High-Performance Environments"
+      },
+      {
+        "key": "ref25",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/978-3-540-76336-9_3"
+      },
+      {
+        "key": "ref50",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/505231.505234"
+      },
+      {
+        "key": "ref51",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/1111322.1111330"
+      },
+      {
+        "key": "ref59",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/1128817.1128824"
+      },
+      {
+        "key": "ref58",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/1180405.1180414"
+      },
+      {
+        "key": "ref57",
+        "author": "ptacek",
+        "year": "1998",
+        "journal-title": "Insertion evasion and denial of service Eluding network intrusion detection"
+      },
+      {
+        "key": "ref56",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/SECPRI.2002.1004371"
+      },
+      {
+        "key": "ref55",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ACSAC.2007.31"
+      },
+      {
+        "key": "ref54",
+        "article-title": "Playing Devil's Advocate: Inferring Sensitive Information from Anonymized Network Traces",
+        "author": "coull",
+        "year": "2007",
+        "journal-title": "Proceedings of the Symposium on Network and Distributed System Security"
+      },
+      {
+        "key": "ref53",
+        "year": "0"
+      },
+      {
+        "key": "ref52",
+        "year": "0"
+      },
+      {
+        "key": "ref10",
+        "article-title": "The NIDES Statistical Component: Description and Justification",
+        "author": "javitz",
+        "year": "1993",
+        "journal-title": "SRI International"
+      },
+      {
+        "key": "ref11",
+        "article-title": "Information-Theoretic Measures for Anomaly Detection",
+        "author": "lee",
+        "year": "2001",
+        "journal-title": "Proc IEEE Symposium on Security and Privacy"
+      },
+      {
+        "key": "ref40",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/DAS.2008.59"
+      },
+      {
+        "key": "ref12",
+        "article-title": "HIDE: a Hierarchical Network Intrusion Detection System Using Statistical Preprocessing and Neural Network Classification",
+        "author": "zhang",
+        "year": "2001",
+        "journal-title": "Proc IEEE Workshop on Information Assurance and Security"
+      },
+      {
+        "key": "ref13",
+        "article-title": "Robust Anomaly Detection Using Support Vector Machines",
+        "author": "hu",
+        "year": "2003",
+        "journal-title": "Proc International Conference on Machine Learning"
+      },
+      {
+        "key": "ref14",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/CSAC.1999.816048"
+      },
+      {
+        "key": "ref15",
+        "author": "hofmeyr",
+        "year": "1999",
+        "journal-title": "An immunological model of distributed detection and its application to computer security"
+      },
+      {
+        "key": "ref16",
+        "author": "chandola",
+        "year": "2007",
+        "journal-title": "Anomaly Detection A Survey"
+      },
+      {
+        "key": "ref17",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1214/ss/1042727940",
+        "article-title": "Statistical Fraud Detection: A Review",
+        "volume": "17",
+        "author": "bolton",
+        "year": "2002",
+        "journal-title": "Statistical Science"
+      },
+      {
+        "key": "ref18",
+        "article-title": "Challenging the Anomaly Detection Paradigm: A Provocative Discussion",
+        "author": "gates",
+        "year": "2007",
+        "journal-title": "Proceedings New Security Paradigms Workshop"
+      },
+      {
+        "key": "ref19",
+        "year": "0"
+      },
+      {
+        "key": "ref4",
+        "article-title": "The Netfiix Prize",
+        "author": "bennett",
+        "year": "2007",
+        "journal-title": "Proc KDD Cup and Workshop"
+      },
+      {
+        "key": "ref3",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/MIC.2003.1167344"
+      },
+      {
+        "key": "ref6",
+        "article-title": "An Overview of the Tesseract OCR Engine",
+        "author": "smith",
+        "year": "2007",
+        "journal-title": "Proc International Conference on Document Analysis and Recognition"
+      },
+      {
+        "key": "ref5",
+        "author": "vincent",
+        "year": "2007",
+        "journal-title": "Google Book Search Document Understanding on a Massive Scale"
+      },
+      {
+        "key": "ref8",
+        "article-title": "A Plan for Spam",
+        "author": "graham",
+        "year": "2004",
+        "journal-title": "Hackers and Painters"
+      },
+      {
+        "key": "ref7",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1162/0891201042544884"
+      },
+      {
+        "key": "ref49",
+        "year": "0"
+      },
+      {
+        "key": "ref9",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TSE.1987.232894"
+      },
+      {
+        "key": "ref46",
+        "year": "0"
+      },
+      {
+        "key": "ref45",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.1007/978-3-540-45248-5_13",
+        "article-title": "An Analysis of the 1999 DARPA/Lincoln Laboratory Evaluation Data for Network Anomaly Detection",
+        "author": "mahoney",
+        "year": "2003",
+        "journal-title": "Proc Recent Advances in Intrusion Detection"
+      },
+      {
+        "key": "ref48",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/90.944338"
+      },
+      {
+        "key": "ref47",
+        "author": "arlitt",
+        "year": "2008",
+        "journal-title": "via personal communication"
+      },
+      {
+        "key": "ref42",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/S1389-1286(00)00139-0"
+      },
+      {
+        "key": "ref41",
+        "article-title": "Results of the 1998 DARPA Offline Intrusion Detection Evaluation",
+        "author": "lippmann",
+        "year": "1999",
+        "journal-title": "Proc Recent Advances in Intrusion Detection"
+      },
+      {
+        "key": "ref44",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/382912.382923"
+      },
+      {
+        "key": "ref43",
+        "year": "0"
+      }
+    ],
+    "event": {
+      "name": "2010 IEEE Symposium on Security and Privacy",
+      "location": "Oakland, CA, USA",
+      "start": {
+        "date-parts": [
+          [
+            2010,
+            5,
+            16
+          ]
+        ]
+      },
+      "end": {
+        "date-parts": [
+          [
+            2010,
+            5,
+            19
+          ]
+        ]
+      }
+    },
+    "container-title": [
+      "2010 IEEE Symposium on Security and Privacy"
+    ],
+    "original-title": [],
+    "link": [
+      {
+        "URL": "http://xplorestaging.ieee.org/ielx5/5504620/5504699/05504793.pdf?arnumber=5504793",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2021,
+          10,
+          31
+        ]
+      ],
+      "date-time": "2021-10-31T18:39:43Z",
+      "timestamp": 1635705583000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "http://ieeexplore.ieee.org/document/5504793/"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    },
+    "references-count": 66,
+    "URL": "https://doi.org/10.1109/sp.2010.25",
+    "relation": {},
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2010
+        ]
+      ]
+    }
+  },
+  "10.1145/2523813": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          8
+        ]
+      ],
+      "date-time": "2026-12-08T00:21:30Z",
+      "timestamp": 1796689290407,
+      "version": "4.11.3"
+    },
+    "reference-count": 161,
+    "publisher": "Association for Computing Machinery (ACM)",
+    "issue": "4",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2014,
+              3,
+              1
+            ]
+          ],
+          "date-time": "2014-03-01T00:00:00Z",
+          "timestamp": 1393632000000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://www.acm.org/publications/policies/copyright_policy#Background"
+      }
+    ],
+    "funder": [
+      {
+        "DOI": "10.13039/501100004963",
+        "name": "Seventh Framework Programme",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "251617"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "251617"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100004963",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100004963",
+        "name": "Seventh Framework Programme",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "ICT-2013-612944"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "ICT-2013-612944"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100004963",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100001871",
+        "name": "Funda\u00e7\u00e3o para a Ci\u00eancia e a Tecnologia",
+        "doi-asserted-by": "publisher",
+        "id": [
+          {
+            "id": "10.13039/501100001871",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "name": "COMPETE Program"
+      },
+      {
+        "DOI": "10.13039/501100003246",
+        "name": "Nederlandse Organisatie voor Wetenschappelijk Onderzoek",
+        "doi-asserted-by": "publisher",
+        "id": [
+          {
+            "id": "10.13039/501100003246",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      },
+      {
+        "DOI": "10.13039/501100002341",
+        "name": "Suomen Akatemia",
+        "doi-asserted-by": "publisher",
+        "award": [
+          "118653"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "118653"
+            ]
+          }
+        ],
+        "id": [
+          {
+            "id": "10.13039/501100002341",
+            "id-type": "DOI",
+            "asserted-by": "publisher"
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "dl.acm.org"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "ACM Comput. Surv."
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2014,
+          4
+        ]
+      ]
+    },
+    "abstract": "<jats:p>Concept drift primarily refers to an online supervised learning scenario when the relation between the input data and the target variable changes over time. Assuming a general knowledge of supervised learning in this article, we characterize adaptive learning processes; categorize existing strategies for handling concept drift; overview the most representative, distinct, and popular techniques and algorithms; discuss evaluation methodology of adaptive algorithms; and present a set of illustrative applications. The survey covers the different facets of concept drift in an integrated way to reflect on the existing scattered state of the art. Thus, it aims at providing a comprehensive introduction to the concept drift adaptation for researchers, industry analysts, and practitioners.</jats:p>",
+    "DOI": "10.1145/2523813",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2014,
+          4,
+          8
+        ]
+      ],
+      "date-time": "2014-04-08T08:24:20Z",
+      "timestamp": 1396945460000
+    },
+    "page": "1-37",
+    "update-policy": "https://doi.org/10.1145/crossmark-policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 3522,
+    "title": [
+      "A survey on concept drift adaptation"
+    ],
+    "prefix": "10.1145",
+    "volume": "46",
+    "author": [
+      {
+        "given": "Jo\u00e3o",
+        "family": "Gama",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "University of Porto, Portugal"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Indr\u0117",
+        "family": "\u017dliobait\u0117",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Aalto University and HIIT, Finland"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Albert",
+        "family": "Bifet",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Yahoo! Research Barcelona, Spain"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Mykola",
+        "family": "Pechenizkiy",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Eindhoven University of Technology, the Netherlands"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Abdelhamid",
+        "family": "Bouchachia",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Bournemouth University, UK"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "320",
+    "published-online": {
+      "date-parts": [
+        [
+          2014,
+          3
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "e_1_2_2_1_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s12530-012-9067-0"
+      },
+      {
+        "key": "e_1_2_2_2_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TKDE.2005.99"
+      },
+      {
+        "key": "e_1_2_2_3_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TKDE.2005.78"
+      },
+      {
+        "key": "e_1_2_2_4_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.5555/1182635.1164180"
+      },
+      {
+        "key": "e_1_2_2_5_1",
+        "volume-title": "Proc. of the 18th Int. Conf. on Very Large Data Bases (VLDB). Morgan Kaufmann, 560--573",
+        "author": "Agrawal R.",
+        "unstructured": "R. Agrawal , S. P. Ghosh , T. Imielinski , B. R. Iyer , and A. N. Swami . 1992. An Interval Classifier for Database Mining Applications . In Proc. of the 18th Int. Conf. on Very Large Data Bases (VLDB). Morgan Kaufmann, 560--573 . R. Agrawal, S. P. Ghosh, T. Imielinski, B. R. Iyer, and A. N. Swami. 1992. An Interval Classifier for Database Mining Applications. In Proc. of the 18th Int. Conf. on Very Large Data Bases (VLDB). Morgan Kaufmann, 560--573."
+      },
+      {
+        "key": "e_1_2_2_6_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/69.250074"
+      },
+      {
+        "key": "e_1_2_2_7_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/SSDBM.2007.29"
+      },
+      {
+        "key": "e_1_2_2_8_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/widm.51"
+      },
+      {
+        "key": "e_1_2_2_9_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TKDE.2012.172"
+      },
+      {
+        "key": "e_1_2_2_10_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/543613.543615"
+      },
+      {
+        "key": "e_1_2_2_11_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ICDM.2008.119"
+      },
+      {
+        "key": "e_1_2_2_12_1",
+        "unstructured": "K. Bache and M. Lichman. 2013. UCI Machine Learning Repository. Technical Report. University of California Irvine. http://archive.ics.uci.edu/ml.  K. Bache and M. Lichman. 2013. UCI Machine Learning Repository. Technical Report. University of California Irvine. http://archive.ics.uci.edu/ml."
+      },
+      {
+        "key": "e_1_2_2_13_1",
+        "unstructured": "M. Basseville and I. Nikiforov. 1993. Detection of Abrupt Changes - Theory and Application. online France.   M. Basseville and I. Nikiforov. 1993. Detection of Abrupt Changes - Theory and Application. online France."
+      },
+      {
+        "key": "e_1_2_2_14_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TPWRS.2009.2030291"
+      },
+      {
+        "key": "e_1_2_2_15_1",
+        "volume-title": "Proc. of the 13th Int. Conf. on Discovery Science (DS). Springer-Verlag",
+        "author": "Bifet A.",
+        "unstructured": "A. Bifet and E. Frank . 2010. Sentiment Knowledge Discovery in Twitter Streaming Data . In Proc. of the 13th Int. Conf. on Discovery Science (DS). Springer-Verlag , Berlin, 1--15. A. Bifet and E. Frank. 2010. Sentiment Knowledge Discovery in Twitter Streaming Data. In Proc. of the 13th Int. Conf. on Discovery Science (DS). Springer-Verlag, Berlin, 1--15."
+      },
+      {
+        "key": "e_1_2_2_16_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/11893318_7"
+      },
+      {
+        "key": "e_1_2_2_17_1",
+        "volume-title": "Proc. of SIAM Int. Conf. on Data Mining (SDM). SIAM, 443--448",
+        "author": "Bifet A.",
+        "unstructured": "A. Bifet and R. Gavalda . 2007. Learning from Time-Changing Data with Adaptive Windowing . In Proc. of SIAM Int. Conf. on Data Mining (SDM). SIAM, 443--448 . A. Bifet and R. Gavalda. 2007. Learning from Time-Changing Data with Adaptive Windowing. In Proc. of SIAM Int. Conf. on Data Mining (SDM). SIAM, 443--448."
+      },
+      {
+        "key": "e_1_2_2_18_1",
+        "volume-title": "DATA STREAM MINING: A Practical Approach. Tech. rep",
+        "author": "Bifet A.",
+        "year": "2011",
+        "unstructured": "A. Bifet , G. Holmes , R. Kirkby , and B. Pfahringer . 2011 . DATA STREAM MINING: A Practical Approach. Tech. rep . University of Waikato . Retrieved from http://heanet.dl.sourceforge.net/project/moa-datastream/documentation/StreamMining.pdf. A. Bifet, G. Holmes, R. Kirkby, and B. Pfahringer. 2011. DATA STREAM MINING: A Practical Approach. Tech. rep. University of Waikato. Retrieved from http://heanet.dl.sourceforge.net/project/moa-datastream/documentation/StreamMining.pdf."
+      },
+      {
+        "key": "e_1_2_2_19_1",
+        "volume-title": "Proc. of the Eur. Conf. on Mach. Learn. and Knowledge Discovery in Databases (ECMLPKDD). Springer-Verlag",
+        "author": "Bifet A.",
+        "unstructured": "A. Bifet , G. Holmes , and B. Pfahringer . 2010. Leveraging Bagging for Evolving Data Streams . In Proc. of the Eur. Conf. on Mach. Learn. and Knowledge Discovery in Databases (ECMLPKDD). Springer-Verlag , Berlin, 135--150. A. Bifet, G. Holmes, and B. Pfahringer. 2010. Leveraging Bagging for Evolving Data Streams. In Proc. of the Eur. Conf. on Mach. Learn. and Knowledge Discovery in Databases (ECMLPKDD). Springer-Verlag, Berlin, 135--150."
+      },
+      {
+        "key": "e_1_2_2_20_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/978-3-642-13672-6_30"
+      },
+      {
+        "key": "e_1_2_2_21_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/1557019.1557041"
+      },
+      {
+        "key": "e_1_2_2_22_1",
+        "volume-title": "Proc. Eur. Conf. on Mach. Learn. and Principles and Practice of Knowledge Discovery in Databases (ECMLPKDD). Springer-Verlag",
+        "author": "Bifet A.",
+        "unstructured": "A. Bifet , G. Holmes , B. Pfahringer , J. Read , P. Kranen , H. Kremer , T. Jansen , and T. Seidl . 2011. MOA: A Real-Time Analytics Open Source Framework . In Proc. Eur. Conf. on Mach. Learn. and Principles and Practice of Knowledge Discovery in Databases (ECMLPKDD). Springer-Verlag , Berlin, 617--620. A. Bifet, G. Holmes, B. Pfahringer, J. Read, P. Kranen, H. Kremer, T. Jansen, and T. Seidl. 2011. MOA: A Real-Time Analytics Open Source Framework. In Proc. Eur. Conf. on Mach. Learn. and Principles and Practice of Knowledge Discovery in Databases (ECMLPKDD). Springer-Verlag, Berlin, 617--620."
+      },
+      {
+        "key": "e_1_2_2_23_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1023/A:1026501525781"
+      },
+      {
+        "key": "e_1_2_2_24_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1023/A:1007335615132"
+      },
+      {
+        "key": "e_1_2_2_25_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.knosys.2013.03.012"
+      },
+      {
+        "key": "e_1_2_2_26_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TNNLS.2013.2278313"
+      },
+      {
+        "key": "e_1_2_2_27_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s00500-010-0657-0"
+      },
+      {
+        "key": "e_1_2_2_28_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.neucom.2010.12.017"
+      },
+      {
+        "key": "e_1_2_2_29_1",
+        "volume-title": "Proc. of the IEEE Int. Conf. on Fuzzy Systems (FUZZ-IEEE). IEEE, 1--6.",
+        "author": "Bouchachia A.",
+        "unstructured": "A. Bouchachia , M. Prossegger , and H. Duman . 2010. Semi-Supervised Incremental Learning . In Proc. of the IEEE Int. Conf. on Fuzzy Systems (FUZZ-IEEE). IEEE, 1--6. A. Bouchachia, M. Prossegger, and H. Duman. 2010. Semi-Supervised Incremental Learning. In Proc. of the IEEE Int. Conf. on Fuzzy Systems (FUZZ-IEEE). IEEE, 1--6."
+      },
+      {
+        "key": "e_1_2_2_30_1",
+        "first-page": "2279554",
+        "article-title": "GT2FC: An Online Growing Interval Type-2 Self-Learning Fuzzy Classifier",
+        "volume": "2013",
+        "author": "Bouchachia A.",
+        "year": "2013",
+        "unstructured": "A. Bouchachia and C. Vanaret . 2013 . GT2FC: An Online Growing Interval Type-2 Self-Learning Fuzzy Classifier . IEEE Trans. Fuzzy Syst. In press. DOI:http://dx.doi.org/10.1109/TFUZZ. 2013 . 2279554 10.1109/TFUZZ.2013.2279554 A. Bouchachia and C. Vanaret. 2013. GT2FC: An Online Growing Interval Type-2 Self-Learning Fuzzy Classifier. IEEE Trans. Fuzzy Syst. In press. DOI:http://dx.doi.org/10.1109/TFUZZ.2013.2279554",
+        "journal-title": "DOI:http://dx.doi.org/10.1109/TFUZZ."
+      },
+      {
+        "key": "e_1_2_2_31_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1023/A:1007563306331"
+      },
+      {
+        "key": "e_1_2_2_32_1",
+        "volume-title": "Classification and Regression Trees",
+        "author": "Breiman L.",
+        "unstructured": "L. Breiman and others. 1984. Classification and Regression Trees . Chapman & Hall , New York . L. Breiman and others. 1984. Classification and Regression Trees. Chapman & Hall, New York."
+      },
+      {
+        "key": "e_1_2_2_33_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/we.107"
+      },
+      {
+        "key": "e_1_2_2_34_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/978-3-642-34156-4_10"
+      },
+      {
+        "key": "e_1_2_2_35_1",
+        "volume-title": "Proc. of the 19th Eur. Conf. on Art. Intell. (ECAI). IOS Press, The Netherlands, 1141--1142",
+        "author": "Carmona-Cejudo J.",
+        "unstructured": "J. Carmona-Cejudo , M. Baena-Garcia , J. del Campo-Avila , R. Bueno , and A. Bifet . 2010. GNUsmail: Open Framework for On-line Email Classification . In Proc. of the 19th Eur. Conf. on Art. Intell. (ECAI). IOS Press, The Netherlands, 1141--1142 . J. Carmona-Cejudo, M. Baena-Garcia, J. del Campo-Avila, R. Bueno, and A. Bifet. 2010. GNUsmail: Open Framework for On-line Email Classification. In Proc. of the 19th Eur. Conf. on Art. Intell. (ECAI). IOS Press, The Netherlands, 1141--1142."
+      },
+      {
+        "key": "e_1_2_2_36_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/0893-6080(91)90012-T"
+      },
+      {
+        "key": "e_1_2_2_37_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/0893-6080(91)90056-B"
+      },
+      {
+        "key": "e_1_2_2_38_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/1150402.1150466"
+      },
+      {
+        "key": "e_1_2_2_39_1",
+        "volume-title": "Proc. of the 9th Int. Conf. on User Modeling (UM). Springer",
+        "author": "Castillo G.",
+        "unstructured": "G. Castillo , J. Gama , and A. Breda . 2003. Adaptive Bayes for a Student Modeling Prediction Task Based on Learning Styles . In Proc. of the 9th Int. Conf. on User Modeling (UM). Springer , Berlin, 328--332. G. Castillo, J. Gama, and A. Breda. 2003. Adaptive Bayes for a Student Modeling Prediction Task Based on Learning Styles. In Proc. of the 9th Int. Conf. on User Modeling (UM). Springer, Berlin, 328--332."
+      },
+      {
+        "key": "e_1_2_2_40_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "N. Cesa-Bianchi and G. Lugosi. 2006. Prediction Learning and Games. Cambridge University Press Cambridge UK.   N. Cesa-Bianchi and G. Lugosi. 2006. Prediction Learning and Games. Cambridge University Press Cambridge UK.",
+        "DOI": "10.1017/CBO9780511546921"
+      },
+      {
+        "key": "e_1_2_2_41_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/1541880.1541882"
+      },
+      {
+        "key": "e_1_2_2_42_1",
+        "volume-title": "Proc. of the 5th Pac.-Asia Conf. on Knowledge Discovery and Data Mining (PAKDD). Springer-Verlag",
+        "author": "Chu F.",
+        "unstructured": "F. Chu and C. Zaniolo . 2004. Fast and Light Boosting for Adaptive Mining of Data Streams . In Proc. of the 5th Pac.-Asia Conf. on Knowledge Discovery and Data Mining (PAKDD). Springer-Verlag , Berlin, 282--292. F. Chu and C. Zaniolo. 2004. Fast and Light Boosting for Adaptive Mining of Data Streams. In Proc. of the 5th Pac.-Asia Conf. on Knowledge Discovery and Data Mining (PAKDD). Springer-Verlag, Berlin, 282--292."
+      },
+      {
+        "key": "e_1_2_2_43_1",
+        "volume-title": "Proc. of the 38th Symp. on the Interface of Statistics, Computing Science, and Applications.",
+        "author": "Dasu T.",
+        "unstructured": "T. Dasu , Sh. Krishnan , S. Venkatasubramanian , and K. Yi . 2006. An Information-Theoretic Approach to Detecting Changes in Multi-Dimensional Data Streams . In Proc. of the 38th Symp. on the Interface of Statistics, Computing Science, and Applications. T. Dasu, Sh. Krishnan, S. Venkatasubramanian, and K. Yi. 2006. An Information-Theoretic Approach to Detecting Changes in Multi-Dimensional Data Streams. In Proc. of the 38th Symp. on the Interface of Statistics, Computing Science, and Applications."
+      },
+      {
+        "key": "e_1_2_2_44_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1137/S0097539701398363"
+      },
+      {
+        "key": "e_1_2_2_45_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.knosys.2004.10.002"
+      },
+      {
+        "key": "e_1_2_2_46_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.5555/1248547.1248548"
+      },
+      {
+        "key": "e_1_2_2_47_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/347090.347107"
+      },
+      {
+        "key": "e_1_2_2_48_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/sam.v2:5/6"
+      },
+      {
+        "key": "e_1_2_2_49_1",
+        "unstructured": "R. O. Duda P. E. Hart and D. G. Stork. 2001. Pattern Classification. Wiley.   R. O. Duda P. E. Hart and D. G. Stork. 2001. Pattern Classification. Wiley."
+      },
+      {
+        "key": "e_1_2_2_50_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1080/01621459.1955.10501294"
+      },
+      {
+        "key": "e_1_2_2_51_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.ipl.2005.11.003"
+      },
+      {
+        "key": "e_1_2_2_52_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TNN.2011.2160459"
+      },
+      {
+        "key": "e_1_2_2_53_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1023/A:1025619426553"
+      },
+      {
+        "key": "e_1_2_2_54_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/1148170.1148216"
+      },
+      {
+        "key": "e_1_2_2_55_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/S1364-6613(99)01294-2"
+      },
+      {
+        "key": "e_1_2_2_56_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/1083784.1083789"
+      },
+      {
+        "key": "e_1_2_2_57_1",
+        "volume-title": "Knowledge Discovery from Data Streams",
+        "author": "Gama J.",
+        "unstructured": "J. Gama . 2010. Knowledge Discovery from Data Streams . Chapman & Hall/CRC , London . J. Gama. 2010. Knowledge Discovery from Data Streams. Chapman & Hall/CRC, London."
+      },
+      {
+        "key": "e_1_2_2_58_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.5555/1239076.1239079"
+      },
+      {
+        "key": "e_1_2_2_59_1",
+        "volume-title": "Proc. of the 10th Int. Conf. on Advances in Intelligent Data Analysis (IDA). Springer",
+        "author": "Gama J.",
+        "unstructured": "J. Gama and P. Kosina . 2011. Learning about the Learning Process . In Proc. of the 10th Int. Conf. on Advances in Intelligent Data Analysis (IDA). Springer , Berlin, 162--172. J. Gama and P. Kosina. 2011. Learning about the Learning Process. In Proc. of the 10th Int. Conf. on Advances in Intelligent Data Analysis (IDA). Springer, Berlin, 162--172."
+      },
+      {
+        "key": "e_1_2_2_60_1",
+        "volume-title": "Proc. of the 17th Brazilian Symp. on Artif. Intell. (SBIA). Springer",
+        "author": "Gama J.",
+        "unstructured": "J. Gama , P. Medas , G. Castillo , and P. Rodrigues . 2004. Learning with Drift Detection . In Proc. of the 17th Brazilian Symp. on Artif. Intell. (SBIA). Springer , Berlin, 286--295. J. Gama, P. Medas, G. Castillo, and P. Rodrigues. 2004. Learning with Drift Detection. In Proc. of the 17th Brazilian Symp. on Artif. Intell. (SBIA). Springer, Berlin, 286--295."
+      },
+      {
+        "key": "e_1_2_2_61_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s10994-012-5320-9"
+      },
+      {
+        "key": "e_1_2_2_62_1",
+        "volume-title": "IDC: The Digital Universe in 2020: Big Data, Bigger Digital Shadows, and Biggest Growth in the Far East. (December",
+        "author": "Gantz J.",
+        "year": "2012",
+        "unstructured": "J. Gantz and D. Reinsel . 2012 . IDC: The Digital Universe in 2020: Big Data, Bigger Digital Shadows, and Biggest Growth in the Far East. (December 2012). J. Gantz and D. Reinsel. 2012. IDC: The Digital Universe in 2020: Big Data, Bigger Digital Shadows, and Biggest Growth in the Far East. (December 2012)."
+      },
+      {
+        "key": "e_1_2_2_63_1",
+        "volume-title": "Proc. of the 7th SIAM Int. Conf. on Data Mining (SDM). SIAM, USA.",
+        "author": "Gao J.",
+        "unstructured": "J. Gao , W. Fan , J. Han , and P. S. Yu . 2007. A General Framework for Mining Concept-Drifting Data Streams with Skewed Distributions . In Proc. of the 7th SIAM Int. Conf. on Data Mining (SDM). SIAM, USA. J. Gao, W. Fan, J. Han, and P. S. Yu. 2007. A General Framework for Mining Concept-Drifting Data Streams with Skewed Distributions. In Proc. of the 7th SIAM Int. Conf. on Data Mining (SDM). SIAM, USA."
+      },
+      {
+        "key": "e_1_2_2_64_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1023/A:1009839829793"
+      },
+      {
+        "key": "e_1_2_2_65_1",
+        "first-page": "4",
+        "article-title": "A note on the utility of incremental learning",
+        "volume": "13",
+        "author": "Giraud-Carrier C.",
+        "year": "2000",
+        "unstructured": "C. Giraud-Carrier . 2000 . A note on the utility of incremental learning . AI Commun. 13 , 4 (Dec. 2000), 215--223. C. Giraud-Carrier. 2000. A note on the utility of incremental learning. AI Commun. 13, 4 (Dec. 2000), 215--223.",
+        "journal-title": "AI Commun."
+      },
+      {
+        "key": "e_1_2_2_66_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/1982185.1982403"
+      },
+      {
+        "key": "e_1_2_2_67_1",
+        "unstructured": "A.-M. Grisogono. 2006. The Implications of Complex Adaptive Systems Theory for C2. In State of the Art State of the Practice Vol. CCRTS. Defense Technical Information Center.  A.-M. Grisogono. 2006. The Implications of Complex Adaptive Systems Theory for C2. In State of the Art State of the Practice Vol. CCRTS. Defense Technical Information Center."
+      },
+      {
+        "key": "e_1_2_2_68_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/1656274.1656278"
+      },
+      {
+        "key": "e_1_2_2_69_1",
+        "unstructured": "M. Harries. 1999. SPLICE-2 Comparative Evaluation: Electricity Pricing. Tech. rep. South Wales Univ.  M. Harries. 1999. SPLICE-2 Comparative Evaluation: Electricity Pricing. Tech. rep. South Wales Univ."
+      },
+      {
+        "key": "e_1_2_2_70_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1023/A:1007420529897"
+      },
+      {
+        "key": "e_1_2_2_71_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1023/A:1022694620923"
+      },
+      {
+        "key": "e_1_2_2_72_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1023/A:1007424614876"
+      },
+      {
+        "key": "e_1_2_2_73_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/502512.502529"
+      },
+      {
+        "key": "e_1_2_2_74_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s10618-010-0201-y"
+      },
+      {
+        "key": "e_1_2_2_75_1",
+        "volume-title": "Proc. of the 17th Int. Conf. on Mach. Learn. (ICML). Morgan Kaufmann Publishers, USA, 431--438",
+        "author": "Joachims T.",
+        "year": "2000",
+        "unstructured": "T. Joachims . 2000 . Estimating the Generalization Performance of an SVM Efficiently . In Proc. of the 17th Int. Conf. on Mach. Learn. (ICML). Morgan Kaufmann Publishers, USA, 431--438 . T. Joachims. 2000. Estimating the Generalization Performance of an SVM Efficiently. In Proc. of the 17th Int. Conf. on Mach. Learn. (ICML). Morgan Kaufmann Publishers, USA, 431--438."
+      },
+      {
+        "key": "e_1_2_2_76_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.compchemeng.2010.07.034"
+      },
+      {
+        "key": "e_1_2_2_77_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s10115-009-0206-2"
+      },
+      {
+        "key": "e_1_2_2_78_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/312129.312285"
+      },
+      {
+        "key": "e_1_2_2_79_1",
+        "volume-title": "Proc. of the 13th Int. Conf. on Very Large Data Bases (VLDB). VLDB Endowment, 180--191",
+        "author": "Kifer D.",
+        "unstructured": "D. Kifer , Sh. Ben-David , and J. Gehrke . 2004. Detecting Change in Data Streams . In Proc. of the 13th Int. Conf. on Very Large Data Bases (VLDB). VLDB Endowment, 180--191 . D. Kifer, Sh. Ben-David, and J. Gehrke. 2004. Detecting Change in Data Streams. In Proc. of the 13th Int. Conf. on Very Large Data Bases (VLDB). VLDB Endowment, 180--191."
+      },
+      {
+        "key": "e_1_2_2_80_1",
+        "volume-title": "Proc. of the Ann. Workshop on Machine Learning of the National German Computer Science Society (LLWA). LLWA, Germany, 3--10",
+        "author": "Klinkenberg R.",
+        "year": "2003",
+        "unstructured": "R. Klinkenberg . 2003 . Predicting Phases in Business Cycles Under Concept Drift . In Proc. of the Ann. Workshop on Machine Learning of the National German Computer Science Society (LLWA). LLWA, Germany, 3--10 . R. Klinkenberg. 2003. Predicting Phases in Business Cycles Under Concept Drift. In Proc. of the Ann. Workshop on Machine Learning of the National German Computer Science Society (LLWA). LLWA, Germany, 3--10."
+      },
+      {
+        "key": "e_1_2_2_81_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.5555/1293831.1293836"
+      },
+      {
+        "key": "e_1_2_2_82_1",
+        "volume-title": "Proc. of the 17th Int. Conf. on Machine Learning (ICML). Morgan Kaufmann, 487--494",
+        "author": "Klinkenberg R.",
+        "year": "2000",
+        "unstructured": "R. Klinkenberg and Th. Joachims . 2000 . Detecting Concept Drift with Support Vector Machines . In Proc. of the 17th Int. Conf. on Machine Learning (ICML). Morgan Kaufmann, 487--494 . R. Klinkenberg and Th. Joachims. 2000. Detecting Concept Drift with Support Vector Machines. In Proc. of the 17th Int. Conf. on Machine Learning (ICML). Morgan Kaufmann, 487--494."
+      },
+      {
+        "key": "e_1_2_2_83_1",
+        "volume-title": "Adaptive Information Filtering: Learning in the Presence of Concept Drifts. In Workshop Notes of the ICML/AAAI-98 Workshop on Learning for Text Categorization. AAAI, 33--40",
+        "author": "Klinkenberg R.",
+        "unstructured": "R. Klinkenberg and I. Renz . 1998 . Adaptive Information Filtering: Learning in the Presence of Concept Drifts. In Workshop Notes of the ICML/AAAI-98 Workshop on Learning for Text Categorization. AAAI, 33--40 . R. Klinkenberg and I. Renz. 1998. Adaptive Information Filtering: Learning in the Presence of Concept Drifts. In Workshop Notes of the ICML/AAAI-98 Workshop on Learning for Text Categorization. AAAI, 33--40."
+      },
+      {
+        "key": "e_1_2_2_84_1",
+        "volume-title": "Proc. of the 3rd IEEE Int. Conf. on Data Mining (ICDM). IEEE, 123--130",
+        "author": "Kolter J.",
+        "unstructured": "J. Kolter and M. Maloof . 2003. Dynamic Weighted Majority: A New Ensemble Method for Tracking Concept Drift . In Proc. of the 3rd IEEE Int. Conf. on Data Mining (ICDM). IEEE, 123--130 . J. Kolter and M. Maloof. 2003. Dynamic Weighted Majority: A New Ensemble Method for Tracking Concept Drift. In Proc. of the 3rd IEEE Int. Conf. on Data Mining (ICDM). IEEE, 123--130."
+      },
+      {
+        "key": "e_1_2_2_85_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/1102351.1102408"
+      },
+      {
+        "key": "e_1_2_2_86_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.5555/1314498.1390333"
+      },
+      {
+        "key": "e_1_2_2_87_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/1721654.1721677"
+      },
+      {
+        "key": "e_1_2_2_88_1",
+        "volume-title": "Proc. of the 19th Eur. Conf. on Artificial Intelligence (ECAI). IOS Press, The Netherlands, 1119--1120",
+        "author": "Kosina P.",
+        "unstructured": "P. Kosina , J. Gama , and R. Sebastiao . 2010. Drift Severity Metric . In Proc. of the 19th Eur. Conf. on Artificial Intelligence (ECAI). IOS Press, The Netherlands, 1119--1120 . P. Kosina, J. Gama, and R. Sebastiao. 2010. Drift Severity Metric. In Proc. of the 19th Eur. Conf. on Artificial Intelligence (ECAI). IOS Press, The Netherlands, 1119--1120."
+      },
+      {
+        "key": "e_1_2_2_89_1",
+        "volume-title": "Proc. of ECAI Workshop on Current Issues in Spatio-Temporal Reasoning. ECAI, Germany, 101--106",
+        "author": "Koychev I.",
+        "year": "2000",
+        "unstructured": "I. Koychev . 2000 . Gradual Forgetting for Adaptation to Concept Drift . In Proc. of ECAI Workshop on Current Issues in Spatio-Temporal Reasoning. ECAI, Germany, 101--106 . I. Koychev. 2000. Gradual Forgetting for Adaptation to Concept Drift. In Proc. of ECAI Workshop on Current Issues in Spatio-Temporal Reasoning. ECAI, Germany, 101--106."
+      },
+      {
+        "key": "e_1_2_2_90_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.5555/647458.728399"
+      },
+      {
+        "key": "e_1_2_2_91_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/978-3-540-39907-0_49"
+      },
+      {
+        "key": "e_1_2_2_92_1",
+        "volume-title": "Proc. of the 2nd Workshop SUEMA",
+        "author": "Kuncheva L.",
+        "year": "2008",
+        "unstructured": "L. Kuncheva . 2008 . Classifier Ensembles for Detecting Concept Change in streaming data: Overview and perspectives . In Proc. of the 2nd Workshop SUEMA 2008. SUEMA, online. L. Kuncheva. 2008. Classifier Ensembles for Detecting Concept Change in streaming data: Overview and perspectives. In Proc. of the 2nd Workshop SUEMA 2008. SUEMA, online."
+      },
+      {
+        "key": "e_1_2_2_93_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.5555/1662648.1662650"
+      },
+      {
+        "key": "e_1_2_2_94_1",
+        "volume-title": "Proc. of the 5th Int. Worksh. on Multiple Classifier Systems (MCS)",
+        "author": "Kuncheva L. I.",
+        "unstructured": "L. I. Kuncheva . 2004. Classifier ensembles for changing environments . In Proc. of the 5th Int. Worksh. on Multiple Classifier Systems (MCS) . Springer , Berlin , 1--15. L. I. Kuncheva. 2004. Classifier ensembles for changing environments. In Proc. of the 5th Int. Worksh. on Multiple Classifier Systems (MCS). Springer, Berlin, 1--15."
+      },
+      {
+        "key": "e_1_2_2_95_1",
+        "volume-title": "Using Control Charts for Detecting Concept Change in Streaming Data. Tech. rep. BCS-TR-001-2009. School of Computer Science",
+        "author": "Kuncheva L. I.",
+        "unstructured": "L. I. Kuncheva . 2009. Using Control Charts for Detecting Concept Change in Streaming Data. Tech. rep. BCS-TR-001-2009. School of Computer Science , Bangor University, UK . Retrieved from http://www.bangor.ac.uk/&sim;mas00a/papers/lkTR09.pdf. L. I. Kuncheva. 2009. Using Control Charts for Detecting Concept Change in Streaming Data. Tech. rep. BCS-TR-001-2009. School of Computer Science, Bangor University, UK. Retrieved from http://www.bangor.ac.uk/&sim;mas00a/papers/lkTR09.pdf."
+      },
+      {
+        "key": "e_1_2_2_96_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TKDE.2011.226"
+      },
+      {
+        "key": "e_1_2_2_97_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/978-3-540-89689-0_55"
+      },
+      {
+        "key": "e_1_2_2_98_1",
+        "first-page": "37",
+        "article-title": "Enhancing Text Classification to Improve Information Filtering",
+        "volume": "16",
+        "author": "Lanquillon C.",
+        "year": "2002",
+        "unstructured": "C. Lanquillon . 2002 . Enhancing Text Classification to Improve Information Filtering . K\u00fcnstliche Intelligenz , 16 , 2 (2002), 37 -- 38 . C. Lanquillon. 2002. Enhancing Text Classification to Improve Information Filtering. K\u00fcnstliche Intelligenz, 16, 2 (2002), 37--38.",
+        "journal-title": "K\u00fcnstliche Intelligenz"
+      },
+      {
+        "key": "e_1_2_2_99_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.5555/1293846.1293848"
+      },
+      {
+        "key": "e_1_2_2_100_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.5555/3120828.3120894"
+      },
+      {
+        "key": "e_1_2_2_101_1",
+        "volume-title": "Proc. of the 23rd Int. Florida Art. Intell. Research Society Conf. FLAIRS.",
+        "author": "Lindstrom P.",
+        "unstructured": "P. Lindstrom , S. J. Delany , and B. Mac Namee . 2010. Handling Concept Drift in a Text Data Stream Constrained by High Labelling Cost . In Proc. of the 23rd Int. Florida Art. Intell. Research Society Conf. FLAIRS. P. Lindstrom, S. J. Delany, and B. Mac Namee. 2010. Handling Concept Drift in a Text Data Stream Constrained by High Labelling Cost. In Proc. of the 23rd Int. Florida Art. Intell. Research Society Conf. FLAIRS."
+      },
+      {
+        "key": "e_1_2_2_102_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1023/A:1022869011914"
+      },
+      {
+        "key": "e_1_2_2_103_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1006/inco.1994.1009"
+      },
+      {
+        "key": "e_1_2_2_104_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1023/A:1007661119649"
+      },
+      {
+        "key": "e_1_2_2_105_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.artint.2003.04.001"
+      },
+      {
+        "key": "e_1_2_2_106_1",
+        "volume-title": "Advances in Machine Learning I: Dedicated to the Memory of Professor Ryszard S. Michalski",
+        "author": "Maloof M. A.",
+        "unstructured": "M. A. Maloof . 2010. The AQ Methods for Concept Drift . In Advances in Machine Learning I: Dedicated to the Memory of Professor Ryszard S. Michalski . Springer , Berlin , 23--47. M. A. Maloof. 2010. The AQ Methods for Concept Drift. In Advances in Machine Learning I: Dedicated to the Memory of Professor Ryszard S. Michalski. Springer, Berlin, 23--47."
+      },
+      {
+        "key": "e_1_2_2_107_1",
+        "volume-title": "Proc. of the 7th IEEE Int. Conf. on Tools with Artif. Intell. IEEE, 392--397",
+        "author": "Maloof M. A.",
+        "unstructured": "M. A. Maloof and R. S. Michalski . 1995. A Method for Partial-Memory Incremental Learning and Its Application to Computer Intrusion Detection . In Proc. of the 7th IEEE Int. Conf. on Tools with Artif. Intell. IEEE, 392--397 . M. A. Maloof and R. S. Michalski. 1995. A Method for Partial-Memory Incremental Learning and Its Application to Computer Intrusion Detection. In Proc. of the 7th IEEE Int. Conf. on Tools with Artif. Intell. IEEE, 392--397."
+      },
+      {
+        "key": "e_1_2_2_108_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.sigpro.2003.07.018"
+      },
+      {
+        "key": "e_1_2_2_109_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TKDE.2010.61"
+      },
+      {
+        "key": "e_1_2_2_110_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/BF02295996"
+      },
+      {
+        "key": "e_1_2_2_111_1",
+        "volume-title": "Proc. of the 5th Int. Conf. on Extending Database Technol.: Advances in Database Technol. (EDBT). Springer",
+        "author": "Mehta M.",
+        "unstructured": "M. Mehta , R. Agrawal , and J. Rissanen . 1996. SLIQ: A Fast Scalable Classifier for Data Mining . In Proc. of the 5th Int. Conf. on Extending Database Technol.: Advances in Database Technol. (EDBT). Springer , Berlin, 18--32. M. Mehta, R. Agrawal, and J. Rissanen. 1996. SLIQ: A Fast Scalable Classifier for Data Mining. In Proc. of the 5th Int. Conf. on Extending Database Technol.: Advances in Database Technol. (EDBT). Springer, Berlin, 18--32."
+      },
+      {
+        "key": "e_1_2_2_112_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TKDE.2009.156"
+      },
+      {
+        "key": "e_1_2_2_113_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TKDE.2011.58"
+      },
+      {
+        "key": "e_1_2_2_114_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "C. Monteiro R. Bessa V. Miranda A. Botterud J. Wang and G. Conzelmann. 2009. Wind Power Forecasting: State-of-the-Art 2009. Tech. rep. ANL/DIS-10-1. Argonne National Laboratory.  C. Monteiro R. Bessa V. Miranda A. Botterud J. Wang and G. Conzelmann. 2009. Wind Power Forecasting: State-of-the-Art 2009. Tech. rep. ANL/DIS-10-1. Argonne National Laboratory.",
+        "DOI": "10.2172/968212"
+      },
+      {
+        "key": "e_1_2_2_115_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.patcog.2011.06.019"
+      },
+      {
+        "key": "e_1_2_2_116_1",
+        "volume-title": "Proc. of the Asian Control Conference. IEEE, 815--818",
+        "author": "Mouss H.",
+        "unstructured": "H. Mouss , D. Mouss , N. Mouss , and L. Sefouhi . 2004. Test of Page-Hinkley, an Approach for Fault Detection in an Agro-Alimentary Production System . In Proc. of the Asian Control Conference. IEEE, 815--818 . H. Mouss, D. Mouss, N. Mouss, and L. Sefouhi. 2004. Test of Page-Hinkley, an Approach for Fault Detection in an Agro-Alimentary Production System. In Proc. of the Asian Control Conference. IEEE, 815--818."
+      },
+      {
+        "key": "e_1_2_2_117_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ICDMW.2007.89"
+      },
+      {
+        "key": "e_1_2_2_118_1",
+        "volume-title": "Proc. of the 13th Int. Conf. on Database Systems for Advanced Applications (DASFAA). Springer",
+        "author": "Ng W.",
+        "unstructured": "W. Ng and M. Dash . 2008. A Test Paradigm for Detecting Changes in Transactional Data Streams . In Proc. of the 13th Int. Conf. on Database Systems for Advanced Applications (DASFAA). Springer , Berlin, 204--219. W. Ng and M. Dash. 2008. A Test Paradigm for Detecting Changes in Transactional Data Streams. In Proc. of the 13th Int. Conf. on Database Systems for Advanced Applications (DASFAA). Springer, Berlin, 204--219."
+      },
+      {
+        "key": "e_1_2_2_119_1",
+        "volume-title": "Proc. of the 10th International Conference on Discovery Science (DS'07)",
+        "author": "Nishida K.",
+        "unstructured": "K. Nishida and K. Yamauchi . 2007. Detecting Concept Drift Using Statistical Testing . In Proc. of the 10th International Conference on Discovery Science (DS'07) . Springer-Verlag, Berlin, 264--269. http://dl.acm.org/citation.cfm&quest;id=1778942.1778972 K. Nishida and K. Yamauchi. 2007. Detecting Concept Drift Using Statistical Testing. In Proc. of the 10th International Conference on Discovery Science (DS'07). Springer-Verlag, Berlin, 264--269. http://dl.acm.org/citation.cfm&quest;id=1778942.1778972"
+      },
+      {
+        "key": "e_1_2_2_121_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1093/biomet/41.1-2.100"
+      },
+      {
+        "key": "e_1_2_2_122_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/1809400.1809423"
+      },
+      {
+        "key": "e_1_2_2_123_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/5326.983933"
+      },
+      {
+        "key": "e_1_2_2_124_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1037/h0042519"
+      },
+      {
+        "key": "e_1_2_2_125_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.patrec.2011.08.019"
+      },
+      {
+        "key": "e_1_2_2_126_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ICDE.2009.31"
+      },
+      {
+        "key": "e_1_2_2_127_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/B978-1-55860-307-3.50042-3"
+      },
+      {
+        "key": "e_1_2_2_128_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1023/A:1006515405170"
+      },
+      {
+        "key": "e_1_2_2_129_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1023/A:1022810614389"
+      },
+      {
+        "key": "e_1_2_2_130_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.5555/1367489.1367491"
+      },
+      {
+        "key": "e_1_2_2_131_1",
+        "volume-title": "Progress in Artificial Intelligence: Proc. of the Portuguese Conf. on Art. Intell. Springer",
+        "author": "Sebasti\u00e3o R.",
+        "unstructured": "R. Sebasti\u00e3o and J. Gama . 2007. Change Detection in Learning Histograms from Data Streams . In Progress in Artificial Intelligence: Proc. of the Portuguese Conf. on Art. Intell. Springer , Berlin, 112--123. R. Sebasti\u00e3o and J. Gama. 2007. Change Detection in Learning Histograms from Data Streams. In Progress in Artificial Intelligence: Proc. of the Portuguese Conf. on Art. Intell. Springer, Berlin, 112--123."
+      },
+      {
+        "key": "e_1_2_2_132_1",
+        "volume-title": "Proc. of the 22th Int. Conf. on Very Large Data Bases (VLDB). Morgan Kaufmann, 544--555",
+        "author": "Shafer J. C.",
+        "unstructured": "J. C. Shafer , R. Agrawal , and M. Mehta . 1996. SPRINT: A Scalable Parallel Classifier for Data Mining . In Proc. of the 22th Int. Conf. on Very Large Data Bases (VLDB). Morgan Kaufmann, 544--555 . J. C. Shafer, R. Agrawal, and M. Mehta. 1996. SPRINT: A Scalable Parallel Classifier for Data Mining. In Proc. of the 22th Int. Conf. on Very Large Data Bases (VLDB). Morgan Kaufmann, 544--555."
+      },
+      {
+        "key": "e_1_2_2_133_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1137/S0040585X97983717"
+      },
+      {
+        "key": "e_1_2_2_134_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/502512.502568"
+      },
+      {
+        "key": "e_1_2_2_135_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/312129.312267"
+      },
+      {
+        "key": "e_1_2_2_136_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1080/07474941003740997"
+      },
+      {
+        "key": "e_1_2_2_137_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1002/rob.v23:9"
+      },
+      {
+        "key": "e_1_2_2_138_1",
+        "volume-title": "The Problem of Concept Drift: Definitions and Related Work. Tech. rep. Department of Computer Science",
+        "author": "Tsymbal A.",
+        "unstructured": "A. Tsymbal . 2004. The Problem of Concept Drift: Definitions and Related Work. Tech. rep. Department of Computer Science , Trinity College , Dublin . A. Tsymbal. 2004. The Problem of Concept Drift: Definitions and Related Work. Tech. rep. Department of Computer Science, Trinity College, Dublin."
+      },
+      {
+        "key": "e_1_2_2_139_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/CBMS.2006.94"
+      },
+      {
+        "key": "e_1_2_2_140_1",
+        "volume-title": "Process Mining\u2014Discovery, Conformance and Enhancement of Business Processes",
+        "author": "van der Aalst W. M. P.",
+        "unstructured": "W. M. P. van der Aalst . 2011. Process Mining\u2014Discovery, Conformance and Enhancement of Business Processes . Springer , Berlin . I--XVI, 1--352 pages. W. M. P. van der Aalst. 2011. Process Mining\u2014Discovery, Conformance and Enhancement of Business Processes. Springer, Berlin. I--XVI, 1--352 pages."
+      },
+      {
+        "key": "e_1_2_2_141_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/2240236.2240257"
+      },
+      {
+        "key": "e_1_2_2_142_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/3147.3165"
+      },
+      {
+        "key": "e_1_2_2_143_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ICDM.2006.66"
+      },
+      {
+        "key": "e_1_2_2_144_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1006/jcss.1997.1556"
+      },
+      {
+        "key": "e_1_2_2_145_1",
+        "volume-title": "Sequential Analysis",
+        "author": "Wald A.",
+        "unstructured": "A. Wald . 1947. Sequential Analysis . John Wiley and Sons . A. Wald. 1947. Sequential Analysis. John Wiley and Sons."
+      },
+      {
+        "key": "e_1_2_2_146_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/956750.956778"
+      },
+      {
+        "key": "e_1_2_2_147_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1023/A:1007365809034"
+      },
+      {
+        "key": "e_1_2_2_148_1",
+        "volume-title": "Proc. of the Eur. Conf. on Mach. Learn. (ECML). Springer",
+        "author": "Widmer G.",
+        "unstructured": "G. Widmer and M. Kubat . 1993. Effective Learning in Dynamic Environments by Explicit Context Tracking . In Proc. of the Eur. Conf. on Mach. Learn. (ECML). Springer , Berlin, 227--243. G. Widmer and M. Kubat. 1993. Effective Learning in Dynamic Environments by Explicit Context Tracking. In Proc. of the Eur. Conf. on Mach. Learn. (ECML). Springer, Berlin, 227--243."
+      },
+      {
+        "key": "e_1_2_2_149_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1023/A:1018046501280"
+      },
+      {
+        "key": "e_1_2_2_150_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s10618-006-0050-x"
+      },
+      {
+        "key": "e_1_2_2_151_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/978-3-642-33712-3_12"
+      },
+      {
+        "key": "e_1_2_2_152_1",
+        "doi-asserted-by": "crossref",
+        "unstructured": "G.\n      Zeira O.\n      Maimon M.\n      Last and \n      L.\n      Rokach\n  . \n  2004\n  . Change Detection in Classification Models Induced from Time-Series Data. In Data Mining in \n  Time Series Databases\n  . Vol. \n  57\n  . \n  World Scientific Singapore 101--125.  G. Zeira O. Maimon M. Last and L. Rokach. 2004. Change Detection in Classification Models Induced from Time-Series Data. In Data Mining in Time Series Databases. Vol. 57. World Scientific Singapore 101--125.",
+        "DOI": "10.1142/9789812565402_0005"
+      },
+      {
+        "key": "e_1_2_2_153_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/1401890.1401987"
+      },
+      {
+        "key": "e_1_2_2_154_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.patcog.2010.03.021"
+      },
+      {
+        "key": "e_1_2_2_155_1",
+        "volume-title": "Proc. of the 28th Int. Conf. on Machine Learning (ICML). Omnipress, 233--240",
+        "author": "Zhao P.",
+        "unstructured": "P. Zhao , S. Hoi , R. Jin , and T. Yang . 2011. Online AUC Maximization . In Proc. of the 28th Int. Conf. on Machine Learning (ICML). Omnipress, 233--240 . P. Zhao, S. Hoi, R. Jin, and T. Yang. 2011. Online AUC Maximization. In Proc. of the 28th Int. Conf. on Machine Learning (ICML). Omnipress, 233--240."
+      },
+      {
+        "key": "e_1_2_2_156_1",
+        "volume-title": "Learning under Concept Drift: An Overview. Tech. rep",
+        "author": "Zliobaite I.",
+        "unstructured": "I. Zliobaite . 2009. Learning under Concept Drift: An Overview. Tech. rep . Vilnius University . I. Zliobaite. 2009. Learning under Concept Drift: An Overview. Tech. rep. Vilnius University."
+      },
+      {
+        "key": "e_1_2_2_157_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.5555/2010989.2010997"
+      },
+      {
+        "key": "e_1_2_2_158_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.5555/2050236.2050265"
+      },
+      {
+        "key": "e_1_2_2_159_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.eswa.2011.07.078"
+      },
+      {
+        "key": "e_1_2_2_160_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/2408736.2408746"
+      },
+      {
+        "key": "e_1_2_2_161_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TNNLS.2012.2236570"
+      },
+      {
+        "key": "e_1_2_2_162_1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ICDMW.2009.20"
+      }
+    ],
+    "container-title": [
+      "ACM Computing Surveys"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://dl.acm.org/doi/10.1145/2523813",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://dl.acm.org/doi/pdf/10.1145/2523813",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          6,
+          18
+        ]
+      ],
+      "date-time": "2025-06-18T04:10:10Z",
+      "timestamp": 1750219810000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://dl.acm.org/doi/10.1145/2523813"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2014,
+          3
+        ]
+      ]
+    },
+    "references-count": 161,
+    "journal-issue": {
+      "issue": "4",
+      "published-print": {
+        "date-parts": [
+          [
+            2014,
+            4
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "10.1145/2523813"
+    ],
+    "URL": "https://doi.org/10.1145/2523813",
+    "relation": {},
+    "ISSN": [
+      "0360-0300",
+      "1557-7341"
+    ],
+    "issn-type": [
+      {
+        "value": "0360-0300",
+        "type": "print"
+      },
+      {
+        "value": "1557-7341",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2014,
+          3
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "2012-02-01",
+        "order": 0,
+        "name": "received",
+        "label": "Received",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      },
+      {
+        "value": "2013-10-01",
+        "order": 1,
+        "name": "accepted",
+        "label": "Accepted",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      },
+      {
+        "value": "2014-03-01",
+        "order": 2,
+        "name": "published",
+        "label": "Published",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      }
+    ]
+  },
+  "10.1109/ACCESS.2026.3688204": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          5
+        ]
+      ],
+      "date-time": "2026-12-05T16:13:18Z",
+      "timestamp": 1796487198872,
+      "version": "4.11.3"
+    },
+    "reference-count": 55,
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2026,
+              1,
+              1
+            ]
+          ],
+          "date-time": "2026-01-01T00:00:00Z",
+          "timestamp": 1767225600000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0/legalcode"
+      }
+    ],
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "IEEE Access"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "DOI": "10.1109/access.2026.3688204",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2026,
+          4,
+          28
+        ]
+      ],
+      "date-time": "2026-04-28T19:48:59Z",
+      "timestamp": 1777405739000
+    },
+    "page": "66899-66913",
+    "source": "Crossref",
+    "is-referenced-by-count": 16,
+    "title": [
+      "Time Matters: Temporal NetFlow Features for ML-Based Network Intrusion Detection"
+    ],
+    "prefix": "10.1109",
+    "volume": "14",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0009-0002-2103-3023",
+        "authenticated-orcid": false,
+        "given": "Majed",
+        "family": "Luay",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "School of Electrical Engineering and Computer Science, University of Queensland, Brisbane, QLD, Australia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-1229-2368",
+        "authenticated-orcid": false,
+        "given": "Siamak",
+        "family": "Layeghy",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "School of Electrical Engineering and Computer Science, University of Queensland, Brisbane, QLD, Australia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Niloufar",
+        "family": "Noorbin",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "School of Electrical Engineering and Computer Science, University of Queensland, Brisbane, QLD, Australia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Mohanad",
+        "family": "Sarhan",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "School of Electrical Engineering and Computer Science, University of Queensland, Brisbane, QLD, Australia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-0965-3994",
+        "authenticated-orcid": false,
+        "given": "Gayan",
+        "family": "Kulatilleke",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "School of Electrical Engineering and Computer Science, University of Queensland, Brisbane, QLD, Australia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-6127-9349",
+        "authenticated-orcid": false,
+        "given": "Nour",
+        "family": "Moustafa",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "School of Engineering and Information Technology, University of New South Wales, Sydney, NSW, Australia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-1852-3961",
+        "authenticated-orcid": false,
+        "given": "Marius",
+        "family": "Portmann",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "School of Electrical Engineering and Computer Science, University of Queensland, Brisbane, QLD, Australia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "263",
+    "reference": [
+      {
+        "key": "ref1",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.jnca.2013.08.001"
+      },
+      {
+        "key": "ref2",
+        "volume-title": "Cloudflare\u2019s 2025 Q1 Ddos Threat Report",
+        "author": "Yoachimik",
+        "year": "2025"
+      },
+      {
+        "key": "ref3",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/COMST.2020.2989695"
+      },
+      {
+        "key": "ref4",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.17487/rfc3954"
+      },
+      {
+        "key": "ref5",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.cose.2017.05.009"
+      },
+      {
+        "key": "ref6",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.jnca.2018.05.004"
+      },
+      {
+        "key": "ref7",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ACCESS.2021.3129775"
+      },
+      {
+        "key": "ref8",
+        "first-page": "229",
+        "article-title": "Snort: Lightweight intrusion detection for networks",
+        "volume-title": "Proc. Lisa",
+        "volume": "99",
+        "author": "Roesch"
+      },
+      {
+        "key": "ref9",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1186/s42400-021-00103-8"
+      },
+      {
+        "key": "ref10",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.jpdc.2023.05.001"
+      },
+      {
+        "key": "ref11",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TNSM.2022.3157344"
+      },
+      {
+        "key": "ref12",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.5120/13715-1478"
+      },
+      {
+        "key": "ref13",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ICDMW.2018.00008"
+      },
+      {
+        "key": "ref14",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/3465481.3470065"
+      },
+      {
+        "key": "ref15",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/CCST.2014.6987012"
+      },
+      {
+        "key": "ref16",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/BADGERS.2015.014"
+      },
+      {
+        "key": "ref17",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3390/jsan12050067"
+      },
+      {
+        "key": "ref18",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1186/s40537-023-00834-0"
+      },
+      {
+        "key": "ref19",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.eswa.2023.122564"
+      },
+      {
+        "key": "ref20",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/978-3-030-72802-1_9"
+      },
+      {
+        "key": "ref21",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/s11036-021-01843-0"
+      },
+      {
+        "key": "ref22",
+        "volume-title": "NetFlow V3 NIDS Datasets\u2014The University of Queensland",
+        "year": "2025"
+      },
+      {
+        "key": "ref23",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1162/neco.1997.9.8.1735"
+      },
+      {
+        "key": "ref24",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3390/app12167986"
+      },
+      {
+        "key": "ref25",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.48550/ARXIV.1706.03762"
+      },
+      {
+        "key": "ref26",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.29172/7c2a6982-6d72-4cd8-bba6-2fccb06a7011"
+      },
+      {
+        "key": "ref27",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.heliyon.2020.e04262"
+      },
+      {
+        "key": "ref28",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.bdr.2022.100359"
+      },
+      {
+        "key": "ref29",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.cose.2025.104536"
+      },
+      {
+        "key": "ref30",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/CISDA.2009.5356528"
+      },
+      {
+        "key": "ref31",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/MilCIS.2015.7348942"
+      },
+      {
+        "key": "ref32",
+        "first-page": "4765",
+        "article-title": "A unified approach to interpreting model predictions",
+        "volume-title": "Proc. Adv. Neural Inf. Process. Syst.",
+        "author": "Lundberg"
+      },
+      {
+        "key": "ref33",
+        "article-title": "Flow size difference\u2019 can make a difference: Detecting malicious TCP network flows based on Benford\u2019s law",
+        "author": "Iorliam",
+        "year": "2016",
+        "journal-title": "arXiv:1609.04214"
+      },
+      {
+        "key": "ref34",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/CNS.2014.6997492"
+      },
+      {
+        "key": "ref35",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/JSYST.2014.2348567"
+      },
+      {
+        "key": "ref36",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/SADFE.2005.26"
+      },
+      {
+        "key": "ref37",
+        "volume-title": "Inter-arrival time intrusion-detection technique to provide enhanced cybersecurity, July 3 2018",
+        "author": "Gross",
+        "year": "2018"
+      },
+      {
+        "key": "ref38",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/1879141.1879175"
+      },
+      {
+        "key": "ref39",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/1644893.1644918"
+      },
+      {
+        "key": "ref40",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.21236/ADA439086"
+      },
+      {
+        "key": "ref41",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.jnca.2012.12.020"
+      },
+      {
+        "key": "ref42",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TrustCom50675.2020.00058"
+      },
+      {
+        "key": "ref43",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ACCESS.2019.2905041"
+      },
+      {
+        "key": "ref44",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/COMST.2021.3086475"
+      },
+      {
+        "key": "ref45",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TIFS.2025.3530702"
+      },
+      {
+        "key": "ref46",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3390/rs15143611"
+      },
+      {
+        "key": "ref47",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/ACCESS.2020.2987977"
+      },
+      {
+        "key": "ref48",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.5220/0006639801080116"
+      },
+      {
+        "key": "ref49",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.scs.2021.102994"
+      },
+      {
+        "key": "ref50",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.future.2019.05.041"
+      },
+      {
+        "key": "ref51",
+        "volume-title": "NProbe, an Extensible Netflow V5/V9/IPFIX Probe for IPV4/V6",
+        "year": "2017"
+      },
+      {
+        "key": "ref52",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/LCN65610.2025.11146352"
+      },
+      {
+        "key": "ref53",
+        "doi-asserted-by": "crossref",
+        "DOI": "10.2139/ssrn.4647372",
+        "volume-title": "An Evaluation of Preprocessing Methods for Machine Learning Based NIDS",
+        "author": "Manocchio",
+        "year": "2023"
+      },
+      {
+        "key": "ref54",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/j.dcan.2022.08.012"
+      },
+      {
+        "key": "ref55",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1186/s13635-023-00139-y"
+      }
+    ],
+    "container-title": [
+      "IEEE Access"
+    ],
+    "original-title": [],
+    "link": [
+      {
+        "URL": "http://xplorestaging.ieee.org/ielx8/6287639/11323511/11498288.pdf?arnumber=11498288",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          5,
+          8
+        ]
+      ],
+      "date-time": "2026-05-08T19:40:57Z",
+      "timestamp": 1778269257000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://ieeexplore.ieee.org/document/11498288/"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "references-count": 55,
+    "URL": "https://doi.org/10.1109/access.2026.3688204",
+    "relation": {},
+    "ISSN": [
+      "2169-3536"
+    ],
+    "issn-type": [
+      {
+        "value": "2169-3536",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    }
+  },
+  "10.1023/A:1010933404324": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          8
+        ]
+      ],
+      "date-time": "2026-12-08T00:49:46Z",
+      "timestamp": 1796690986665,
+      "version": "4.11.3"
+    },
+    "reference-count": 17,
+    "publisher": "Springer Science and Business Media LLC",
+    "issue": "1",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2001,
+              10,
+              1
+            ]
+          ],
+          "date-time": "2001-10-01T00:00:00Z",
+          "timestamp": 1001894400000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2001,
+              10,
+              1
+            ]
+          ],
+          "date-time": "2001-10-01T00:00:00Z",
+          "timestamp": 1001894400000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://www.springernature.com/gp/researchers/text-and-data-mining"
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "link.springer.com"
+      ],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "Machine Learning"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2001,
+          10
+        ]
+      ]
+    },
+    "DOI": "10.1023/a:1010933404324",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2002,
+          12,
+          22
+        ]
+      ],
+      "date-time": "2002-12-22T23:10:54Z",
+      "timestamp": 1040598654000
+    },
+    "page": "5-32",
+    "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 128557,
+    "title": [
+      "Random Forests"
+    ],
+    "prefix": "10.1007",
+    "volume": "45",
+    "author": [
+      {
+        "given": "Leo",
+        "family": "Breiman",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "297",
+    "reference": [
+      {
+        "key": "354300_CR1",
+        "doi-asserted-by": "crossref",
+        "first-page": "1545",
+        "DOI": "10.1162/neco.1997.9.7.1545",
+        "volume": "9",
+        "author": "Y. Amit",
+        "year": "1997",
+        "unstructured": "Amit, Y. & Geman, D. (1997). Shape quantization and recognition with randomized trees. Neural Computation, 9, 1545\u20131588.",
+        "journal-title": "Neural Computation"
+      },
+      {
+        "key": "354300_CR2",
+        "unstructured": "Amit, Y., Blanchard, G., & Wilder, K. (1999). Multiple randomized classifiers: MRCL Technical Report, Department of Statistics, University of Chicago."
+      },
+      {
+        "key": "354300_CR3",
+        "doi-asserted-by": "crossref",
+        "first-page": "105",
+        "DOI": "10.1023/A:1007515423169",
+        "volume": "36",
+        "author": "E. Bauer",
+        "year": "1999",
+        "unstructured": "Bauer, E. & Kohavi, R. (1999). An empirical comparison of voting classification algorithms. Machine Learning, 36(1/2), 105\u2013139.",
+        "journal-title": "Machine Learning"
+      },
+      {
+        "issue": "2",
+        "key": "354300_CR4",
+        "doi-asserted-by": "crossref",
+        "first-page": "123",
+        "DOI": "10.1023/A:1018054314350",
+        "volume": "26",
+        "author": "L. Breiman",
+        "year": "1996",
+        "unstructured": "Breiman, L. (1996a). Bagging predictors. Machine Learning 26(2), 123\u2013140.",
+        "journal-title": "Machine Learning"
+      },
+      {
+        "key": "354300_CR5",
+        "unstructured": "Breiman, L. (1996b). Out-of-bag estimation, ftp.stat.berkeley.edu/pub/users/breiman/OOBestimation.ps"
+      },
+      {
+        "key": "354300_CR6",
+        "doi-asserted-by": "crossref",
+        "first-page": "801",
+        "DOI": "10.1214/aos/1024691079",
+        "volume": "26",
+        "author": "L. Breiman",
+        "year": "1998",
+        "unstructured": "Breiman, L. (1998a). Arcing classifiers (discussion paper). Annals of Statistics, 26, 801\u2013824.",
+        "journal-title": "Annals of Statistics"
+      },
+      {
+        "key": "354300_CR7",
+        "unstructured": "Breiman. L. (1998b). Randomizing outputs to increase prediction accuracy. Technical Report 518, May 1, 1998, Statistics Department, UCB (in press, Machine Learning)."
+      },
+      {
+        "key": "354300_CR8",
+        "unstructured": "Breiman, L. 1999. Using adaptive bagging to debias regressions. Technical Report 547, Statistics Dept. UCB."
+      },
+      {
+        "key": "354300_CR9",
+        "unstructured": "Breiman, L. 2000. Some infinity theory for predictor ensembles. Technical Report 579, Statistics Dept. UCB."
+      },
+      {
+        "key": "354300_CR10",
+        "unstructured": "Dietterich, T. (1998). An experimental comparison of three methods for constructing ensembles of decision trees: Bagging, boosting and randomization, Machine Learning, 1\u201322."
+      },
+      {
+        "key": "354300_CR11",
+        "unstructured": "Freund, Y. & Schapire, R. (1996). Experiments with a new boosting algorithm, Machine Learning: Proceedings of the Thirteenth International Conference, 148\u2013156."
+      },
+      {
+        "key": "354300_CR12",
+        "unstructured": "Grove, A. & Schuurmans, D. (1998). Boosting in the limit: Maximizing the margin of learned ensembles. In Proceedings of the Fifteenth National Conference on Artificial Intelligence (AAAI-98)."
+      },
+      {
+        "issue": "8",
+        "key": "354300_CR13",
+        "doi-asserted-by": "crossref",
+        "first-page": "832",
+        "DOI": "10.1109/34.709601",
+        "volume": "20",
+        "author": "T. K. Ho",
+        "year": "1998",
+        "unstructured": "Ho, T. K. (1998). The random subspace method for constructing decision forests. IEEE Trans. on Pattern Analysis and Machine Intelligence, 20(8), 832\u2013844.",
+        "journal-title": "IEEE Trans. on Pattern Analysis and Machine Intelligence"
+      },
+      {
+        "issue": "5",
+        "key": "354300_CR14",
+        "doi-asserted-by": "crossref",
+        "first-page": "473",
+        "DOI": "10.1109/34.857004",
+        "volume": "22",
+        "author": "E. Kleinberg",
+        "year": "2000",
+        "unstructured": "Kleinberg, E. (2000). On the algorithmic implementation of stochastic discrimination. IEEE Trans. on Pattern Analysis and Machine Intelligence, 22(5), 473\u2013490.",
+        "journal-title": "IEEE Trans. on Pattern Analysis and Machine Intelligence"
+      },
+      {
+        "issue": "5",
+        "key": "354300_CR15",
+        "first-page": "1651",
+        "volume": "26",
+        "author": "R. Schapire",
+        "year": "1998",
+        "unstructured": "Schapire, R., Freund, Y., Bartlett, P., & Lee,W. (1998). Boosting the margin:Anewexplanation for the effectiveness of voting methods. Annals of Statistics, 26(5), 1651\u20131686.",
+        "journal-title": "Annals of Statistics"
+      },
+      {
+        "key": "354300_CR16",
+        "unstructured": "Tibshirani, R. (1996). Bias, variance, and prediction error for classification rules. Technical Report, Statistics Department, University of Toronto."
+      },
+      {
+        "key": "354300_CR17",
+        "unstructured": "Wolpert, D. H. & Macready, W. G. (1997). An efficient method to estimate Bagging's generalization error (in press, Machine Learning)."
+      }
+    ],
+    "container-title": [
+      "Machine Learning"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://link.springer.com/content/pdf/10.1023/A:1010933404324.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://link.springer.com/article/10.1023/A:1010933404324/fulltext.html",
+        "content-type": "text/html",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://link.springer.com/content/pdf/10.1023/A:1010933404324.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          7,
+          10
+        ]
+      ],
+      "date-time": "2025-07-10T11:46:28Z",
+      "timestamp": 1752147988000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://link.springer.com/10.1023/A:1010933404324"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2001,
+          10
+        ]
+      ]
+    },
+    "references-count": 17,
+    "journal-issue": {
+      "issue": "1",
+      "published-print": {
+        "date-parts": [
+          [
+            2001,
+            10
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "354300"
+    ],
+    "URL": "https://doi.org/10.1023/a:1010933404324",
+    "relation": {},
+    "ISSN": [
+      "0885-6125",
+      "1573-0565"
+    ],
+    "issn-type": [
+      {
+        "value": "0885-6125",
+        "type": "print"
+      },
+      {
+        "value": "1573-0565",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2001,
+          10
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "This content has been made available to all.",
+        "name": "free",
+        "label": "Free to read"
+      }
+    ]
+  },
+  "10.1145/335191.335437": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          28
+        ]
+      ],
+      "date-time": "2026-11-28T17:59:59Z",
+      "timestamp": 1795888799591,
+      "version": "4.11.3"
+    },
+    "reference-count": 17,
+    "publisher": "Association for Computing Machinery (ACM)",
+    "issue": "2",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2000,
+              5,
+              16
+            ]
+          ],
+          "date-time": "2000-05-16T00:00:00Z",
+          "timestamp": 958435200000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://www.acm.org/publications/policies/copyright_policy#Background"
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "dl.acm.org"
+      ],
+      "crossmark-restriction": true
+    },
+    "short-container-title": [
+      "SIGMOD Rec."
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2000,
+          6
+        ]
+      ]
+    },
+    "abstract": "<jats:p>\n                    In this paper, we propose a novel formulation for distance-based\n                    <jats:italic>outliers</jats:italic>\n                    that is based on the distance of a point from its\n                    <jats:italic>\n                      k\n                      <jats:sup>th</jats:sup>\n                    </jats:italic>\n                    nearest neighbor. We rank each point on the basis of its distance to its\n                    <jats:italic>\n                      k\n                      <jats:sup>th</jats:sup>\n                    </jats:italic>\n                    nearest neighbor and declare the top\n                    <jats:italic>n</jats:italic>\n                    points in this ranking to be outliers. In addition to developing relatively straightforward solutions to finding such outliers based on the classical nested-loop join and index join algorithms, we develop a highly efficient\n                    <jats:italic>partition-based</jats:italic>\n                    algorithm for mining outliers. This algorithm first partitions the input data set into disjoint subsets, and then prunes entire partitions as soon as it is determined that they cannot contain outliers. This results in substantial savings in computation. We present the results of an extensive experimental study on real-life and synthetic data sets. The results from a real-life NBA database highlight and reveal several expected and unexpected aspects of the database. The results from a study on synthetic data sets demonstrate that the partition-based algorithm scales well with respect to both data set size and data set dimensionality.\n                  </jats:p>",
+    "DOI": "10.1145/335191.335437",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2005,
+          11,
+          9
+        ]
+      ],
+      "date-time": "2005-11-09T17:23:27Z",
+      "timestamp": 1131557007000
+    },
+    "page": "427-438",
+    "update-policy": "https://doi.org/10.1145/crossmark-policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 701,
+    "title": [
+      "Efficient algorithms for mining outliers from large data sets"
+    ],
+    "prefix": "10.1145",
+    "volume": "29",
+    "author": [
+      {
+        "given": "Sridhar",
+        "family": "Ramaswamy",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Epiphany Inc., Palo Alto, CA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Rajeev",
+        "family": "Rastogi",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Bell Laboratories, Murray Hill, NJ"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Kyuseok",
+        "family": "Shim",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Korea Advanced Institute of Science and Technology and Advanced Information Technology Research Center at KAIST, Taejon, KOREA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "320",
+    "published-online": {
+      "date-parts": [
+        [
+          2000,
+          5,
+          16
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "e_1_2_1_1_2",
+        "volume-title": "Portland",
+        "author": "Arning A.",
+        "year": "1996",
+        "unstructured": "A. Arning , Rakesh Agrawal , and R Raghavan . A linear method for deviation detection in large databases. In Int'l Conference on Knowledge Discovery in Databases and Data Mining (KDD-95) , Portland , Oregon , August 1996 . A. Arning, Rakesh Agrawal, and R Raghavan. A linear method for deviation detection in large databases. In Int'l Conference on Knowledge Discovery in Databases and Data Mining (KDD-95), Portland, Oregon, August 1996."
+      },
+      {
+        "key": "e_1_2_1_2_2",
+        "volume-title": "Fast Discovery of Association Rules",
+        "author": "Agrawal Rakesh",
+        "year": "1995",
+        "unstructured": "Rakesh Agrawal , Heikki Mannila , Ramakrishnan Srikant , Hannu Toivonen , and A. Inkeri Verkamo . Fast Discovery of Association Rules , chapter 14. 1995 . Rakesh Agrawal, Heikki Mannila, Ramakrishnan Srikant, Hannu Toivonen, and A. Inkeri Verkamo. Fast Discovery of Association Rules, chapter 14. 1995."
+      },
+      {
+        "key": "e_1_2_1_3_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/342009.335388"
+      },
+      {
+        "key": "e_1_2_1_4_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/93597.98741"
+      },
+      {
+        "key": "e_1_2_1_5_2",
+        "volume-title": "Outliers in Statistical Data",
+        "author": "Barnett V.",
+        "year": "1994",
+        "unstructured": "V. Barnett and T. Lewis . Outliers in Statistical Data . John Wiley and Sons , New York , 1994 . V. Barnett and T. Lewis. Outliers in Statistical Data. John Wiley and Sons, New York, 1994."
+      },
+      {
+        "key": "e_1_2_1_6_2",
+        "volume-title": "Montreal",
+        "author": "Ester Martin",
+        "year": "1995",
+        "unstructured": "Martin Ester , Hans-Peter Kriegel , and Xiaowei Xu . A database interface for clustering in large spatial databases. In Int'l Conference on Knowledge Discovery in Databases and Data Mining (KDD-95) , Montreal , Canada , August 1995 . Martin Ester, Hans-Peter Kriegel, and Xiaowei Xu. A database interface for clustering in large spatial databases. In Int'l Conference on Knowledge Discovery in Databases and Data Mining (KDD-95), Montreal, Canada, August 1995."
+      },
+      {
+        "key": "e_1_2_1_7_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/276304.276312"
+      },
+      {
+        "key": "e_1_2_1_8_2",
+        "volume-title": "Algorithms for Clustering Data",
+        "author": "Jain Anil K.",
+        "year": "1988",
+        "unstructured": "Anil K. Jain and Richard C. Dubes . Algorithms for Clustering Data . Prentice Hall , Englewood Cliffs , New Jersey, 1988 . Anil K. Jain and Richard C. Dubes. Algorithms for Clustering Data. Prentice Hall, Englewood Cliffs, New Jersey, 1988."
+      },
+      {
+        "key": "e_1_2_1_9_2",
+        "first-page": "392",
+        "volume-title": "Proc. of the VLDB Conference",
+        "author": "Knorr Edwin",
+        "year": "1998",
+        "unstructured": "Edwin Knorr and Raymond Ng . Algorithms for mining distance-based outliers in large datasets . In Proc. of the VLDB Conference , pages 392 - 403 , New York, USA , September 1998 . Edwin Knorr and Raymond Ng. Algorithms for mining distance-based outliers in large datasets. In Proc. of the VLDB Conference, pages 392-403, New York, USA, September 1998."
+      },
+      {
+        "key": "e_1_2_1_10_2",
+        "first-page": "211",
+        "volume-title": "Proc. of the VLDB Conference",
+        "author": "Knorr Edwin",
+        "year": "1999",
+        "unstructured": "Edwin Knorr and Raymond Ng . Finding intensional knowledge of distance-based outliers . In Proc. of the VLDB Conference , pages 211 - 222 , Edinburgh, UK , September 1999 . Edwin Knorr and Raymond Ng. Finding intensional knowledge of distance-based outliers. In Proc. of the VLDB Conference, pages 211-222, Edinburgh, UK, September 1999."
+      },
+      {
+        "key": "e_1_2_1_11_2",
+        "volume-title": "Proc. of the VLDB Conference",
+        "author": "Raymond",
+        "year": "1994",
+        "unstructured": "Raymond T. Ng and Jiawei Han. Efficient and effective clustering methods for spatial data mining . In Proc. of the VLDB Conference , Santiago, Chile , September 1994 . Raymond T. Ng and Jiawei Han. Efficient and effective clustering methods for spatial data mining. In Proc. of the VLDB Conference, Santiago, Chile, September 1994."
+      },
+      {
+        "key": "e_1_2_1_12_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/223784.223794"
+      },
+      {
+        "key": "e_1_2_1_13_2",
+        "volume-title": "Bell Laboratories",
+        "author": "Ramaswamy Sridhar",
+        "year": "1998",
+        "unstructured": "Sridhar Ramaswamy , Rajeev Rastogi , and Kyuseok Shim . Efficient algorithms for mining outliers from large data sets. Technical report , Bell Laboratories , Murray Hill , 1998 . Sridhar Ramaswamy, Rajeev Rastogi, and Kyuseok Shim. Efficient algorithms for mining outliers from large data sets. Technical report, Bell Laboratories, Murray Hill, 1998."
+      },
+      {
+        "key": "e_1_2_1_14_2",
+        "volume-title": "Proc. of the Int'l Conf. on Vet7 Large Data Bases",
+        "author": "Rastogi Rajeev",
+        "year": "1998",
+        "unstructured": "Rajeev Rastogi and Kyuseok Shim . Public : A decision tree classifier that integrates building and pruning . In Proc. of the Int'l Conf. on Vet7 Large Data Bases , New York , 1998 . Rajeev Rastogi and Kyuseok Shim. Public: A decision tree classifier that integrates building and pruning. In Proc. of the Int'l Conf. on Vet7 Large Data Bases, New York, 1998."
+      },
+      {
+        "key": "e_1_2_1_15_2",
+        "volume-title": "The Design and Analysis of Spatial Data Structures",
+        "author": "Samet H.",
+        "year": "1989",
+        "unstructured": "H. Samet . The Design and Analysis of Spatial Data Structures . Addison-Wesley , 1989 . H. Samet. The Design and Analysis of Spatial Data Structures. Addison-Wesley, 1989."
+      },
+      {
+        "key": "e_1_2_1_16_2",
+        "volume-title": "Proc. of the Sixth Int'l Conference on Extending Database Technology (EDBT)",
+        "author": "Sarawagi S.",
+        "year": "1998",
+        "unstructured": "S. Sarawagi , R. Agrawal , and N. Megiddo . Discoverydriven exploration of olap data cubes . In Proc. of the Sixth Int'l Conference on Extending Database Technology (EDBT) , Valencia, Spain , March 1998 . S. Sarawagi, R. Agrawal, and N. Megiddo. Discoverydriven exploration of olap data cubes. In Proc. of the Sixth Int'l Conference on Extending Database Technology (EDBT), Valencia, Spain, March 1998."
+      },
+      {
+        "key": "e_1_2_1_17_2",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1145/233269.233324"
+      }
+    ],
+    "container-title": [
+      "ACM SIGMOD Record"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://dl.acm.org/doi/10.1145/335191.335437",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://dl.acm.org/doi/pdf/10.1145/335191.335437",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          6,
+          17
+        ]
+      ],
+      "date-time": "2025-06-17T19:13:04Z",
+      "timestamp": 1750187584000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://dl.acm.org/doi/10.1145/335191.335437"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2000,
+          5,
+          16
+        ]
+      ]
+    },
+    "references-count": 17,
+    "journal-issue": {
+      "issue": "2",
+      "published-print": {
+        "date-parts": [
+          [
+            2000,
+            6
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "10.1145/335191.335437"
+    ],
+    "URL": "https://doi.org/10.1145/335191.335437",
+    "relation": {
+      "is-identical-to": [
+        {
+          "id-type": "doi",
+          "id": "10.1145/342009.335437",
+          "asserted-by": "subject"
+        }
+      ]
+    },
+    "ISSN": [
+      "0163-5808"
+    ],
+    "issn-type": [
+      {
+        "value": "0163-5808",
+        "type": "print"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2000,
+          5,
+          16
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "2000-05-16",
+        "order": 2,
+        "name": "published",
+        "label": "Published",
+        "group": {
+          "name": "publication_history",
+          "label": "Publication History"
+        }
+      }
+    ]
+  }
+}

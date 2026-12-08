@@ -1,0 +1,10 @@
+{
+  "held_out": "Backdoor",
+  "seed": 43,
+  "model": "EdgeMLP",
+  "fit_seconds": 2.7063053000019863,
+  "all_scoring_seconds": 0.024159599968697876,
+  "graph_build_seconds_both_versions": 0.5586446999805048,
+  "selected_epoch": 3,
+  "parameters": 9665
+}

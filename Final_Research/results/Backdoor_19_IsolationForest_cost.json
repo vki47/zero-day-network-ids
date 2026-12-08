@@ -1,0 +1,10 @@
+{
+  "held_out": "Backdoor",
+  "seed": 19,
+  "model": "IsolationForest",
+  "fit_seconds": 0.5403397000045516,
+  "all_scoring_seconds": 0.7386571999522857,
+  "graph_build_seconds_both_versions": 0.5586446999805048,
+  "selected_epoch": 0,
+  "parameters": null
+}

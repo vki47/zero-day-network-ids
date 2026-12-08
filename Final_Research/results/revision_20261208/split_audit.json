@@ -1,0 +1,115 @@
+{
+  "raw_rows_verified": 2365424,
+  "raw_sha256_verified": "4ebb97bd74412d566137d95a6fc3ffd8f374f1cf8cfe204d007848e7a668f9b5",
+  "class_counts_verified": {
+    "Benign": 2237731,
+    "Exploits": 42748,
+    "Fuzzers": 33816,
+    "Generic": 19651,
+    "Reconnaissance": 17074,
+    "Backdoor": 4659,
+    "DoS": 5980,
+    "Shellcode": 2381,
+    "Analysis": 1226,
+    "Worms": 158
+  },
+  "splits": [
+    {
+      "selection_seed": 20261208,
+      "design": "chronological",
+      "rows": 94654,
+      "test_rows": 15180,
+      "test_attacks": 1774,
+      "windows": {
+        "train": 39,
+        "development": 10,
+        "calibration": 10,
+        "test": 13
+      },
+      "strict_new_host_test_rows": 0,
+      "strict_new_host_test_attacks": 0,
+      "window_and_feature_hash_intersections": 0
+    },
+    {
+      "selection_seed": 20261208,
+      "design": "grouped_random",
+      "rows": 95465,
+      "test_rows": 15690,
+      "test_attacks": 656,
+      "windows": {
+        "train": 39,
+        "development": 10,
+        "calibration": 10,
+        "test": 13
+      },
+      "strict_new_host_test_rows": 0,
+      "strict_new_host_test_attacks": 0,
+      "window_and_feature_hash_intersections": 0
+    },
+    {
+      "selection_seed": 20261209,
+      "design": "chronological",
+      "rows": 99260,
+      "test_rows": 13902,
+      "test_attacks": 1739,
+      "windows": {
+        "train": 39,
+        "development": 10,
+        "calibration": 10,
+        "test": 12
+      },
+      "strict_new_host_test_rows": 1,
+      "strict_new_host_test_attacks": 0,
+      "window_and_feature_hash_intersections": 0
+    },
+    {
+      "selection_seed": 20261209,
+      "design": "grouped_random",
+      "rows": 100944,
+      "test_rows": 12086,
+      "test_attacks": 769,
+      "windows": {
+        "train": 39,
+        "development": 10,
+        "calibration": 10,
+        "test": 12
+      },
+      "strict_new_host_test_rows": 0,
+      "strict_new_host_test_attacks": 0,
+      "window_and_feature_hash_intersections": 0
+    },
+    {
+      "selection_seed": 20261210,
+      "design": "chronological",
+      "rows": 97517,
+      "test_rows": 13179,
+      "test_attacks": 1365,
+      "windows": {
+        "train": 39,
+        "development": 10,
+        "calibration": 10,
+        "test": 12
+      },
+      "strict_new_host_test_rows": 0,
+      "strict_new_host_test_attacks": 0,
+      "window_and_feature_hash_intersections": 0
+    },
+    {
+      "selection_seed": 20261210,
+      "design": "grouped_random",
+      "rows": 97074,
+      "test_rows": 13934,
+      "test_attacks": 1366,
+      "windows": {
+        "train": 39,
+        "development": 10,
+        "calibration": 10,
+        "test": 12
+      },
+      "strict_new_host_test_rows": 1,
+      "strict_new_host_test_attacks": 0,
+      "window_and_feature_hash_intersections": 0
+    }
+  ],
+  "limitations": "RF-only sensitivity; selections may overlap; not independent datasets or campaign splits"
+}

@@ -1,0 +1,3127 @@
+{
+  "checkpoints_replayed": 120,
+  "elapsed_seconds": 103.59667550004087,
+  "all_passed": true,
+  "details": [
+    {
+      "checkpoint": "Backdoor_19_Autoencoder.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9714,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 9899,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Backdoor_19_EdgeMLP.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9714,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 9899,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Backdoor_19_EGraphSAGE.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9714,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 9899,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Backdoor_19_IsolationForest.joblib",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9714,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 9899,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 5.551115123125783e-17
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Backdoor_19_RewiredSAGE.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9714,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 9899,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Backdoor_43_Autoencoder.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9714,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 9899,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Backdoor_43_EdgeMLP.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9714,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 9899,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Backdoor_43_EGraphSAGE.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9714,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 9899,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Backdoor_43_IsolationForest.joblib",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9714,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 9899,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 5.551115123125783e-17
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Backdoor_43_RewiredSAGE.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9714,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 9899,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Backdoor_7_Autoencoder.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9714,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 9899,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Backdoor_7_EdgeMLP.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9714,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 9899,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Backdoor_7_EGraphSAGE.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9714,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 9899,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Backdoor_7_IsolationForest.joblib",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9714,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 9899,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 5.551115123125783e-17
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Backdoor_7_RewiredSAGE.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9714,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 9899,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "DoS_19_Autoencoder.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9695,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10135,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "DoS_19_EdgeMLP.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9695,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10135,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "DoS_19_EGraphSAGE.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9695,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10135,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "DoS_19_IsolationForest.joblib",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9695,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10135,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 5.551115123125783e-17
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "DoS_19_RewiredSAGE.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9695,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10135,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "DoS_43_Autoencoder.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9695,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10135,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "DoS_43_EdgeMLP.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9695,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10135,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "DoS_43_EGraphSAGE.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9695,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10135,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "DoS_43_IsolationForest.joblib",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9695,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10135,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 5.551115123125783e-17
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "DoS_43_RewiredSAGE.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9695,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10135,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "DoS_7_Autoencoder.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9695,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10135,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "DoS_7_EdgeMLP.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9695,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10135,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "DoS_7_EGraphSAGE.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9695,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10135,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "DoS_7_IsolationForest.joblib",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9695,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10135,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 5.551115123125783e-17
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "DoS_7_RewiredSAGE.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9695,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10135,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 4.440892098500626e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Exploits_19_Autoencoder.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9507,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10031,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Exploits_19_EdgeMLP.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9507,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10031,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Exploits_19_EGraphSAGE.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9507,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10031,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Exploits_19_IsolationForest.joblib",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9507,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10031,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 5.551115123125783e-17
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Exploits_19_RewiredSAGE.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9507,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10031,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Exploits_43_Autoencoder.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9507,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10031,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Exploits_43_EdgeMLP.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9507,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10031,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Exploits_43_EGraphSAGE.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9507,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10031,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 3.552713678800501e-15
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Exploits_43_IsolationForest.joblib",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9507,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10031,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 5.551115123125783e-17
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Exploits_43_RewiredSAGE.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9507,
+          "maximum_absolute_error": 2.220446049250313e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10031,
+          "maximum_absolute_error": 2.220446049250313e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 2.220446049250313e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 2.220446049250313e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Exploits_7_Autoencoder.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9507,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10031,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Exploits_7_EdgeMLP.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9507,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10031,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Exploits_7_EGraphSAGE.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9507,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10031,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Exploits_7_IsolationForest.joblib",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9507,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10031,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 5.551115123125783e-17
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Exploits_7_RewiredSAGE.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9507,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10031,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 4.440892098500626e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Fuzzers_19_Autoencoder.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9567,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10039,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Fuzzers_19_EdgeMLP.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9567,
+          "maximum_absolute_error": 2.220446049250313e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10039,
+          "maximum_absolute_error": 2.220446049250313e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 2.220446049250313e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Fuzzers_19_EGraphSAGE.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9567,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10039,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Fuzzers_19_IsolationForest.joblib",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9567,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10039,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 5.551115123125783e-17
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Fuzzers_19_RewiredSAGE.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9567,
+          "maximum_absolute_error": 8.326672684688674e-17
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10039,
+          "maximum_absolute_error": 8.326672684688674e-17
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.326672684688674e-17
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.326672684688674e-17
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Fuzzers_43_Autoencoder.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9567,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10039,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Fuzzers_43_EdgeMLP.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9567,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10039,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Fuzzers_43_EGraphSAGE.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9567,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10039,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 4.440892098500626e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Fuzzers_43_IsolationForest.joblib",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9567,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10039,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 5.551115123125783e-17
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Fuzzers_43_RewiredSAGE.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9567,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10039,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Fuzzers_7_Autoencoder.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9567,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10039,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Fuzzers_7_EdgeMLP.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9567,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10039,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Fuzzers_7_EGraphSAGE.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9567,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10039,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Fuzzers_7_IsolationForest.joblib",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9567,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10039,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 5.551115123125783e-17
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Fuzzers_7_RewiredSAGE.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9567,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10039,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 4.440892098500626e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Generic_19_Autoencoder.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9698,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10134,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Generic_19_EdgeMLP.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9698,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10134,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Generic_19_EGraphSAGE.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9698,
+          "maximum_absolute_error": 2.220446049250313e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10134,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 2.220446049250313e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Generic_19_IsolationForest.joblib",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9698,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10134,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 5.551115123125783e-17
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Generic_19_RewiredSAGE.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9698,
+          "maximum_absolute_error": 8.326672684688674e-17
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10134,
+          "maximum_absolute_error": 8.326672684688674e-17
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.326672684688674e-17
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 9.71445146547012e-17
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Generic_43_Autoencoder.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9698,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10134,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Generic_43_EdgeMLP.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9698,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10134,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Generic_43_EGraphSAGE.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9698,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10134,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Generic_43_IsolationForest.joblib",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9698,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10134,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 5.551115123125783e-17
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Generic_43_RewiredSAGE.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9698,
+          "maximum_absolute_error": 2.220446049250313e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10134,
+          "maximum_absolute_error": 2.220446049250313e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 2.220446049250313e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 2.220446049250313e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Generic_7_Autoencoder.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9698,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10134,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Generic_7_EdgeMLP.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9698,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10134,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Generic_7_EGraphSAGE.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9698,
+          "maximum_absolute_error": 2.220446049250313e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10134,
+          "maximum_absolute_error": 2.220446049250313e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 2.220446049250313e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 2.220446049250313e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Generic_7_IsolationForest.joblib",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9698,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10134,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 5.551115123125783e-17
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Generic_7_RewiredSAGE.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9698,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10134,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 4.440892098500626e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Reconnaissance_19_Autoencoder.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9652,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10098,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Reconnaissance_19_EdgeMLP.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9652,
+          "maximum_absolute_error": 2.220446049250313e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10098,
+          "maximum_absolute_error": 2.220446049250313e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 2.220446049250313e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 2.220446049250313e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Reconnaissance_19_EGraphSAGE.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9652,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10098,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Reconnaissance_19_IsolationForest.joblib",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9652,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10098,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 5.551115123125783e-17
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Reconnaissance_19_RewiredSAGE.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9652,
+          "maximum_absolute_error": 8.326672684688674e-17
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10098,
+          "maximum_absolute_error": 8.326672684688674e-17
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.326672684688674e-17
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.326672684688674e-17
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Reconnaissance_43_Autoencoder.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9652,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10098,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Reconnaissance_43_EdgeMLP.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9652,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10098,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Reconnaissance_43_EGraphSAGE.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9652,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10098,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Reconnaissance_43_IsolationForest.joblib",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9652,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10098,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 5.551115123125783e-17
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Reconnaissance_43_RewiredSAGE.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9652,
+          "maximum_absolute_error": 2.220446049250313e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10098,
+          "maximum_absolute_error": 2.220446049250313e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 2.220446049250313e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 2.220446049250313e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Reconnaissance_7_Autoencoder.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9652,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10098,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Reconnaissance_7_EdgeMLP.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9652,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10098,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Reconnaissance_7_EGraphSAGE.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9652,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10098,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Reconnaissance_7_IsolationForest.joblib",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9652,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10098,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 5.551115123125783e-17
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Reconnaissance_7_RewiredSAGE.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9652,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10098,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Shellcode_19_Autoencoder.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9704,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10137,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Shellcode_19_EdgeMLP.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9704,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10137,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Shellcode_19_EGraphSAGE.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9704,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10137,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Shellcode_19_IsolationForest.joblib",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9704,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10137,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 5.551115123125783e-17
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Shellcode_19_RewiredSAGE.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9704,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10137,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Shellcode_43_Autoencoder.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9704,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10137,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Shellcode_43_EdgeMLP.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9704,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10137,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Shellcode_43_EGraphSAGE.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9704,
+          "maximum_absolute_error": 2.220446049250313e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10137,
+          "maximum_absolute_error": 2.220446049250313e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 4.440892098500626e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Shellcode_43_IsolationForest.joblib",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9704,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10137,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 5.551115123125783e-17
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Shellcode_43_RewiredSAGE.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9704,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10137,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Shellcode_7_Autoencoder.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9704,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10137,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Shellcode_7_EdgeMLP.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9704,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10137,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Shellcode_7_EGraphSAGE.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9704,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10137,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Shellcode_7_IsolationForest.joblib",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9704,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10137,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 5.551115123125783e-17
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Shellcode_7_RewiredSAGE.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9704,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10137,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 4.440892098500626e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Worms_19_Autoencoder.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9716,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10142,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Worms_19_EdgeMLP.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9716,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10142,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Worms_19_EGraphSAGE.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9716,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10142,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Worms_19_IsolationForest.joblib",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9716,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10142,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 5.551115123125783e-17
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Worms_19_RewiredSAGE.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9716,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10142,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Worms_43_Autoencoder.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9716,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10142,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Worms_43_EdgeMLP.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9716,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10142,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Worms_43_EGraphSAGE.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9716,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10142,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Worms_43_IsolationForest.joblib",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9716,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10142,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 5.551115123125783e-17
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Worms_43_RewiredSAGE.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9716,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10142,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Worms_7_Autoencoder.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9716,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10142,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Worms_7_EdgeMLP.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9716,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10142,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 1.7763568394002505e-15
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Worms_7_EGraphSAGE.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9716,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10142,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 8.881784197001252e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 8.881784197001252e-16
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Worms_7_IsolationForest.joblib",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9716,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10142,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 5.551115123125783e-17
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 5.551115123125783e-17
+        }
+      ],
+      "passed": true
+    },
+    {
+      "checkpoint": "Worms_7_RewiredSAGE.pt",
+      "partitions": [
+        {
+          "partition": "development",
+          "scores_replayed": 9716,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "calibration",
+          "scores_replayed": 10142,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "test",
+          "scores_replayed": 10905,
+          "maximum_absolute_error": 4.440892098500626e-16
+        },
+        {
+          "partition": "later",
+          "scores_replayed": 18120,
+          "maximum_absolute_error": 4.440892098500626e-16
+        }
+      ],
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "held_out": "Generic",
+  "seed": 7,
+  "model": "EGraphSAGE",
+  "fit_seconds": 8.56940899998881,
+  "all_scoring_seconds": 0.16331749997334555,
+  "graph_build_seconds_both_versions": 0.5107721000094898,
+  "selected_epoch": 1,
+  "parameters": 19265
+}

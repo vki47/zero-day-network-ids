@@ -1,0 +1,7 @@
+{
+  "label_independence": true,
+  "node_permutation_equivariance": true,
+  "edge_attribute_dependence": true,
+  "rewiring_preserves_directed_degrees": true,
+  "aggregation_matches_hand_computed_mean": true
+}

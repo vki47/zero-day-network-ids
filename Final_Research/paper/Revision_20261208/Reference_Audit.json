@@ -1,0 +1,178 @@
+[
+  {
+    "source_id": 1,
+    "citation": "F. T. Liu, K. M. Ting and Z.-H. Zhou. Isolation Forest. IEEE ICDM, pp. 413-422, 2008. DOI 10.1109/ICDM.2008.17.",
+    "url": "https://cs.nju.edu.cn/zhouzh/zhouzh.files/publication/icdm08b.pdf",
+    "checked": "2026-12-08",
+    "evidence": "https://cs.nju.edu.cn/zhouzh/zhouzh.files/publication/icdm08b.pdf",
+    "status": "Bibliographic record and relevant abstract/source checked"
+  },
+  {
+    "source_id": 2,
+    "citation": "W. L. Hamilton, R. Ying and J. Leskovec. Inductive Representation Learning on Large Graphs. NeurIPS 30, 2017.",
+    "url": "https://arxiv.org/abs/1706.02216",
+    "checked": "2026-12-08",
+    "evidence": "https://arxiv.org/abs/1706.02216",
+    "status": "Bibliographic record and relevant abstract/source checked"
+  },
+  {
+    "source_id": 3,
+    "citation": "W. W. Lo, S. Layeghy, M. Sarhan, M. Gallagher and M. Portmann. E-GraphSAGE: A Graph Neural Network based Intrusion Detection System for IoT. IEEE/IFIP NOMS, 2022. DOI 10.1109/NOMS54207.2022.9789878.",
+    "url": "https://arxiv.org/abs/2103.16329",
+    "checked": "2026-12-08",
+    "evidence": "https://arxiv.org/abs/2103.16329",
+    "status": "Bibliographic record and relevant abstract/source checked"
+  },
+  {
+    "source_id": 4,
+    "citation": "H. Hindy, R. Atkinson, C. Tachtatzis, J.-N. Colin, E. Bayne and X. Bellekens. Utilising Deep Learning Techniques for Effective Zero-Day Attack Detection. Electronics 9, 1684, 2020. DOI 10.3390/electronics9101684.",
+    "url": "https://strathprints.strath.ac.uk/74246/",
+    "checked": "2026-12-08",
+    "evidence": "https://strathprints.strath.ac.uk/74246/",
+    "status": "Bibliographic record and relevant abstract/source checked"
+  },
+  {
+    "source_id": 5,
+    "citation": "E. Caville, W. W. Lo, S. Layeghy and M. Portmann. Anomal-E: A Self-Supervised Network Intrusion Detection System based on Graph Neural Networks. Knowledge-Based Systems 258, 110030, 2022. DOI 10.1016/j.knosys.2022.110030.",
+    "url": "https://arxiv.org/abs/2207.06819",
+    "checked": "2026-12-08",
+    "evidence": "https://arxiv.org/abs/2207.06819",
+    "status": "Bibliographic record and relevant abstract/source checked"
+  },
+  {
+    "source_id": 6,
+    "citation": "E. Li, Z. Shang, O. Gungor and T. Rosing. SAFE: Self-Supervised Anomaly Detection Framework for Intrusion Detection. AAAI-25 AICS workshop, 2025.",
+    "url": "https://arxiv.org/abs/2502.07119",
+    "checked": "2026-12-08",
+    "evidence": "https://arxiv.org/abs/2502.07119",
+    "status": "Bibliographic record and relevant abstract/source checked"
+  },
+  {
+    "source_id": 7,
+    "citation": "L. Guerra, T. Chapuis, G. Duc, P. Mozharovskyi and V.-T. Nguyen. Self-Supervised Learning of Graph Representations for Network Intrusion Detection. NeurIPS 38, 2025.",
+    "url": "https://papers.nips.cc/paper_files/paper/2025/hash/9ddb13ae9150f99298065d889f951014-Abstract-Conference.html",
+    "checked": "2026-12-08",
+    "evidence": "https://papers.nips.cc/paper_files/paper/2025/hash/9ddb13ae9150f99298065d889f951014-Abstract-Conference.html",
+    "status": "Bibliographic record and relevant abstract/source checked"
+  },
+  {
+    "source_id": 8,
+    "citation": "M. Luay, S. Layeghy, N. Noorbin, M. Sarhan, G. Kulatilleke, N. Moustafa and M. Portmann. Time Matters: Temporal NetFlow Features for ML-Based Network Intrusion Detection. IEEE Access 14, pp. 66899-66913, 2026. DOI 10.1109/ACCESS.2026.3688204.",
+    "url": "https://ieeexplore.ieee.org/document/11498288/",
+    "checked": "2026-12-08",
+    "evidence": "https://about.uq.edu.au/experts-publication/24474/4748?page=0",
+    "status": "Bibliographic record and relevant abstract/source checked"
+  },
+  {
+    "source_id": 9,
+    "citation": "University of Queensland. ML-Based NIDS Datasets and NF-UNSW-NB15-v3 open-access delivery record. Accessed 30 September 2026.",
+    "url": "https://staff.itee.uq.edu.au/marius/NIDS_datasets/",
+    "checked": "2026-12-08",
+    "evidence": "https://staff.itee.uq.edu.au/marius/NIDS_datasets/",
+    "status": "Bibliographic record and relevant abstract/source checked"
+  },
+  {
+    "source_id": 10,
+    "citation": "A. N. Angelopoulos and S. Bates. A Gentle Introduction to Conformal Prediction and Distribution-Free Uncertainty Quantification. arXiv 2107.07511, version 6, 2022.",
+    "url": "https://arxiv.org/abs/2107.07511",
+    "checked": "2026-12-08",
+    "evidence": "https://arxiv.org/abs/2107.07511",
+    "status": "Bibliographic record and relevant abstract/source checked"
+  },
+  {
+    "source_id": 11,
+    "citation": "W. W. Lo. E-GraphSAGE reference implementation. Public GitHub repository, Apache-2.0 license. Accessed 30 September 2026.",
+    "url": "https://github.com/waimorris/E-GraphSAGE",
+    "checked": "2026-12-08",
+    "evidence": "https://github.com/waimorris/E-GraphSAGE",
+    "status": "Bibliographic record and relevant abstract/source checked"
+  },
+  {
+    "source_id": 12,
+    "citation": "scikit-learn developers. IsolationForest API documentation, version 1.9.1. Accessed 3 October 2026.",
+    "url": "https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.IsolationForest.html",
+    "checked": "2026-12-08",
+    "evidence": "https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.IsolationForest.html",
+    "status": "Bibliographic record and relevant abstract/source checked"
+  },
+  {
+    "source_id": 13,
+    "citation": "N. Moustafa and J. Slay. UNSW-NB15: a comprehensive data set for network intrusion detection systems (UNSW-NB15 network data set). IEEE MilCIS, pp. 1-6, 2015. DOI 10.1109/MilCIS.2015.7348942.",
+    "url": "https://research.unsw.edu.au/projects/unsw-nb15-dataset",
+    "checked": "2026-12-08",
+    "evidence": "https://research.unsw.edu.au/projects/unsw-nb15-dataset",
+    "status": "Bibliographic record and relevant abstract/source checked"
+  },
+  {
+    "source_id": 14,
+    "citation": "M. Sarhan, S. Layeghy, N. Moustafa and M. Portmann. NetFlow Datasets for Machine Learning-Based Network Intrusion Detection Systems. Big Data Technologies and Applications, pp. 117-135, 2021. DOI 10.1007/978-3-030-72802-1_9.",
+    "url": "https://arxiv.org/abs/2011.09144",
+    "checked": "2026-12-08",
+    "evidence": "https://arxiv.org/abs/2011.09144",
+    "status": "Bibliographic record and relevant abstract/source checked"
+  },
+  {
+    "source_id": 15,
+    "citation": "R. Sommer and V. Paxson. Outside the Closed World: On Using Machine Learning for Network Intrusion Detection. IEEE Symposium on Security and Privacy, pp. 305-316, 2010. DOI 10.1109/SP.2010.25.",
+    "url": "https://doi.org/10.1109/SP.2010.25",
+    "checked": "2026-12-08",
+    "evidence": "https://doi.org/10.1109/SP.2010.25",
+    "status": "DOI metadata checked; publisher/full-text access limited"
+  },
+  {
+    "source_id": 16,
+    "citation": "D. Arp, E. Quiring, F. Pendlebury, A. Warnecke, F. Pierazzi, C. Wressnegger, L. Cavallaro and K. Rieck. Dos and Don'ts of Machine Learning in Computer Security. 31st USENIX Security Symposium, pp. 3971-3988, 2022.",
+    "url": "https://www.usenix.org/conference/usenixsecurity22/presentation/arp",
+    "checked": "2026-12-08",
+    "evidence": "https://www.usenix.org/conference/usenixsecurity22/presentation/arp",
+    "status": "Bibliographic record and relevant abstract/source checked"
+  },
+  {
+    "source_id": 17,
+    "citation": "Y. Mirsky, T. Doitshman, Y. Elovici and A. Shabtai. Kitsune: An Ensemble of Autoencoders for Online Network Intrusion Detection. NDSS, 2018.",
+    "url": "https://arxiv.org/abs/1802.09089",
+    "checked": "2026-12-08",
+    "evidence": "https://arxiv.org/abs/1802.09089",
+    "status": "Bibliographic record and relevant abstract/source checked"
+  },
+  {
+    "source_id": 18,
+    "citation": "T. Saito and M. Rehmsmeier. The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets. PLOS ONE 10(3), e0118432, 2015. DOI 10.1371/journal.pone.0118432.",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0118432",
+    "checked": "2026-12-08",
+    "evidence": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0118432",
+    "status": "Bibliographic record and relevant abstract/source checked"
+  },
+  {
+    "source_id": 19,
+    "citation": "D. P. Kingma and J. Ba. Adam: A Method for Stochastic Optimization. ICLR, 2015.",
+    "url": "https://arxiv.org/abs/1412.6980",
+    "checked": "2026-12-08",
+    "evidence": "https://arxiv.org/abs/1412.6980",
+    "status": "Bibliographic record and relevant abstract/source checked"
+  },
+  {
+    "source_id": 20,
+    "citation": "J. Gama, I. Zliobaite, A. Bifet, M. Pechenizkiy and A. Bouchachia. A Survey on Concept Drift Adaptation. ACM Computing Surveys 46(4), Article 44, pp. 1-37, 2014. DOI 10.1145/2523813.",
+    "url": "https://repositorio.inesctec.pt/handle/123456789/5370",
+    "checked": "2026-12-08",
+    "evidence": "https://repositorio.inesctec.pt/handle/123456789/5370",
+    "status": "DOI metadata checked; publisher/full-text access limited"
+  },
+  {
+    "source_id": 21,
+    "citation": "L. Breiman. Random Forests. Machine Learning 45, pp. 5-32, 2001. DOI 10.1023/A:1010933404324.",
+    "url": "https://doi.org/10.1023/A:1010933404324",
+    "checked": "2026-12-08",
+    "evidence": "https://doi.org/10.1023/A:1010933404324",
+    "status": "Bibliographic record and relevant abstract/source checked"
+  },
+  {
+    "source_id": 22,
+    "citation": "S. Ramaswamy, R. Rastogi and K. Shim. Efficient Algorithms for Mining Outliers from Large Data Sets. ACM SIGMOD, pp. 427-438, 2000. DOI 10.1145/335191.335437.",
+    "url": "https://doi.org/10.1145/335191.335437",
+    "checked": "2026-12-08",
+    "evidence": "https://doi.org/10.1145/335191.335437",
+    "status": "Bibliographic record and relevant abstract/source checked"
+  }
+]

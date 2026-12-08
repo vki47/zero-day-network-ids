@@ -1,0 +1,10 @@
+{
+  "held_out": "Reconnaissance",
+  "seed": 43,
+  "model": "EGraphSAGE",
+  "fit_seconds": 6.378303700010292,
+  "all_scoring_seconds": 0.09653119998984039,
+  "graph_build_seconds_both_versions": 0.540019600011874,
+  "selected_epoch": 3,
+  "parameters": 19265
+}

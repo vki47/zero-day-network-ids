@@ -1,0 +1,48 @@
+{
+  "calibration": {
+    "windows": 9,
+    "nodes_per_window_min": 20,
+    "nodes_per_window_mean": 24.666666666666668,
+    "nodes_per_window_max": 34,
+    "directed_window_endpoint_pairs": 986,
+    "pairs_with_mixed_binary_labels": 0,
+    "flows_in_mixed_pairs": 0
+  },
+  "development": {
+    "windows": 9,
+    "nodes_per_window_min": 20,
+    "nodes_per_window_mean": 26.77777777777778,
+    "nodes_per_window_max": 36,
+    "directed_window_endpoint_pairs": 938,
+    "pairs_with_mixed_binary_labels": 0,
+    "flows_in_mixed_pairs": 0
+  },
+  "later": {
+    "windows": 16,
+    "nodes_per_window_min": 20,
+    "nodes_per_window_mean": 33.3125,
+    "nodes_per_window_max": 35,
+    "directed_window_endpoint_pairs": 1951,
+    "pairs_with_mixed_binary_labels": 0,
+    "flows_in_mixed_pairs": 0
+  },
+  "test": {
+    "windows": 10,
+    "nodes_per_window_min": 20,
+    "nodes_per_window_mean": 24.2,
+    "nodes_per_window_max": 34,
+    "directed_window_endpoint_pairs": 1099,
+    "pairs_with_mixed_binary_labels": 0,
+    "flows_in_mixed_pairs": 0
+  },
+  "train": {
+    "windows": 33,
+    "nodes_per_window_min": 2,
+    "nodes_per_window_mean": 24.666666666666668,
+    "nodes_per_window_max": 37,
+    "directed_window_endpoint_pairs": 3259,
+    "pairs_with_mixed_binary_labels": 0,
+    "flows_in_mixed_pairs": 0
+  },
+  "interpretation": "Descriptive label audit after evaluation; labels do not construct model graphs. Endpoint-only heads assign equal scores to parallel flows sharing a directed endpoint pair in one window."
+}

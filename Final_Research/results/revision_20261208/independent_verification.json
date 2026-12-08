@@ -1,0 +1,14 @@
+{
+  "all_passed": true,
+  "original_checkpoints_replayed_all_partitions": 120,
+  "original_checkpoint_partition_replays": 480,
+  "revision_score_metric_rows_recomputed": 632,
+  "baseline_partition_score_replays": 60,
+  "external_model_target_replays": 12,
+  "graph_context_interventions_replayed": 168,
+  "feature_ablation_models_refit": 28,
+  "limitations": [
+    "Split sensitivity checks recompute saved score arithmetic; RF fits are not replayed",
+    "Independent arithmetic and replay are performed by software, not an independent laboratory"
+  ]
+}

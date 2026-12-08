@@ -1,0 +1,28 @@
+{
+  "review_date": "2026-12-08",
+  "reviewer": "Codex visual inspection",
+  "paper_sha256": "14b0bd80e6cc1dfd5000781f360025e5ef64cd8cb2f29c4e02c3d4c56425d56e",
+  "rendered_pages_inspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "clipping_or_overlap_observed": false,
+  "checks": [
+    "Cover removed and authors consistent",
+    "All five detector columns in Table IV",
+    "Decision rule greater-than glyph readable",
+    "New results tables and references readable",
+    "All rendered pages inspected at full image size"
+  ],
+  "scope": "Visual inspection; numerical verification is recorded separately"
+}

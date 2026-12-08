@@ -1,0 +1,10 @@
+{
+  "held_out": "Reconnaissance",
+  "seed": 19,
+  "model": "EdgeMLP",
+  "fit_seconds": 1.9720873999758624,
+  "all_scoring_seconds": 0.01971420005429536,
+  "graph_build_seconds_both_versions": 0.540019600011874,
+  "selected_epoch": 1,
+  "parameters": 9665
+}

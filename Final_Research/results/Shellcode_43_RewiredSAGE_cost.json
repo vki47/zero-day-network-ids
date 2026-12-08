@@ -1,0 +1,10 @@
+{
+  "held_out": "Shellcode",
+  "seed": 43,
+  "model": "RewiredSAGE",
+  "fit_seconds": 8.578835699998308,
+  "all_scoring_seconds": 0.11075009999331087,
+  "graph_build_seconds_both_versions": 0.5355727000278421,
+  "selected_epoch": 2,
+  "parameters": 19265
+}

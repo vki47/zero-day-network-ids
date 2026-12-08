@@ -1,0 +1,42 @@
+[
+  {
+    "held_out": "Exploits",
+    "unseen_in_fit_selection_calibration": 0,
+    "test_unseen_count": 97
+  },
+  {
+    "held_out": "Fuzzers",
+    "unseen_in_fit_selection_calibration": 0,
+    "test_unseen_count": 174
+  },
+  {
+    "held_out": "Generic",
+    "unseen_in_fit_selection_calibration": 0,
+    "test_unseen_count": 33
+  },
+  {
+    "held_out": "Reconnaissance",
+    "unseen_in_fit_selection_calibration": 0,
+    "test_unseen_count": 42
+  },
+  {
+    "held_out": "DoS",
+    "unseen_in_fit_selection_calibration": 0,
+    "test_unseen_count": 11
+  },
+  {
+    "held_out": "Backdoor",
+    "unseen_in_fit_selection_calibration": 0,
+    "test_unseen_count": 1
+  },
+  {
+    "held_out": "Shellcode",
+    "unseen_in_fit_selection_calibration": 0,
+    "test_unseen_count": 3
+  },
+  {
+    "held_out": "Worms",
+    "unseen_in_fit_selection_calibration": 0,
+    "test_unseen_count": 1
+  }
+]

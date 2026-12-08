@@ -1,0 +1,10 @@
+{
+  "held_out": "DoS",
+  "seed": 19,
+  "model": "Autoencoder",
+  "fit_seconds": 10.919734199997038,
+  "all_scoring_seconds": 0.08861959999194369,
+  "graph_build_seconds_both_versions": 0.3635098999948241,
+  "selected_epoch": 30,
+  "parameters": 19901
+}

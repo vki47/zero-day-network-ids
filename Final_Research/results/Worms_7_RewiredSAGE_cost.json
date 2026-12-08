@@ -1,0 +1,10 @@
+{
+  "held_out": "Worms",
+  "seed": 7,
+  "model": "RewiredSAGE",
+  "fit_seconds": 8.638684600009583,
+  "all_scoring_seconds": 0.141264800040517,
+  "graph_build_seconds_both_versions": 0.5202508000074886,
+  "selected_epoch": 2,
+  "parameters": 19265
+}

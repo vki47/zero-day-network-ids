@@ -1,0 +1,10 @@
+{
+  "held_out": "Shellcode",
+  "seed": 7,
+  "model": "EGraphSAGE",
+  "fit_seconds": 8.552705899986904,
+  "all_scoring_seconds": 0.12633619998814538,
+  "graph_build_seconds_both_versions": 0.5355727000278421,
+  "selected_epoch": 4,
+  "parameters": 19265
+}

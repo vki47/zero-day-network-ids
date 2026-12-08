@@ -1,0 +1,7 @@
+{
+  "all_passed": true,
+  "selected_tree_refits": 4,
+  "metric_rows_checked": 8,
+  "hand_evaluated_leaf_probabilities": true,
+  "selection_uses": "known-attack development AP; recorded candidate grid; no final-test selection"
+}

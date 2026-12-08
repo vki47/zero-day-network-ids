@@ -1,0 +1,26 @@
+{
+  "all_passed": true,
+  "unchanged_previous_manifest_files": 347,
+  "intentionally_updated_code_and_docs": [
+    "docs/REVISION_20261208.md",
+    "README.md",
+    "src/audit_data.py",
+    "src/manifest_revision.py",
+    "src/revision_experiments.py",
+    "src/revision_split_sensitivity.py",
+    "src/runtime_setup.py",
+    "src/verify_revision.py"
+  ],
+  "old_checkpoint_paths_consolidated": 48,
+  "shared_model_score_replays": 6,
+  "test_rows_per_model": 64,
+  "raw_archive_hash_preserved": true,
+  "on_demand_restore_dispatch_checked": true,
+  "raw_zip_payload_verified_before_removal": true,
+  "paper_hash_preserved": true,
+  "shared_runtime_targets_preserved": true,
+  "after_files": 900,
+  "after_bytes": 522590864,
+  "deleted_bytes": 1245726256.0,
+  "remaining_cleanup_limit": "Automatic policy review blocked removal of the empty Final_Research/maintenance directory; it remains."
+}

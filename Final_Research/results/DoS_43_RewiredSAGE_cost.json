@@ -1,0 +1,10 @@
+{
+  "held_out": "DoS",
+  "seed": 43,
+  "model": "RewiredSAGE",
+  "fit_seconds": 8.235298400046304,
+  "all_scoring_seconds": 0.10210650000954047,
+  "graph_build_seconds_both_versions": 0.3635098999948241,
+  "selected_epoch": 2,
+  "parameters": 19265
+}

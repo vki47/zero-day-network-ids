@@ -1,0 +1,15 @@
+# Preserve exact bytes across platforms: research manifests verify SHA-256.
+# Disabling EOL conversion does not disable ordinary source-code diffs.
+* -text
+
+# Research artifacts are binary and must never undergo line-ending conversion.
+*.pdf binary
+*.docx binary
+*.pptx binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.zip binary
+*.gz binary
+*.joblib binary
+*.pt binary

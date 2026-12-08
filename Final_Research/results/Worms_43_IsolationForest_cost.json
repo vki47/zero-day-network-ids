@@ -1,0 +1,10 @@
+{
+  "held_out": "Worms",
+  "seed": 43,
+  "model": "IsolationForest",
+  "fit_seconds": 0.36699799995403737,
+  "all_scoring_seconds": 0.4961403000052087,
+  "graph_build_seconds_both_versions": 0.5202508000074886,
+  "selected_epoch": 0,
+  "parameters": null
+}

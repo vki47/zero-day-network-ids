@@ -1,0 +1,10 @@
+{
+  "held_out": "Fuzzers",
+  "seed": 19,
+  "model": "EGraphSAGE",
+  "fit_seconds": 8.609465099987574,
+  "all_scoring_seconds": 0.11435160000110045,
+  "graph_build_seconds_both_versions": 0.5036357000353746,
+  "selected_epoch": 3,
+  "parameters": 19265
+}

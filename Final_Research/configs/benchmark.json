@@ -1,0 +1,18 @@
+{
+  "protocol_version": "real_windows_v1",
+  "split_seed": 20260930,
+  "model_seeds": [7, 19, 43],
+  "window_seconds": 60,
+  "later_window_fraction": 0.2,
+  "main_group_fractions": [0.55, 0.15, 0.15, 0.15],
+  "held_out_families": ["Exploits", "Fuzzers", "Generic", "Reconnaissance", "DoS", "Backdoor", "Shellcode", "Analysis", "Worms"],
+  "alphas": [0.01, 0.05],
+  "epochs": 30,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "hidden_dim": 32,
+  "ae_batch_size": 512,
+  "if_trees": 200,
+  "if_max_samples": 256,
+  "bootstrap_replicates": 1000
+}

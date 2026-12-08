@@ -1,0 +1,10 @@
+{
+  "held_out": "Backdoor",
+  "seed": 43,
+  "model": "Autoencoder",
+  "fit_seconds": 11.079487700015306,
+  "all_scoring_seconds": 0.08105139998951927,
+  "graph_build_seconds_both_versions": 0.5586446999805048,
+  "selected_epoch": 29,
+  "parameters": 19901
+}

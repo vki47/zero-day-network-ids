@@ -1,0 +1,3438 @@
+{
+  "package": "Final_Research_Package.zip",
+  "research_files": 685,
+  "excluded_bulk": [
+    "runtime/ third-party Python packages",
+    "tools/ local renderer and downloads",
+    "qa/ rendered page intermediates",
+    "data/raw/**/NF-UNSW-NB15-v3.csv (already inside included official ZIP)"
+  ],
+  "all_excluded_files_remain_in_local_project": true,
+  "records": [
+    {
+      "path": "configs/benchmark.json",
+      "bytes": 552,
+      "sha256": "3c4ddebba2b7de4622bcffbbe22cbcad30287026135b654777065ca127b9d6d3"
+    },
+    {
+      "path": "data/benchmark_flows.csv.gz",
+      "bytes": 6304798,
+      "sha256": "e78b4571db2ddb5005ecc603d5509b8cf60e077017958383011223a2a4e969ab"
+    },
+    {
+      "path": "data/exact_duplicates_removed.csv",
+      "bytes": 14879,
+      "sha256": "dbf3702793df5b65ace18839ab5905d50374125af263ef44d19a4ecb146ad055"
+    },
+    {
+      "path": "data/excluded_rows.csv.gz",
+      "bytes": 79205,
+      "sha256": "abb812364f8b2fe28fb194b3c4ff46e99adc7b2e3432b61d67dbea65a697bc8d"
+    },
+    {
+      "path": "data/fold_counts.csv",
+      "bytes": 9745,
+      "sha256": "6b29bbd947e9f01cb9dfdcf97e4f0f1bf9c2a0f90b5879d3eaba4742a4b8bca1"
+    },
+    {
+      "path": "data/full_window_counts.csv",
+      "bytes": 67367,
+      "sha256": "92b94640d02142fb3041c3670847cbfa9e4a05591dc1e177795d6b5187e8801e"
+    },
+    {
+      "path": "data/heldout_audit.json",
+      "bytes": 926,
+      "sha256": "3ec8f366c03806e962a0eecdd58b433244b88b8cd48ea922235f9dcb989f0a81"
+    },
+    {
+      "path": "data/leakage_audit.json",
+      "bytes": 2377,
+      "sha256": "65270433e005da6d6154e50bc16f8ac5607bec6e3ab6bc939e9533f486bbc6c2"
+    },
+    {
+      "path": "data/manifest.json",
+      "bytes": 1462,
+      "sha256": "cb13ab45a98e98194e4f398ad219e9c1299b03e24c9ce940b5923c762973f709"
+    },
+    {
+      "path": "data/model_features.json",
+      "bytes": 1541,
+      "sha256": "15958d7ff8638fa9edd37e2d86982cf431f39b9613ac9dcb15a8836573713099"
+    },
+    {
+      "path": "data/partition_windows.csv",
+      "bytes": 1721,
+      "sha256": "a47a6a1f0c4252835a4edc79cad13262d3e7b05c8b78e9ca5eea72df3597775a"
+    },
+    {
+      "path": "data/raw/f7546561558c07c5_NFV3DATA-A11964_A11964/bag-info.txt",
+      "bytes": 839,
+      "sha256": "b5d9904090ee469141a74296357b525ec10dc4ca6962c96986f6787b3de1c288"
+    },
+    {
+      "path": "data/raw/f7546561558c07c5_NFV3DATA-A11964_A11964/bagit.txt",
+      "bytes": 55,
+      "sha256": "133dce1caef7fc5544d815791265569a933ec658860821fdff8c157b561d0d39"
+    },
+    {
+      "path": "data/raw/f7546561558c07c5_NFV3DATA-A11964_A11964/data/NetFlow_v3_Features.csv",
+      "bytes": 2935,
+      "sha256": "abe3ce6e6ff731d72d76e029b512585c0dbcbd8e03ff6dbe2bd04b560723bd67"
+    },
+    {
+      "path": "data/raw/f7546561558c07c5_NFV3DATA-A11964_A11964/FurtherInformation.txt",
+      "bytes": 143,
+      "sha256": "2628f3a188deec265aa663e42035825da2dcd9137fd63b6821fc9a8c61cfecca"
+    },
+    {
+      "path": "data/raw/f7546561558c07c5_NFV3DATA-A11964_A11964/manifest-sha1.txt",
+      "bytes": 136,
+      "sha256": "5916eef3fd5bf18cd5de296df04cbd63a1384fc8e21cbcac617fd86d8284e772"
+    },
+    {
+      "path": "data/raw/f7546561558c07c5_NFV3DATA-A11964_A11964/tagmanifest-sha1.txt",
+      "bytes": 164,
+      "sha256": "d95bcb4b0a1e4753751d36f132f0e6db43eaf3c907ee14c7c102db26e71f506c"
+    },
+    {
+      "path": "data/raw/NF-UNSW-NB15-v3.zip",
+      "bytes": 110825147,
+      "sha256": "6d51554df43e324ba8d68fc31a02a83d860ba0a3a93d63320a4a6fc314c9cdfd"
+    },
+    {
+      "path": "data/schema_audit.csv",
+      "bytes": 1593,
+      "sha256": "6a4005764b7cac847f47497a046a002739e01516bf64fc967ffdefaff74d1277"
+    },
+    {
+      "path": "data/selected_flows.csv.gz",
+      "bytes": 6068848,
+      "sha256": "3cf1ad3c5a4f69086c490f4896180fbd5171b03ba96c843bb8aad65583996c5b"
+    },
+    {
+      "path": "data/split_counts.csv",
+      "bytes": 945,
+      "sha256": "018e4fed6007dfde5f24de9a2c87aa8dafc34539ab58f61ca61f189f1f38d99e"
+    },
+    {
+      "path": "data/split_manifest.csv.gz",
+      "bytes": 1244478,
+      "sha256": "5c15412ea4d30b9d3d064123a1ba80b54af0e8c825e0509819e862024bae0aec"
+    },
+    {
+      "path": "docs/AUTHOR_DETAILS.json",
+      "bytes": 112,
+      "sha256": "0701367de11f92e452849044b3a6ba3284d66421585c17f8cbc0a8f7291c9730"
+    },
+    {
+      "path": "docs/DATA_CARD.md",
+      "bytes": 2107,
+      "sha256": "77908ff2d9b5c4e0ab7f9cd3c74ebd2e8ec1384553a96ac99cfc97958add400c"
+    },
+    {
+      "path": "docs/EXPERIMENT_PROTOCOL.md",
+      "bytes": 5079,
+      "sha256": "b45d9be185497f832fb835d828a5ba8a8743447c017bab5247410706a4154f38"
+    },
+    {
+      "path": "docs/NOVELTY_AND_INTEGRITY.md",
+      "bytes": 2196,
+      "sha256": "8ccc8da248c33837e5fe962a7b638d7c57517c3c46b079da3968ba6c05fe3b2b"
+    },
+    {
+      "path": "docs/original_dossier.txt",
+      "bytes": 41630,
+      "sha256": "86fcb9f4dbf51573f1ad45662bf3d7fb2c80ea6fe9143d86342a2b146456fc35"
+    },
+    {
+      "path": "docs/PUBLICATION_REVIEW.md",
+      "bytes": 6226,
+      "sha256": "46c73c28b2979152eb9702b994a3f8db6a7eb09e8eb45488cad6f22468defd6c"
+    },
+    {
+      "path": "docs/RESULTS_GUIDE.md",
+      "bytes": 2218,
+      "sha256": "226000f8fa4e0d962a3563b4f2175fdd9d563d9d283291262cc2771064b38572"
+    },
+    {
+      "path": "docs/SUBMISSION_NOTES.md",
+      "bytes": 3773,
+      "sha256": "67c4aa02f429e3ce7168e3566475ce30929bd5e9b6ad6d3bb5023f5a4d99c873"
+    },
+    {
+      "path": "figures/calibration_transfer.pdf",
+      "bytes": 17853,
+      "sha256": "db14d6231c70867ca7b11393a75e2a2eeed1686ac8c7c437acc5e76af0db5103"
+    },
+    {
+      "path": "figures/calibration_transfer.png",
+      "bytes": 63187,
+      "sha256": "60bf92634f85379539f1f0b91341e265fba83e09430210135e73fac010462fbc"
+    },
+    {
+      "path": "figures/equation_ae.png",
+      "bytes": 11339,
+      "sha256": "eb4ebc8f071f63f64eb9ae2682291831aa1605607a7f42d40688e3e37c824dfa"
+    },
+    {
+      "path": "figures/equation_head.png",
+      "bytes": 10836,
+      "sha256": "84ad4fd0ae3e12475f70970a58c762750822923f38d3979d38132f7838574426"
+    },
+    {
+      "path": "figures/equation_message.png",
+      "bytes": 15075,
+      "sha256": "7f0c08eb2ce24d00d463c1e5d83e9a47215f5019fcfd0a906bafb93c79e62339"
+    },
+    {
+      "path": "figures/equation_update.png",
+      "bytes": 18693,
+      "sha256": "9be52f3466b0d5e2c89af591a0d557373b4fabe937473b9b2733802532230929"
+    },
+    {
+      "path": "figures/family_recall.pdf",
+      "bytes": 22778,
+      "sha256": "c47ad002cc49a89c244f720a9ea86d75a8b1fed4797307bbd44ea228998dd1c0"
+    },
+    {
+      "path": "figures/family_recall.png",
+      "bytes": 109177,
+      "sha256": "8f3093c3ff24acd6536e50e2d1479872c8f8c09f8a5f0824869542f965e307ab"
+    },
+    {
+      "path": "figures/precision_recall.pdf",
+      "bytes": 22648,
+      "sha256": "8113e878257c45fc752c4a8d7df07a2c5da2bf38fb351af4c1ac39b77720a730"
+    },
+    {
+      "path": "figures/precision_recall.png",
+      "bytes": 75817,
+      "sha256": "3c6d73b717e31d9cc69829624c75c70e7618fc4a9b8a87e256b0f72f94eb22e4"
+    },
+    {
+      "path": "figures/training_cost.pdf",
+      "bytes": 15052,
+      "sha256": "0e1e704d195876b449ffa55ee8065a7b61d125118ff82b58c573b260cb4a7ef7"
+    },
+    {
+      "path": "figures/training_cost.png",
+      "bytes": 38832,
+      "sha256": "266016d9ae9c0db6f20fb8696250c038641e954d135de15f78de222287ab0788"
+    },
+    {
+      "path": "figures/training_curves.pdf",
+      "bytes": 18335,
+      "sha256": "5ee4f8b15837da7f53160e816de52efb24fcc8683d80c38828966560da334a0d"
+    },
+    {
+      "path": "figures/training_curves.png",
+      "bytes": 77854,
+      "sha256": "0f6d9b19d5771b1e8b22bb6e4b4792b98c44e0f7f76e745cff6ab9290950cdff"
+    },
+    {
+      "path": "logs/analysis.log",
+      "bytes": 4807,
+      "sha256": "361780c58654340aee6f5754959bfc1295c52ae1b3d0823a6e9e2c3a15b14da4"
+    },
+    {
+      "path": "logs/benchmark.log",
+      "bytes": 8480,
+      "sha256": "64791cec1e4d1548f1a7f11b72b169d34da6be7fde288b8ea305334420a6b4ca"
+    },
+    {
+      "path": "logs/checkpoint_verification.log",
+      "bytes": 38,
+      "sha256": "7888295b98b4f25a5cdd6ce0269faa1b1500d0f8621d7c940000943750385b93"
+    },
+    {
+      "path": "logs/data_audit.log",
+      "bytes": 1730,
+      "sha256": "67a1e3ef5ef8b72b98d45b1befecbe44b44488362e2e884a0f7dcf0b7a4b1827"
+    },
+    {
+      "path": "logs/document_review.json",
+      "bytes": 1191,
+      "sha256": "b2e6cbc18e5334075da9e249e42599ec872146d14ea94836009fc4b94ad9ab1d"
+    },
+    {
+      "path": "logs/docx_render.log",
+      "bytes": 81,
+      "sha256": "6043f51e6abca4572e028bc98c5647d946ce59779f4bb2e749cbdeeeaf48645a"
+    },
+    {
+      "path": "logs/environment.json",
+      "bytes": 345,
+      "sha256": "bd0c247d45cd3b90d116db78e8763d078f0e3886b788174f111ce29cb37d7389"
+    },
+    {
+      "path": "logs/executed_config.json",
+      "bytes": 678,
+      "sha256": "55a4831fd3d4fbd65b20da0f9fbdce665e49c394091ad2d4d6f961a70f0da3b6"
+    },
+    {
+      "path": "logs/graph_context_audit.log",
+      "bytes": 1565,
+      "sha256": "4c426ae6c5ffa8358c99a689a784a01a4b081961c4a8fbe20610f1a829933022"
+    },
+    {
+      "path": "logs/libreoffice_extract.log",
+      "bytes": 33505628,
+      "sha256": "00e59229d7358c73c857a5f4bc60422159102fa1bd48d0e8e5c254411a3f0e48"
+    },
+    {
+      "path": "logs/manuscript_build.log",
+      "bytes": 26,
+      "sha256": "1042dfd12485137896c9a797ea1b5393a56e9db97abb889a8bd46ca5fb4e4b34"
+    },
+    {
+      "path": "logs/prepare.log",
+      "bytes": 4080,
+      "sha256": "184f7073f41b869a0450397800309b16e639d00e79ec65a0ee53c933ebda8438"
+    },
+    {
+      "path": "logs/research_log.md",
+      "bytes": 2991,
+      "sha256": "0d812962ddea474b713dc1322962754fecdba8784e4284fe9deb0eb93f4f25df"
+    },
+    {
+      "path": "models/Backdoor_19_Autoencoder.pt",
+      "bytes": 84767,
+      "sha256": "f344072a262050c9687b2ad16b8e640a20c224f7195224cc0e01c112322cfe97"
+    },
+    {
+      "path": "models/Backdoor_19_EdgeMLP.pt",
+      "bytes": 41957,
+      "sha256": "7554a662882a2a18dc827ca419136dc58b432266c010d67e093d8099c1b20c94"
+    },
+    {
+      "path": "models/Backdoor_19_EGraphSAGE.pt",
+      "bytes": 81781,
+      "sha256": "fbadbf8557e9339288ece401ce1940b9fb1b27e56eb9763ce7d68f6bdc414508"
+    },
+    {
+      "path": "models/Backdoor_19_IsolationForest.joblib",
+      "bytes": 2309853,
+      "sha256": "0e91ce9db18bd4658ddad82eb0fb8acfe9f4115dae7c4f680b0fc1c4252aaf04"
+    },
+    {
+      "path": "models/Backdoor_19_RewiredSAGE.pt",
+      "bytes": 81797,
+      "sha256": "60bbeb9be8c950ab7c9a773ad00f46c891475d1bc6b7c1813fdcc55c941a4e80"
+    },
+    {
+      "path": "models/Backdoor_43_Autoencoder.pt",
+      "bytes": 84767,
+      "sha256": "31daf62a3ffbfc1b541dbb3e7fc96d364dc99bf8252e82cc27c78db6589044d6"
+    },
+    {
+      "path": "models/Backdoor_43_EdgeMLP.pt",
+      "bytes": 41957,
+      "sha256": "be8d38fd3bd1399c73bae992ac53b9986b381dbb3d4933ea1aa290433fff80ee"
+    },
+    {
+      "path": "models/Backdoor_43_EGraphSAGE.pt",
+      "bytes": 81781,
+      "sha256": "fd6f127d256bd6956801372c22fce34e674c9cde0d0e3298bad94034518cae78"
+    },
+    {
+      "path": "models/Backdoor_43_IsolationForest.joblib",
+      "bytes": 2370221,
+      "sha256": "b92a99bd2790bfbb293e0f4162305c88a8ec967e8d123148f580fec5302deab2"
+    },
+    {
+      "path": "models/Backdoor_43_RewiredSAGE.pt",
+      "bytes": 81797,
+      "sha256": "19807b6d5a3f910cafedab615e1f537dbf70d96fe6958c5beb34b4e13ad34f29"
+    },
+    {
+      "path": "models/Backdoor_7_Autoencoder.pt",
+      "bytes": 84749,
+      "sha256": "a97e5b57ea6947e1f97f76acd1cd15be0bed672080a1940d262485f762e96cf2"
+    },
+    {
+      "path": "models/Backdoor_7_EdgeMLP.pt",
+      "bytes": 41945,
+      "sha256": "f15372d40ef3da47742a4c0c0c85e0afa7c28e25ec4ee3c73a8f98ffd470ce9f"
+    },
+    {
+      "path": "models/Backdoor_7_EGraphSAGE.pt",
+      "bytes": 81701,
+      "sha256": "93811720c38e3daf1d6a0d23ceee82b1b61d79c7c47c5e742741d30cba31aaf5"
+    },
+    {
+      "path": "models/Backdoor_7_IsolationForest.joblib",
+      "bytes": 2296301,
+      "sha256": "77bdd25340339d3d6969a7aed28dfb161a9746303a8a122eb64444ce850f93a7"
+    },
+    {
+      "path": "models/Backdoor_7_RewiredSAGE.pt",
+      "bytes": 81781,
+      "sha256": "ac69753154fefe95427f0f92787f1516dff690692240116a2205911c7c1e8e85"
+    },
+    {
+      "path": "models/DoS_19_Autoencoder.pt",
+      "bytes": 84613,
+      "sha256": "d18215d52a76879af101bfad127a3657d463fd81d3db53e694bbcb547356bb8e"
+    },
+    {
+      "path": "models/DoS_19_EdgeMLP.pt",
+      "bytes": 41897,
+      "sha256": "98c3b622911b23018dca549f1038485eae8f18497f1c932eef8cad8aa7d507f1"
+    },
+    {
+      "path": "models/DoS_19_EGraphSAGE.pt",
+      "bytes": 81573,
+      "sha256": "81fc98d5f8b7b4e7d326f98b0be354c09b25279a63334a7f830abd350e25283c"
+    },
+    {
+      "path": "models/DoS_19_IsolationForest.joblib",
+      "bytes": 2309853,
+      "sha256": "0e91ce9db18bd4658ddad82eb0fb8acfe9f4115dae7c4f680b0fc1c4252aaf04"
+    },
+    {
+      "path": "models/DoS_19_RewiredSAGE.pt",
+      "bytes": 81653,
+      "sha256": "39e4bff5482680cb9c92bd5b603c6b9b13559e43b0e41114a39c363120aa180a"
+    },
+    {
+      "path": "models/DoS_43_Autoencoder.pt",
+      "bytes": 84613,
+      "sha256": "bd085b4eb878097d4176bb3057992344541bdb5d5f46dcba4ba6264ba2bed7ff"
+    },
+    {
+      "path": "models/DoS_43_EdgeMLP.pt",
+      "bytes": 41897,
+      "sha256": "184a30f94e0aefac4f1c91af20b641d68d2997c841e71d5430acdfa16b024e1e"
+    },
+    {
+      "path": "models/DoS_43_EGraphSAGE.pt",
+      "bytes": 81573,
+      "sha256": "a880c9b975362f8883e00c2b2df15d81f9049747da707b92479d778aa1819732"
+    },
+    {
+      "path": "models/DoS_43_IsolationForest.joblib",
+      "bytes": 2370221,
+      "sha256": "b92a99bd2790bfbb293e0f4162305c88a8ec967e8d123148f580fec5302deab2"
+    },
+    {
+      "path": "models/DoS_43_RewiredSAGE.pt",
+      "bytes": 81653,
+      "sha256": "00d92cfb8bac5d0c11d96e8da2f96cb7a3e668a84e9857931b6dc150bf0c9372"
+    },
+    {
+      "path": "models/DoS_7_Autoencoder.pt",
+      "bytes": 84595,
+      "sha256": "c7f309a7f6567227a68b7992fb6e1c71eb8e17446d0d914a32b13e02b377f9c6"
+    },
+    {
+      "path": "models/DoS_7_EdgeMLP.pt",
+      "bytes": 41885,
+      "sha256": "35c4bb836448f98f860cf1fb6f72f8c26f15b18564093a71fdc4e71ab61d9335"
+    },
+    {
+      "path": "models/DoS_7_EGraphSAGE.pt",
+      "bytes": 81557,
+      "sha256": "5d6e1d2a6dae51a46b837273125b2c27cadcfebab92a758051b8f0c7787ec13e"
+    },
+    {
+      "path": "models/DoS_7_IsolationForest.joblib",
+      "bytes": 2296301,
+      "sha256": "77bdd25340339d3d6969a7aed28dfb161a9746303a8a122eb64444ce850f93a7"
+    },
+    {
+      "path": "models/DoS_7_RewiredSAGE.pt",
+      "bytes": 81573,
+      "sha256": "96e6e491180ecfabf13d8d7d8a8e679f1d6c6f954f07375d9edd39bb427e8e37"
+    },
+    {
+      "path": "models/Exploits_19_Autoencoder.pt",
+      "bytes": 84767,
+      "sha256": "8ca09fef1d71d5f1db0a5c087af4c5ae832d33c55f97c2da6062872c9e400a09"
+    },
+    {
+      "path": "models/Exploits_19_EdgeMLP.pt",
+      "bytes": 41957,
+      "sha256": "1dcf5c6714d8fece0292410271b75021a73ca4d6b4be3af3c69faff7d435eb8c"
+    },
+    {
+      "path": "models/Exploits_19_EGraphSAGE.pt",
+      "bytes": 81781,
+      "sha256": "3b54fb823a9c681e78867ee5b0112f91c969cc742592954b57185cf30aa29076"
+    },
+    {
+      "path": "models/Exploits_19_IsolationForest.joblib",
+      "bytes": 2309853,
+      "sha256": "0e91ce9db18bd4658ddad82eb0fb8acfe9f4115dae7c4f680b0fc1c4252aaf04"
+    },
+    {
+      "path": "models/Exploits_19_RewiredSAGE.pt",
+      "bytes": 81797,
+      "sha256": "4af514e364b2d68cba4c66716c6c82a7b5c978eca555aa27e255b10b40b17024"
+    },
+    {
+      "path": "models/Exploits_43_Autoencoder.pt",
+      "bytes": 84767,
+      "sha256": "45507ec7dba584096275d763d376aa7392b67a948dc95704c0764aaa3513d93d"
+    },
+    {
+      "path": "models/Exploits_43_EdgeMLP.pt",
+      "bytes": 41957,
+      "sha256": "5e08a268973bb1af2cef5a6def7537326f62664d6d153033b4b4b67af588e41f"
+    },
+    {
+      "path": "models/Exploits_43_EGraphSAGE.pt",
+      "bytes": 81781,
+      "sha256": "03d08164720fabf4ca42841e7616c0327e42823e08c8e2650759bf96babd838b"
+    },
+    {
+      "path": "models/Exploits_43_IsolationForest.joblib",
+      "bytes": 2370221,
+      "sha256": "b92a99bd2790bfbb293e0f4162305c88a8ec967e8d123148f580fec5302deab2"
+    },
+    {
+      "path": "models/Exploits_43_RewiredSAGE.pt",
+      "bytes": 81797,
+      "sha256": "845bf67995e877fe6cece77e9694f45ab3b232553e7e42323377eaa950fc670f"
+    },
+    {
+      "path": "models/Exploits_7_Autoencoder.pt",
+      "bytes": 84749,
+      "sha256": "10da75da1e53a8eeba759277b9bbe94f6792b3ced255c02d52b441e658fc6905"
+    },
+    {
+      "path": "models/Exploits_7_EdgeMLP.pt",
+      "bytes": 41945,
+      "sha256": "7a4a851148b071cb4a527bcff5f355a12fdb0fafa21c2ed837ad242ed69607ab"
+    },
+    {
+      "path": "models/Exploits_7_EGraphSAGE.pt",
+      "bytes": 81701,
+      "sha256": "caa41248cb8731a9f82bc2aff15a160f108a414fa7edf4507e62a21131841174"
+    },
+    {
+      "path": "models/Exploits_7_IsolationForest.joblib",
+      "bytes": 2296301,
+      "sha256": "77bdd25340339d3d6969a7aed28dfb161a9746303a8a122eb64444ce850f93a7"
+    },
+    {
+      "path": "models/Exploits_7_RewiredSAGE.pt",
+      "bytes": 81781,
+      "sha256": "60bf3ac73295539995013582202e49b637cb279e8ea1a0e7ac944ceaadbfed99"
+    },
+    {
+      "path": "models/Fuzzers_19_Autoencoder.pt",
+      "bytes": 84749,
+      "sha256": "85d2001331f7ec9c1dd2241ca8d8ed957411c967e7d33e418b3cf37d929884d1"
+    },
+    {
+      "path": "models/Fuzzers_19_EdgeMLP.pt",
+      "bytes": 41945,
+      "sha256": "b8ce1767852cea45b064da4c1f0b9da248197a4dc916821c0b87dfa4d88b8710"
+    },
+    {
+      "path": "models/Fuzzers_19_EGraphSAGE.pt",
+      "bytes": 81701,
+      "sha256": "250ed892e5756fc7035a74a40935bfc76eb3173c55f94d0ac2ba2c4ebbbd660b"
+    },
+    {
+      "path": "models/Fuzzers_19_IsolationForest.joblib",
+      "bytes": 2309853,
+      "sha256": "0e91ce9db18bd4658ddad82eb0fb8acfe9f4115dae7c4f680b0fc1c4252aaf04"
+    },
+    {
+      "path": "models/Fuzzers_19_RewiredSAGE.pt",
+      "bytes": 81781,
+      "sha256": "c799fb25602df38722ed33825b71af76860dedd5903e3a43001fc920bdd75b92"
+    },
+    {
+      "path": "models/Fuzzers_43_Autoencoder.pt",
+      "bytes": 84749,
+      "sha256": "465b2d6f50b7ac6d30028864fdb854f864dba8a1f024c011e6f921fc7c42078c"
+    },
+    {
+      "path": "models/Fuzzers_43_EdgeMLP.pt",
+      "bytes": 41945,
+      "sha256": "4d97a35a180f54c6777353f978ce8a985731330774d2c2809ac6ceb3218572c1"
+    },
+    {
+      "path": "models/Fuzzers_43_EGraphSAGE.pt",
+      "bytes": 81701,
+      "sha256": "1800cb3b1c4f2c6b1504568f9d6c633fdfed8be4db2d22846b6994769ddbbaf0"
+    },
+    {
+      "path": "models/Fuzzers_43_IsolationForest.joblib",
+      "bytes": 2370221,
+      "sha256": "b92a99bd2790bfbb293e0f4162305c88a8ec967e8d123148f580fec5302deab2"
+    },
+    {
+      "path": "models/Fuzzers_43_RewiredSAGE.pt",
+      "bytes": 81781,
+      "sha256": "b0d204d56d0a3ab0b0bb71d3064cd095f54bfe82f671a711d415125fbedd02a5"
+    },
+    {
+      "path": "models/Fuzzers_7_Autoencoder.pt",
+      "bytes": 84667,
+      "sha256": "f697367767dd47c2f4db89d232a8af1658d978e4138e8a2e86bad011d7453286"
+    },
+    {
+      "path": "models/Fuzzers_7_EdgeMLP.pt",
+      "bytes": 41933,
+      "sha256": "f70ab1f5dca53f7ae7cb4888f890444f29230b63044d0b80aa8c2a542d300869"
+    },
+    {
+      "path": "models/Fuzzers_7_EGraphSAGE.pt",
+      "bytes": 81685,
+      "sha256": "e5e01f30a8f078324f7ba814a91526165f7285bbf15b134d36d9696b21dc4a2b"
+    },
+    {
+      "path": "models/Fuzzers_7_IsolationForest.joblib",
+      "bytes": 2296301,
+      "sha256": "77bdd25340339d3d6969a7aed28dfb161a9746303a8a122eb64444ce850f93a7"
+    },
+    {
+      "path": "models/Fuzzers_7_RewiredSAGE.pt",
+      "bytes": 81701,
+      "sha256": "b25f5e238d07827f15b800f3249f1753e89a08cc702e29ceaf2e3b4e4856e32c"
+    },
+    {
+      "path": "models/Generic_19_Autoencoder.pt",
+      "bytes": 84749,
+      "sha256": "e358751f061de37faaf237358abb2ddd6512334e9c5d44440941876e06838527"
+    },
+    {
+      "path": "models/Generic_19_EdgeMLP.pt",
+      "bytes": 41945,
+      "sha256": "dceb952f17d0931b1151b8e8845acdb4f83d4af1e50d1e011c0d80748d083cee"
+    },
+    {
+      "path": "models/Generic_19_EGraphSAGE.pt",
+      "bytes": 81701,
+      "sha256": "56a5404cfd22cfda94d7b65f0a6d4f024a1f3d9a31305e34895e9844f87cbc02"
+    },
+    {
+      "path": "models/Generic_19_IsolationForest.joblib",
+      "bytes": 2309853,
+      "sha256": "0e91ce9db18bd4658ddad82eb0fb8acfe9f4115dae7c4f680b0fc1c4252aaf04"
+    },
+    {
+      "path": "models/Generic_19_RewiredSAGE.pt",
+      "bytes": 81781,
+      "sha256": "5ab48783b27b38ebe5ea9464323dc8d15be40557f8fc71ca61a0f8021e9ec417"
+    },
+    {
+      "path": "models/Generic_43_Autoencoder.pt",
+      "bytes": 84749,
+      "sha256": "3322c1c3dbbdcfe904045097d80c124cc8f00fee32fe66d2c7799bfa0db7be52"
+    },
+    {
+      "path": "models/Generic_43_EdgeMLP.pt",
+      "bytes": 41945,
+      "sha256": "ef0eead8ebf48251e4e1ac939e9cc144dfda53d50c9bf597039a16560ded0a0d"
+    },
+    {
+      "path": "models/Generic_43_EGraphSAGE.pt",
+      "bytes": 81701,
+      "sha256": "b2d88b1966ecdb61ae9f8a3d153d619b71d23ebb442aadaafcc9297c20c96648"
+    },
+    {
+      "path": "models/Generic_43_IsolationForest.joblib",
+      "bytes": 2370221,
+      "sha256": "b92a99bd2790bfbb293e0f4162305c88a8ec967e8d123148f580fec5302deab2"
+    },
+    {
+      "path": "models/Generic_43_RewiredSAGE.pt",
+      "bytes": 81781,
+      "sha256": "08caa1dd274c6d2d2307d0b9c4ddbc33b6f2644cba4d4f951b1c2cd9d69a05a2"
+    },
+    {
+      "path": "models/Generic_7_Autoencoder.pt",
+      "bytes": 84667,
+      "sha256": "6c52f24fac76a6a54c03e6125d29f2e5dcf341c3770919e8fcfb17f83befffb8"
+    },
+    {
+      "path": "models/Generic_7_EdgeMLP.pt",
+      "bytes": 41933,
+      "sha256": "f12586392dd92c0b108c0536cb64134507994b32943706be47781ae9533644b6"
+    },
+    {
+      "path": "models/Generic_7_EGraphSAGE.pt",
+      "bytes": 81685,
+      "sha256": "6d46ca11bdb10ac2767330439a54ff7350c2c98d1f13ce50151ca1cf870168d6"
+    },
+    {
+      "path": "models/Generic_7_IsolationForest.joblib",
+      "bytes": 2296301,
+      "sha256": "77bdd25340339d3d6969a7aed28dfb161a9746303a8a122eb64444ce850f93a7"
+    },
+    {
+      "path": "models/Generic_7_RewiredSAGE.pt",
+      "bytes": 81701,
+      "sha256": "86650108cba30fd04f47d84e100ed5b8b74ce3122e0dd98ddde46abf406fb96e"
+    },
+    {
+      "path": "models/preprocessor.joblib",
+      "bytes": 278072,
+      "sha256": "00663f28d7f2bdff8a862eacb9901354a06ed11aedd04983f7e4befcc7cc762f"
+    },
+    {
+      "path": "models/Reconnaissance_19_Autoencoder.pt",
+      "bytes": 84875,
+      "sha256": "668802dc54799daf921677e46d81638fb385ba7cf024905a153451d40016d77c"
+    },
+    {
+      "path": "models/Reconnaissance_19_EdgeMLP.pt",
+      "bytes": 42157,
+      "sha256": "66272ca09633ba95ab6873d1019db37c8940da166c1f4a6a45e022ef0227deb4"
+    },
+    {
+      "path": "models/Reconnaissance_19_EGraphSAGE.pt",
+      "bytes": 81877,
+      "sha256": "d8a9bac7b6716d6353430ccefe0ecfdb369caa535a332970bd977d0460d9f09c"
+    },
+    {
+      "path": "models/Reconnaissance_19_IsolationForest.joblib",
+      "bytes": 2309853,
+      "sha256": "0e91ce9db18bd4658ddad82eb0fb8acfe9f4115dae7c4f680b0fc1c4252aaf04"
+    },
+    {
+      "path": "models/Reconnaissance_19_RewiredSAGE.pt",
+      "bytes": 81893,
+      "sha256": "836406065e89031874ab8b18ecf48ba8c1b8d362cf72d7d260915edc4d87264b"
+    },
+    {
+      "path": "models/Reconnaissance_43_Autoencoder.pt",
+      "bytes": 84875,
+      "sha256": "0fe2c979459dd293879e0310df366031a3a3790938b557d910ca2a2ee9bc6e16"
+    },
+    {
+      "path": "models/Reconnaissance_43_EdgeMLP.pt",
+      "bytes": 42157,
+      "sha256": "e9af359d2f672e0386e124abda707424bdd7e3e0cbc7e3edda5118f5e7277317"
+    },
+    {
+      "path": "models/Reconnaissance_43_EGraphSAGE.pt",
+      "bytes": 81877,
+      "sha256": "d2391be73e8516a5ce6f6b213feb589976faae138266aa3203e12957c9981a1a"
+    },
+    {
+      "path": "models/Reconnaissance_43_IsolationForest.joblib",
+      "bytes": 2370221,
+      "sha256": "b92a99bd2790bfbb293e0f4162305c88a8ec967e8d123148f580fec5302deab2"
+    },
+    {
+      "path": "models/Reconnaissance_43_RewiredSAGE.pt",
+      "bytes": 81893,
+      "sha256": "6c03996d880ee056fec2aaf6b37f910b06f37ba33b1d9b1e06fc7426117c9d27"
+    },
+    {
+      "path": "models/Reconnaissance_7_Autoencoder.pt",
+      "bytes": 84857,
+      "sha256": "de323a394312fe96e2c73825facbfff5a461950241a79add3b362d022299244c"
+    },
+    {
+      "path": "models/Reconnaissance_7_EdgeMLP.pt",
+      "bytes": 42145,
+      "sha256": "a83e08a0f96577255c33d57d769a3082fc04873da0ce9dc33fbd723b25549b9e"
+    },
+    {
+      "path": "models/Reconnaissance_7_EGraphSAGE.pt",
+      "bytes": 81861,
+      "sha256": "260e37b4a2b4987f26453fd7fe2d9e163d9c6928e8ff4d7c4c01933f6c63944a"
+    },
+    {
+      "path": "models/Reconnaissance_7_IsolationForest.joblib",
+      "bytes": 2296301,
+      "sha256": "77bdd25340339d3d6969a7aed28dfb161a9746303a8a122eb64444ce850f93a7"
+    },
+    {
+      "path": "models/Reconnaissance_7_RewiredSAGE.pt",
+      "bytes": 81877,
+      "sha256": "8d34318104c5126987fd764b19bd4e6643010091f40786b36e1cabfb13e03ade"
+    },
+    {
+      "path": "models/Shellcode_19_Autoencoder.pt",
+      "bytes": 84785,
+      "sha256": "2e46722332d2ead4f5ce0485497c0247d2a40544e1c3c710ae864138653762aa"
+    },
+    {
+      "path": "models/Shellcode_19_EdgeMLP.pt",
+      "bytes": 41969,
+      "sha256": "336dc0b711ab2db094822948f07c7f46952580eb890616f16d5dc547e38fc750"
+    },
+    {
+      "path": "models/Shellcode_19_EGraphSAGE.pt",
+      "bytes": 81797,
+      "sha256": "5f700520430bb6656815c54831c6697ed8e4a8e1d18e083720641fb4c4c2aae1"
+    },
+    {
+      "path": "models/Shellcode_19_IsolationForest.joblib",
+      "bytes": 2309853,
+      "sha256": "0e91ce9db18bd4658ddad82eb0fb8acfe9f4115dae7c4f680b0fc1c4252aaf04"
+    },
+    {
+      "path": "models/Shellcode_19_RewiredSAGE.pt",
+      "bytes": 81813,
+      "sha256": "dbc31da52f10f32c52400a8f4c28e7d5ec0cc9ad531ef4cbd24b210895f94881"
+    },
+    {
+      "path": "models/Shellcode_43_Autoencoder.pt",
+      "bytes": 84785,
+      "sha256": "7ac6ff2a781a2ba7e7c66ace5ff0f48f52e03857105e4328095a9e2a98fd87e2"
+    },
+    {
+      "path": "models/Shellcode_43_EdgeMLP.pt",
+      "bytes": 41969,
+      "sha256": "b4ab63c5bcdda2ae6efd9b1d28e7b5c9ae5bf92b78504483cae20629c275b44a"
+    },
+    {
+      "path": "models/Shellcode_43_EGraphSAGE.pt",
+      "bytes": 81797,
+      "sha256": "a9446a34c7081ecf51f92c9fb9b6448138a04a2ff923ae68b81505cde5cbf1c3"
+    },
+    {
+      "path": "models/Shellcode_43_IsolationForest.joblib",
+      "bytes": 2370221,
+      "sha256": "b92a99bd2790bfbb293e0f4162305c88a8ec967e8d123148f580fec5302deab2"
+    },
+    {
+      "path": "models/Shellcode_43_RewiredSAGE.pt",
+      "bytes": 81813,
+      "sha256": "c68923dc1d94b81f52a24e7b31e6442391c02f2e7894d0a561133cbc3d00193d"
+    },
+    {
+      "path": "models/Shellcode_7_Autoencoder.pt",
+      "bytes": 84767,
+      "sha256": "da252a38c99a88b7e4988b756d9eafd85b669720c39dbfb564d6bf37dfa7f23f"
+    },
+    {
+      "path": "models/Shellcode_7_EdgeMLP.pt",
+      "bytes": 41957,
+      "sha256": "a8bcec6844ccfac8292ea633d7fa654c4b465c2c6b8b74fa3f6d0ddfb7b82a82"
+    },
+    {
+      "path": "models/Shellcode_7_EGraphSAGE.pt",
+      "bytes": 81781,
+      "sha256": "2735b357c6aba53ac69a4bc20917d966bb93fecb481abbb4cdb6a073bd03c91e"
+    },
+    {
+      "path": "models/Shellcode_7_IsolationForest.joblib",
+      "bytes": 2296301,
+      "sha256": "77bdd25340339d3d6969a7aed28dfb161a9746303a8a122eb64444ce850f93a7"
+    },
+    {
+      "path": "models/Shellcode_7_RewiredSAGE.pt",
+      "bytes": 81797,
+      "sha256": "4c5384308e1e8b2bc7e68bcf19b3983e36347e758d9025f486494e5bb698957c"
+    },
+    {
+      "path": "models/Worms_19_Autoencoder.pt",
+      "bytes": 84649,
+      "sha256": "8bad8fd7a7f07ec90074e3e42c4815e446c3302a137de328680592cde40ea60b"
+    },
+    {
+      "path": "models/Worms_19_EdgeMLP.pt",
+      "bytes": 41921,
+      "sha256": "38ec1b32d771a1a24034c03106d4ec2fb9c317807b7f2fbacb0ac1a3ba8af5ee"
+    },
+    {
+      "path": "models/Worms_19_EGraphSAGE.pt",
+      "bytes": 81669,
+      "sha256": "85b0115b0ea21a734d351a37987b1dd1bf410a156aac34299f931c4d3ad3cc85"
+    },
+    {
+      "path": "models/Worms_19_IsolationForest.joblib",
+      "bytes": 2309853,
+      "sha256": "0e91ce9db18bd4658ddad82eb0fb8acfe9f4115dae7c4f680b0fc1c4252aaf04"
+    },
+    {
+      "path": "models/Worms_19_RewiredSAGE.pt",
+      "bytes": 81685,
+      "sha256": "80ea88a53c6813fef061693d4573dd82251d362a95ce10ea0ac29cc7005a1bfc"
+    },
+    {
+      "path": "models/Worms_43_Autoencoder.pt",
+      "bytes": 84649,
+      "sha256": "cd1ef794e26e01ce3eecc37f65c5c60e515d52e770d49bc60b8a04ff2b2e6048"
+    },
+    {
+      "path": "models/Worms_43_EdgeMLP.pt",
+      "bytes": 41921,
+      "sha256": "67969ba87da0220b3a991ffcf8c9c2359e2ccf73de24260346f05f01af05cd70"
+    },
+    {
+      "path": "models/Worms_43_EGraphSAGE.pt",
+      "bytes": 81669,
+      "sha256": "1b089090016239020241ff60c507bf67aba14aa71a828b8b394672f8f5ca5fc6"
+    },
+    {
+      "path": "models/Worms_43_IsolationForest.joblib",
+      "bytes": 2370221,
+      "sha256": "b92a99bd2790bfbb293e0f4162305c88a8ec967e8d123148f580fec5302deab2"
+    },
+    {
+      "path": "models/Worms_43_RewiredSAGE.pt",
+      "bytes": 81685,
+      "sha256": "f3ac823f29d0f88c78680f005503bfe99370eec182e8c5fedf0ae39bd62cca65"
+    },
+    {
+      "path": "models/Worms_7_Autoencoder.pt",
+      "bytes": 84631,
+      "sha256": "18780d6afadf95d59f45eebce3f20b30644bfab5c32d2171de2ca5c438dc3fa9"
+    },
+    {
+      "path": "models/Worms_7_EdgeMLP.pt",
+      "bytes": 41909,
+      "sha256": "de90a906dca418bb32f84a0b6f0e74f0c2d6119103c50428a268823f3a3eefb4"
+    },
+    {
+      "path": "models/Worms_7_EGraphSAGE.pt",
+      "bytes": 81589,
+      "sha256": "8a955ea19ce715d235f3f6c7d10370ff0347c422e47246d8222982c7473bf15e"
+    },
+    {
+      "path": "models/Worms_7_IsolationForest.joblib",
+      "bytes": 2296301,
+      "sha256": "77bdd25340339d3d6969a7aed28dfb161a9746303a8a122eb64444ce850f93a7"
+    },
+    {
+      "path": "models/Worms_7_RewiredSAGE.pt",
+      "bytes": 81669,
+      "sha256": "b4e1ad2649b0e24eded06fed8805a109b8af8192b4f672a0c9d733db5e613f76"
+    },
+    {
+      "path": "paper/Final_Draft.docx",
+      "bytes": 313855,
+      "sha256": "7597982f2d37c8e2eb453d3168f57be7f592c26088e4d1e4c79ece9b73f0ed48"
+    },
+    {
+      "path": "paper/Final_Draft.md",
+      "bytes": 37950,
+      "sha256": "c25d6c1ecfff4fe06f7eaac1e5736549ff7c91827c397a1bc6837ea394513067"
+    },
+    {
+      "path": "paper/Final_Draft.pdf",
+      "bytes": 722398,
+      "sha256": "67e72f8ef3b9353fed4800c29e68870a5fa988d53e232c9da90da196d2dd4b40"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4471,
+      "sha256": "917fb34ab9c092112d77f0543043b3fdee7f7db1b5c63e2e4dc6ecf74e441da4"
+    },
+    {
+      "path": "references/authors_reference.ipynb",
+      "bytes": 102031,
+      "sha256": "83dbc14231176fb5d7f819715a0a1e1f4e339aa9057b3ad72e0bbd59493da613"
+    },
+    {
+      "path": "references/authors_reference_code.txt",
+      "bytes": 9177,
+      "sha256": "3e6a6972a9b5aa9d715f85effa92155e14c84b13ae781727b9c046c66b30a2db"
+    },
+    {
+      "path": "references/authors_reference_LICENSE.txt",
+      "bytes": 11345,
+      "sha256": "edd12f1fd336a6b977fe6d5dd2243593b8036b2dc8f6235d677360287a90df3a"
+    },
+    {
+      "path": "references/dataset_metadata.json",
+      "bytes": 606,
+      "sha256": "31b70d2c31bb89b6685f213be6eebcd740461252760215e419a2e90112c98f88"
+    },
+    {
+      "path": "references/EGraphSAGE_original.pdf",
+      "bytes": 993448,
+      "sha256": "85a5330e9339c7c9ffd8432fc3fb4700bbe27f675a23dc831b3d6a27d31c7833"
+    },
+    {
+      "path": "references/libreoffice_mirrors.html",
+      "bytes": 20549,
+      "sha256": "fd2b02847462596428345d66c2362e2a8b386c9ccd2bf8665bd0aa936c2a961f"
+    },
+    {
+      "path": "references/NetFlow_v3_temporal_analysis.pdf",
+      "bytes": 923581,
+      "sha256": "7d2cc1894016503bf1ec14f73dceda290cfdfb7dc5ade345dcdd4a4d9b440b22"
+    },
+    {
+      "path": "references/official_dataset_page.html",
+      "bytes": 168711,
+      "sha256": "af69e489dc1284245fc29623cad9e5cfbbd9b2f720d2faf544de1767c83ec15c"
+    },
+    {
+      "path": "references/original_implementation_tree.json",
+      "bytes": 5167,
+      "sha256": "9e28c5c423d5a378112b4b638580a3a82417e8c8e6411a2a80ec411845142e9a"
+    },
+    {
+      "path": "references/reference_metadata.json",
+      "bytes": 6150,
+      "sha256": "9913d7a120abdbccbf40afb08866bed29aeefd81ceefc34d0cae5d9b8cdb95f4"
+    },
+    {
+      "path": "references/references.bib",
+      "bytes": 7786,
+      "sha256": "a1e730d2dee94d70b4ebe742f23efb72abf7070a9ab606befa222347849a98e5"
+    },
+    {
+      "path": "references/uq_app.js",
+      "bytes": 104497,
+      "sha256": "75f1371d5d3d7a2367a86b29ba1d056c9d8c81fa9e945230b4857b5150f98830"
+    },
+    {
+      "path": "references/uq_config.js",
+      "bytes": 1018,
+      "sha256": "8e8264655eba446a1125c050607e2eaa989a429de6b06c73bddce974185a5831"
+    },
+    {
+      "path": "references/uq_datasets_api.js",
+      "bytes": 1797,
+      "sha256": "4cab4975d03135604667edc94a6cb51aaad39b44668625195a41c7197cfcf612"
+    },
+    {
+      "path": "references/uq_download.html",
+      "bytes": 1154,
+      "sha256": "f6d6959a664058a42f899e5fb34eb76323f8845d595109cf884930bd8197eb80"
+    },
+    {
+      "path": "references/uq_download_app.js",
+      "bytes": 2544,
+      "sha256": "feb3ff78b69ab6d95bc5a25cfd2d8cde4e037856bb104f4856138ba1e932ce5b"
+    },
+    {
+      "path": "references/verified_references.json",
+      "bytes": 6586,
+      "sha256": "912f0fcccb6d0111344df32645218d91279b15c6d83dc5659d244b35592c5140"
+    },
+    {
+      "path": "reproduce.ps1",
+      "bytes": 894,
+      "sha256": "3b03872d029959e63c345c946353b62c2c8bf0451b984e1641f7dce8291e5d1d"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 155,
+      "sha256": "b671e1d1dc95ba855bbe139c915da815dd1490c8b382d51b01304738fba0d631"
+    },
+    {
+      "path": "results/analysis_verification.json",
+      "bytes": 748,
+      "sha256": "b49897f63720f5a4f7351de2946c97876dcc0b531e21b421e806db1babf60680"
+    },
+    {
+      "path": "results/Backdoor_19_Autoencoder_cost.json",
+      "bytes": 266,
+      "sha256": "df20c3272383f3aceaa47c282a67aaefd3104376046d998235431b5155ea679a"
+    },
+    {
+      "path": "results/Backdoor_19_Autoencoder_metrics.json",
+      "bytes": 3465,
+      "sha256": "0fa8b70cbba0c72e45cdb395fcc35b923c1cd2210e886d436cdbebd27e018d59"
+    },
+    {
+      "path": "results/Backdoor_19_EdgeMLP_cost.json",
+      "bytes": 260,
+      "sha256": "354aa43b24a1def4ce58ac8e8dea250908a1441e980e1282a821c8a698f9099c"
+    },
+    {
+      "path": "results/Backdoor_19_EdgeMLP_metrics.json",
+      "bytes": 3611,
+      "sha256": "767ab10971d2aba14dd5c6c28afd71b58e2f5a4064ff3d58cda1aed78b69352d"
+    },
+    {
+      "path": "results/Backdoor_19_EGraphSAGE_cost.json",
+      "bytes": 263,
+      "sha256": "1c1594245b1c3294580c496b20b0c7de56273dfc4c7c365bafc3ddf5c4ef6948"
+    },
+    {
+      "path": "results/Backdoor_19_EGraphSAGE_metrics.json",
+      "bytes": 3480,
+      "sha256": "7ce6f09d9675596809f0989791697d3118db6cfb01092720b875b8050a606bdc"
+    },
+    {
+      "path": "results/Backdoor_19_IsolationForest_cost.json",
+      "bytes": 267,
+      "sha256": "f33961298e4e35c43bba19870bbcb1c6490263b9f21fad35fc7193cd413060d3"
+    },
+    {
+      "path": "results/Backdoor_19_IsolationForest_metrics.json",
+      "bytes": 3693,
+      "sha256": "a79172943c0201edc769203d382c6a6797fbaa7a778565260ce3bc179d32e39a"
+    },
+    {
+      "path": "results/Backdoor_19_RewiredSAGE_cost.json",
+      "bytes": 263,
+      "sha256": "c9db89ffcaa7e4c6ea129d40604273c47769e08017a4fe7a1cd97ca063c52224"
+    },
+    {
+      "path": "results/Backdoor_19_RewiredSAGE_metrics.json",
+      "bytes": 3350,
+      "sha256": "900a4aa270ff898a17d5bad4379fe278a973bb4166a282018cb665a42ecfc632"
+    },
+    {
+      "path": "results/Backdoor_43_Autoencoder_cost.json",
+      "bytes": 266,
+      "sha256": "72549c6cbec2bb8448e731244ec20e837924dd006240b843e084b931f84f3925"
+    },
+    {
+      "path": "results/Backdoor_43_Autoencoder_metrics.json",
+      "bytes": 3487,
+      "sha256": "d9313a23f17b0bc36043d3290bb246f85e038fada7d554f040980ee4ccd35cf9"
+    },
+    {
+      "path": "results/Backdoor_43_EdgeMLP_cost.json",
+      "bytes": 261,
+      "sha256": "86928a557937a2c391659956641d10dd9fafd8825918fbfb49d613aa474ddf75"
+    },
+    {
+      "path": "results/Backdoor_43_EdgeMLP_metrics.json",
+      "bytes": 3604,
+      "sha256": "a66dede709547b7e3ccd27ad661da2692b0dae5b2cac43473f2755e85ad13551"
+    },
+    {
+      "path": "results/Backdoor_43_EGraphSAGE_cost.json",
+      "bytes": 261,
+      "sha256": "09a5506f1ade4d87e9d21f6083dc47c3aa450ad634d35b14f3db8b109af729e7"
+    },
+    {
+      "path": "results/Backdoor_43_EGraphSAGE_metrics.json",
+      "bytes": 3476,
+      "sha256": "210e67558152ffa210035f0e895fdcc80870a9130e108ebf7b63d65d685eb8d1"
+    },
+    {
+      "path": "results/Backdoor_43_IsolationForest_cost.json",
+      "bytes": 266,
+      "sha256": "63bb7a71d4a48b00fa6a8c31c7584764c08a7c2d2e3e3c09f73487f27854dcc9"
+    },
+    {
+      "path": "results/Backdoor_43_IsolationForest_metrics.json",
+      "bytes": 3690,
+      "sha256": "b5b64d7a08807c196fb34732cecc1694394ae7d03e7de3641caf1e2ac03faefd"
+    },
+    {
+      "path": "results/Backdoor_43_RewiredSAGE_cost.json",
+      "bytes": 264,
+      "sha256": "cc53209afd86bd5ba2904131105cbf746e563131980d5db0154858276bbab004"
+    },
+    {
+      "path": "results/Backdoor_43_RewiredSAGE_metrics.json",
+      "bytes": 3317,
+      "sha256": "3fd8ed53462442cbc046d283fe5abcc208c4edf34427939fe486c1888b30c800"
+    },
+    {
+      "path": "results/Backdoor_7_Autoencoder_cost.json",
+      "bytes": 265,
+      "sha256": "cb06e28494a0cb7e2c180bd72074de9e702b31150f0160bc9315b986f0b0a393"
+    },
+    {
+      "path": "results/Backdoor_7_Autoencoder_metrics.json",
+      "bytes": 3508,
+      "sha256": "fb4b4dd370e8d8e674d840abfe337afcc16e4147da72997daf1e03296b125d53"
+    },
+    {
+      "path": "results/Backdoor_7_EdgeMLP_cost.json",
+      "bytes": 260,
+      "sha256": "f1fef0d6c21e1800d3e1e3e9b10bed3a593d615a918b7c227fd450fe9a336e45"
+    },
+    {
+      "path": "results/Backdoor_7_EdgeMLP_metrics.json",
+      "bytes": 3603,
+      "sha256": "c372ab02488778891b30c7bfbce5bd84ec34b817c4e2762eac16d9e6f9e3a3c1"
+    },
+    {
+      "path": "results/Backdoor_7_EGraphSAGE_cost.json",
+      "bytes": 262,
+      "sha256": "45bc41660db944c35d384e52a462e1d9218a2af148fb884510383e5e45ede6dd"
+    },
+    {
+      "path": "results/Backdoor_7_EGraphSAGE_metrics.json",
+      "bytes": 3471,
+      "sha256": "a0e2eff39ad2e6442e264e6c169911a2de86d2992e59293fcca13d5edfc16626"
+    },
+    {
+      "path": "results/Backdoor_7_IsolationForest_cost.json",
+      "bytes": 266,
+      "sha256": "28d72cf6e3f63b67db52718b6ab309a972aec76d8e82261442ec7a1cdc6fe9ed"
+    },
+    {
+      "path": "results/Backdoor_7_IsolationForest_metrics.json",
+      "bytes": 3674,
+      "sha256": "7d66dbbc783070acc7099c222b9bb2f3be793b8b872e58d891fe9773b36846c0"
+    },
+    {
+      "path": "results/Backdoor_7_RewiredSAGE_cost.json",
+      "bytes": 263,
+      "sha256": "672f55ad9814d1333d4097b785573d65642a6bb91bacf9b0b85bbdb7eca76eeb"
+    },
+    {
+      "path": "results/Backdoor_7_RewiredSAGE_metrics.json",
+      "bytes": 3347,
+      "sha256": "9e02312ec48e1d69ecacb8fc49c1bfdea3540238e8a96e770c67d0b47c6120e5"
+    },
+    {
+      "path": "results/checkpoint_verification.json",
+      "bytes": 21961,
+      "sha256": "3ba9ae76aaa0df43a8076601ba2a1018319569d2ba26262f708183d41ee52901"
+    },
+    {
+      "path": "results/costs.csv",
+      "bytes": 10893,
+      "sha256": "b034608d3ba8a50e067dcd43e2ca4bfd53fd65cd32da8ca3c827771c8a52c87a"
+    },
+    {
+      "path": "results/DoS_19_Autoencoder_cost.json",
+      "bytes": 261,
+      "sha256": "bd35aedcd5f26924408ac18fdcfd9d613eba9174c37692d9ee5d3527f23d8af9"
+    },
+    {
+      "path": "results/DoS_19_Autoencoder_metrics.json",
+      "bytes": 3435,
+      "sha256": "31bdcadf9a0e95a239458b6a3feb8fd6a4255ff9d622301ea82175a4ee0f4612"
+    },
+    {
+      "path": "results/DoS_19_EdgeMLP_cost.json",
+      "bytes": 254,
+      "sha256": "be6e0e03a52e0d67b67b2774224968875bc8949599e1b81b145f3097a3da4efb"
+    },
+    {
+      "path": "results/DoS_19_EdgeMLP_metrics.json",
+      "bytes": 3598,
+      "sha256": "e6a666b1eda73cd342859ee04de50ea675dbba92ec7988e8a2de8076802ac9bd"
+    },
+    {
+      "path": "results/DoS_19_EGraphSAGE_cost.json",
+      "bytes": 259,
+      "sha256": "5781943f1566c8b8aa4938a930828e4ff88d1f3820bae066a77a539094404d2f"
+    },
+    {
+      "path": "results/DoS_19_EGraphSAGE_metrics.json",
+      "bytes": 3451,
+      "sha256": "6306c1c99c590da3551d6a54681b737038bca5cfbdec63a3904b6ff07df365eb"
+    },
+    {
+      "path": "results/DoS_19_IsolationForest_cost.json",
+      "bytes": 262,
+      "sha256": "136c7ac29da9b3d0b5f390e5a81247713534589142888ad28fda9472da902397"
+    },
+    {
+      "path": "results/DoS_19_IsolationForest_metrics.json",
+      "bytes": 3742,
+      "sha256": "36a16f03311bfb6f727f495bd8fec38ffd2f5262f859b17eb2be83765d55bd2d"
+    },
+    {
+      "path": "results/DoS_19_RewiredSAGE_cost.json",
+      "bytes": 260,
+      "sha256": "f161456e98c1bd64112fe916ca45b72a3da4f8441d6e1e5a2120f4769fde9d1d"
+    },
+    {
+      "path": "results/DoS_19_RewiredSAGE_metrics.json",
+      "bytes": 3254,
+      "sha256": "77db9eb36cb7d3414b5fbd322c80c5c18bdf5ec1f882d1b20788082ce055c09b"
+    },
+    {
+      "path": "results/DoS_43_Autoencoder_cost.json",
+      "bytes": 260,
+      "sha256": "d1ce55cd95e5ac75290a172a0162436fc2d43939419cae465f3eabe3226b167f"
+    },
+    {
+      "path": "results/DoS_43_Autoencoder_metrics.json",
+      "bytes": 3457,
+      "sha256": "9202d9d1ec697a852afda17a00cb8b194dfec3a753fa8f5b033b49d9ac16b461"
+    },
+    {
+      "path": "results/DoS_43_EdgeMLP_cost.json",
+      "bytes": 256,
+      "sha256": "cd25e5f93139128e8f958364e845f43f49c564eaee1f424716f7dc9c22b734e8"
+    },
+    {
+      "path": "results/DoS_43_EdgeMLP_metrics.json",
+      "bytes": 3539,
+      "sha256": "29fa6a9177d5e56f2a0c0b5cf6ea02bd562c72b97c32c2474f0bb59e449d2c73"
+    },
+    {
+      "path": "results/DoS_43_EGraphSAGE_cost.json",
+      "bytes": 258,
+      "sha256": "c8b2e02d7aff89aeae1453d72e36a7cca9e10c47aa15282bac9d7ee90cc2a3b6"
+    },
+    {
+      "path": "results/DoS_43_EGraphSAGE_metrics.json",
+      "bytes": 3446,
+      "sha256": "bc91d1f45c5a4f47a420ee7780a553dc73444126a62b77cac407384b1fbde5cc"
+    },
+    {
+      "path": "results/DoS_43_IsolationForest_cost.json",
+      "bytes": 262,
+      "sha256": "516f1132ad6a6d48204b2c8f44066764a46aa33282f4d18aa9f12af1faa1920d"
+    },
+    {
+      "path": "results/DoS_43_IsolationForest_metrics.json",
+      "bytes": 3752,
+      "sha256": "32ada3cccc1a472a94fb1a5f8f9fc9042573f0b33faa7663b69f573c6ee41836"
+    },
+    {
+      "path": "results/DoS_43_RewiredSAGE_cost.json",
+      "bytes": 259,
+      "sha256": "712a05e3aabb7e8220e09c4279ca5868d822cb05753f488234a25ab675cd55b9"
+    },
+    {
+      "path": "results/DoS_43_RewiredSAGE_metrics.json",
+      "bytes": 3299,
+      "sha256": "e3db04db40bd0f8317ed766bd29f2073c67853c29838b99f6535e1908a064e36"
+    },
+    {
+      "path": "results/DoS_7_Autoencoder_cost.json",
+      "bytes": 259,
+      "sha256": "1adc9a14ebad3eb96fa02c374242128a00cd8efdb0655106698dc3079e160bc7"
+    },
+    {
+      "path": "results/DoS_7_Autoencoder_metrics.json",
+      "bytes": 3478,
+      "sha256": "3b1cf59bbceff21e6bc815548616a56d16f98916b8479f0efd6ab49f6caa43eb"
+    },
+    {
+      "path": "results/DoS_7_EdgeMLP_cost.json",
+      "bytes": 255,
+      "sha256": "d103fec3e75a21492f275e0ce27044a388346616cacd423a2550d69c3791eb7e"
+    },
+    {
+      "path": "results/DoS_7_EdgeMLP_metrics.json",
+      "bytes": 3550,
+      "sha256": "71d4d34853d04175a93fdb11ab7ceab2b9c267ae5b6cfac83bd7553bb2d557d5"
+    },
+    {
+      "path": "results/DoS_7_EGraphSAGE_cost.json",
+      "bytes": 257,
+      "sha256": "6a63a99493cc6f2d2fc0c59ec637cb04a59ed11475384ddbde9e58b3bd94b1f3"
+    },
+    {
+      "path": "results/DoS_7_EGraphSAGE_metrics.json",
+      "bytes": 3437,
+      "sha256": "cf9eae04edbf2e49aebf5b7eccd726ba32ad66c124ffb73fab11f15e3a95f9a8"
+    },
+    {
+      "path": "results/DoS_7_IsolationForest_cost.json",
+      "bytes": 262,
+      "sha256": "2fe95c84e2326671aca5f49e3817bf7b5285457f64083d4602348ee8a27a488f"
+    },
+    {
+      "path": "results/DoS_7_IsolationForest_metrics.json",
+      "bytes": 3718,
+      "sha256": "302fbc1bbfac1780cfa65f11bdb91f08cedc241637d87cee793c2e0eee52e5de"
+    },
+    {
+      "path": "results/DoS_7_RewiredSAGE_cost.json",
+      "bytes": 257,
+      "sha256": "485151aa7a31c5bb8b1a5d77527238d6365564a6618639ddb1605f0f08a1f7e8"
+    },
+    {
+      "path": "results/DoS_7_RewiredSAGE_metrics.json",
+      "bytes": 3339,
+      "sha256": "de4eb84b48cc0cf6a5268fa9a174e739b59baf91935d8097e00cd0784f98bba2"
+    },
+    {
+      "path": "results/Exploits_19_Autoencoder_cost.json",
+      "bytes": 266,
+      "sha256": "7914b0e9bfe1583480737f45eaa647045848be3637b006f15b0d8f6f71ad79da"
+    },
+    {
+      "path": "results/Exploits_19_Autoencoder_metrics.json",
+      "bytes": 3534,
+      "sha256": "290dbeb545fc697419488a0bfff668d0de54e8d658ff871b33bd6bc4e9b7f171"
+    },
+    {
+      "path": "results/Exploits_19_EdgeMLP_cost.json",
+      "bytes": 261,
+      "sha256": "3d97935993cff362feeedcd381b3265d1c60991b9294f7e84b5f9155bd925ffc"
+    },
+    {
+      "path": "results/Exploits_19_EdgeMLP_metrics.json",
+      "bytes": 3693,
+      "sha256": "9ec175aaad91cb11dc9368f1250a6239507724f030bd38e1123ec2f43cdb79e2"
+    },
+    {
+      "path": "results/Exploits_19_EGraphSAGE_cost.json",
+      "bytes": 265,
+      "sha256": "82aa5d8f749796b1729848e7b737ff41268f2c7953965d7d645e40b28367494e"
+    },
+    {
+      "path": "results/Exploits_19_EGraphSAGE_metrics.json",
+      "bytes": 3522,
+      "sha256": "b0dd696715e0248fa7c5eb05cf14b4661162e26dcd47997cca4944de6cbed913"
+    },
+    {
+      "path": "results/Exploits_19_IsolationForest_cost.json",
+      "bytes": 267,
+      "sha256": "bd10e84621b7301f7d235b096e82362b1816cbd6a1d5b2f489220565009fc2cd"
+    },
+    {
+      "path": "results/Exploits_19_IsolationForest_metrics.json",
+      "bytes": 3773,
+      "sha256": "7d1c69209b7369c5d1a5ceaeb9f6503e6567b28c65639132075a1b21227d7adf"
+    },
+    {
+      "path": "results/Exploits_19_RewiredSAGE_cost.json",
+      "bytes": 265,
+      "sha256": "ca3a5e7c53dc891c554fbade2b986e9a6436aa98e9e60860f41d30ef21bfe699"
+    },
+    {
+      "path": "results/Exploits_19_RewiredSAGE_metrics.json",
+      "bytes": 3299,
+      "sha256": "3a7f112674f529a208fac7ba646b61d0327f79cc843a24161b25cc6470ea82b4"
+    },
+    {
+      "path": "results/Exploits_43_Autoencoder_cost.json",
+      "bytes": 266,
+      "sha256": "9b4496c951f5ad989e2faaae30eebcdaf1954a7b176bf43ab5db0ef00c5b7324"
+    },
+    {
+      "path": "results/Exploits_43_Autoencoder_metrics.json",
+      "bytes": 3550,
+      "sha256": "727393964d32629086a59ae2861bda21c2debe6707ac4b978acd3496da755e10"
+    },
+    {
+      "path": "results/Exploits_43_EdgeMLP_cost.json",
+      "bytes": 260,
+      "sha256": "bf2de82b1519747394e88e45a11f4a5d57283ec6f8a84a93938070226b9856ad"
+    },
+    {
+      "path": "results/Exploits_43_EdgeMLP_metrics.json",
+      "bytes": 3683,
+      "sha256": "22a257da5e78d3022137f4e1b8de29edf223781833b1ccb64d42f82cf0663ca3"
+    },
+    {
+      "path": "results/Exploits_43_EGraphSAGE_cost.json",
+      "bytes": 265,
+      "sha256": "541523e37733c9150580390f6221320150f49fd54474f3a74932ebb8033c166f"
+    },
+    {
+      "path": "results/Exploits_43_EGraphSAGE_metrics.json",
+      "bytes": 3522,
+      "sha256": "3a224169365b2882c4663f24bf45b749a2f77609d04db4bb4f817f97d5b85d8d"
+    },
+    {
+      "path": "results/Exploits_43_IsolationForest_cost.json",
+      "bytes": 268,
+      "sha256": "7b813ff45537469ea83610a65e58c45e40228963fbbbc1129526f17e9387862d"
+    },
+    {
+      "path": "results/Exploits_43_IsolationForest_metrics.json",
+      "bytes": 3770,
+      "sha256": "c410742c55a4a40b49f2e9308459281182db2c496e0fac3b50bc317aab102685"
+    },
+    {
+      "path": "results/Exploits_43_RewiredSAGE_cost.json",
+      "bytes": 265,
+      "sha256": "c7829d9eb51b37d672b7094ad3a96911aaee1a55fbc3a86da8273b954ed56013"
+    },
+    {
+      "path": "results/Exploits_43_RewiredSAGE_metrics.json",
+      "bytes": 3396,
+      "sha256": "700c4684df7e9f9cfa365de50fbab4877a34f5c1d9bc69119deb4fe855bed516"
+    },
+    {
+      "path": "results/Exploits_7_Autoencoder_cost.json",
+      "bytes": 264,
+      "sha256": "47a18b47dd592c68650c5ead721e95d460678a4a00beba562dc34d0fe9c12a44"
+    },
+    {
+      "path": "results/Exploits_7_Autoencoder_metrics.json",
+      "bytes": 3549,
+      "sha256": "64a04f242892640f89945f1b95cade647cdfad02654b2013dab7c24110f868f9"
+    },
+    {
+      "path": "results/Exploits_7_EdgeMLP_cost.json",
+      "bytes": 260,
+      "sha256": "e19ce1c07714a2dc818a8794d887029f7aea23e57c9f2518180fed44029f3788"
+    },
+    {
+      "path": "results/Exploits_7_EdgeMLP_metrics.json",
+      "bytes": 3673,
+      "sha256": "1caa2b1519be543809f6e13138c700e9aaef7fcdf052cdfe4761743a1299287f"
+    },
+    {
+      "path": "results/Exploits_7_EGraphSAGE_cost.json",
+      "bytes": 262,
+      "sha256": "742dcd15d38669283c335bd673f79f06f45d92d6410c77dd54bcdd9431bd815c"
+    },
+    {
+      "path": "results/Exploits_7_EGraphSAGE_metrics.json",
+      "bytes": 3525,
+      "sha256": "a2eb8cd87961e1285177441e744b391bdcae731c3a54f5f2ca45f5ef86e58061"
+    },
+    {
+      "path": "results/Exploits_7_IsolationForest_cost.json",
+      "bytes": 265,
+      "sha256": "4e5f9ce3b70ce14ea52c91dbee11a02e8bc10836befc2b2230e3dd6fcdb4b250"
+    },
+    {
+      "path": "results/Exploits_7_IsolationForest_metrics.json",
+      "bytes": 3766,
+      "sha256": "214ef90e9856c19037b56fbbf62e67d4533c4f3e17b22647df81e8e3d91137f5"
+    },
+    {
+      "path": "results/Exploits_7_RewiredSAGE_cost.json",
+      "bytes": 264,
+      "sha256": "bc71c1e6cc80c8750f517c4ac2a0b38ef6aab9afe0e29629d190e187fe6bbcee"
+    },
+    {
+      "path": "results/Exploits_7_RewiredSAGE_metrics.json",
+      "bytes": 3376,
+      "sha256": "44f6ec131f57ef1bac43aa724de72affc9f48af53541da3ceb31f84b8296c47b"
+    },
+    {
+      "path": "results/Fuzzers_19_Autoencoder_cost.json",
+      "bytes": 265,
+      "sha256": "91e626b0f09ce5ee526292afe345b4d6014c074b3124bcedb38ee27ecc79337f"
+    },
+    {
+      "path": "results/Fuzzers_19_Autoencoder_metrics.json",
+      "bytes": 3465,
+      "sha256": "8775d167557337384b0e2187cf8f9ab1ec18c864097c3a8e06cf9ae1ec5498ff"
+    },
+    {
+      "path": "results/Fuzzers_19_EdgeMLP_cost.json",
+      "bytes": 258,
+      "sha256": "ef888d81d76b04d1ef6748796ab21c3cde1cec902fb3280b5cb139c7d72970d1"
+    },
+    {
+      "path": "results/Fuzzers_19_EdgeMLP_metrics.json",
+      "bytes": 3621,
+      "sha256": "47a23507caf931ca0e16bfb65706d068b9cb5181384183e0999c5b833a2c1a71"
+    },
+    {
+      "path": "results/Fuzzers_19_EGraphSAGE_cost.json",
+      "bytes": 262,
+      "sha256": "99260e007c00d6b3463d53ed34a2113e9b23b431024dfc7daf2974d4c43ca5ee"
+    },
+    {
+      "path": "results/Fuzzers_19_EGraphSAGE_metrics.json",
+      "bytes": 3478,
+      "sha256": "0cdc1bd60b8c402852b212c7b7d4ff3484e3a2fcdc7f523203f03d0e923fa83e"
+    },
+    {
+      "path": "results/Fuzzers_19_IsolationForest_cost.json",
+      "bytes": 266,
+      "sha256": "f419abdd4f3bdcdc27babab773d982823a5f05cbd1f198039496a2ffdd3d04c2"
+    },
+    {
+      "path": "results/Fuzzers_19_IsolationForest_metrics.json",
+      "bytes": 3789,
+      "sha256": "74b791899ba6ac12ab87fc6c9fe240157ad5226cab7c339439d2c36fc76729d8"
+    },
+    {
+      "path": "results/Fuzzers_19_RewiredSAGE_cost.json",
+      "bytes": 262,
+      "sha256": "1c371d814114031f1608c4c10d6d3cf2b66de5858af3998678c60c373ea4560d"
+    },
+    {
+      "path": "results/Fuzzers_19_RewiredSAGE_metrics.json",
+      "bytes": 3352,
+      "sha256": "c697e7f988f572b22feed535ff7fbae8f8bbd20733ba137d1d0f2cfb3ab2425e"
+    },
+    {
+      "path": "results/Fuzzers_43_Autoencoder_cost.json",
+      "bytes": 264,
+      "sha256": "7bdd1660a9fe6514cc85b367041cba050a96c2c1600328da2e79201b09b3cbc7"
+    },
+    {
+      "path": "results/Fuzzers_43_Autoencoder_metrics.json",
+      "bytes": 3487,
+      "sha256": "e855a4124a42e2f7a4e4da230532611297322779bc2ebb7dd82f9e43f9ecbc12"
+    },
+    {
+      "path": "results/Fuzzers_43_EdgeMLP_cost.json",
+      "bytes": 258,
+      "sha256": "d040b3eb11730b2a96d7be8a555e8ae8abd3f0f6645cbef90aeada76fd12e30a"
+    },
+    {
+      "path": "results/Fuzzers_43_EdgeMLP_metrics.json",
+      "bytes": 3613,
+      "sha256": "125153c25f1d3afa12edf12f1bf8a1ca57d26913c6bd9ee5406958185fd1df06"
+    },
+    {
+      "path": "results/Fuzzers_43_EGraphSAGE_cost.json",
+      "bytes": 262,
+      "sha256": "038c1a4e7c5fad55b32ee2b1a8e9e57d0e422a4554ac0f05668124660d904bf5"
+    },
+    {
+      "path": "results/Fuzzers_43_EGraphSAGE_metrics.json",
+      "bytes": 3483,
+      "sha256": "97c5281b659e9193419b37bdd4c440733e7cd7f2d7d78ab51a43da1cc3fe6369"
+    },
+    {
+      "path": "results/Fuzzers_43_IsolationForest_cost.json",
+      "bytes": 263,
+      "sha256": "3df3bfe466572b4de727764eafc47c60eca8294812982e0f77e1409f7af995cb"
+    },
+    {
+      "path": "results/Fuzzers_43_IsolationForest_metrics.json",
+      "bytes": 3786,
+      "sha256": "95adfd4f9f06103394842121d9a609d349e76e0e135a18d430074d4f7a739bcb"
+    },
+    {
+      "path": "results/Fuzzers_43_RewiredSAGE_cost.json",
+      "bytes": 263,
+      "sha256": "e757dccc15f50b5b3d4aebdff8d949d0ba0daaf8a9fc397da3ee95d518119da2"
+    },
+    {
+      "path": "results/Fuzzers_43_RewiredSAGE_metrics.json",
+      "bytes": 3315,
+      "sha256": "a1c0e306a9c5150195236cdc771a4f0e5f93a6f64aa0dd6a8469111836631e7a"
+    },
+    {
+      "path": "results/Fuzzers_7_Autoencoder_cost.json",
+      "bytes": 264,
+      "sha256": "57fb56e0d8bf4ad66ab7805bacac8911dcd0055ed5d4cfbaeb048acfa1948360"
+    },
+    {
+      "path": "results/Fuzzers_7_Autoencoder_metrics.json",
+      "bytes": 3508,
+      "sha256": "c24f929fe6be3f3e8907c0369334a381e00601566b15d4c7e54a9b77366195e9"
+    },
+    {
+      "path": "results/Fuzzers_7_EdgeMLP_cost.json",
+      "bytes": 257,
+      "sha256": "8db9a85f0282feed370b0b7c35eb05a4b7c3204fe7e4c45cc6d122ce4a0fa02b"
+    },
+    {
+      "path": "results/Fuzzers_7_EdgeMLP_metrics.json",
+      "bytes": 3604,
+      "sha256": "ead11d93a4a8004c2fe8c868e0e9eaa5576add16df911bc4ccc40e80b6122a84"
+    },
+    {
+      "path": "results/Fuzzers_7_EGraphSAGE_cost.json",
+      "bytes": 259,
+      "sha256": "edb20caf41ac2abc6b8b30179a425a21543cfa9162009219e98c0ca38c8c82ed"
+    },
+    {
+      "path": "results/Fuzzers_7_EGraphSAGE_metrics.json",
+      "bytes": 3477,
+      "sha256": "11841b33d62937150f75ea84b11c598ef9285d3c3f5359c641c732813a10f5cd"
+    },
+    {
+      "path": "results/Fuzzers_7_IsolationForest_cost.json",
+      "bytes": 264,
+      "sha256": "49543ceabac63207e12a6c6061548fb4e45840dc44e577ef77556ac4492b43d4"
+    },
+    {
+      "path": "results/Fuzzers_7_IsolationForest_metrics.json",
+      "bytes": 3764,
+      "sha256": "a8eba62b529475b75431b8a1b861b3aaea09f9c37ea65c2afa9c7295444600fb"
+    },
+    {
+      "path": "results/Fuzzers_7_RewiredSAGE_cost.json",
+      "bytes": 262,
+      "sha256": "f3e1815b2fa3f73b40a574005ade0d597e8b49cca6ca34b31f0c0cb67eb2dab2"
+    },
+    {
+      "path": "results/Fuzzers_7_RewiredSAGE_metrics.json",
+      "bytes": 3312,
+      "sha256": "2273c10fea125d615c407deebeccb32f12066d1e59934c9cc1bcc84858a804d2"
+    },
+    {
+      "path": "results/Generic_19_Autoencoder_cost.json",
+      "bytes": 264,
+      "sha256": "e67f0f7ca465fb43bc035eecd3ac879e357e6aee62ed4d89e59d4e70738e619b"
+    },
+    {
+      "path": "results/Generic_19_Autoencoder_metrics.json",
+      "bytes": 3462,
+      "sha256": "71ce80f32406a509b6a3db28d396ada4198e14bf76c9edf2071b15dd37528b45"
+    },
+    {
+      "path": "results/Generic_19_EdgeMLP_cost.json",
+      "bytes": 260,
+      "sha256": "c6fa3c17ed0df7edb74e672674c785c0e8b19e55fba54672b2c11d421b787427"
+    },
+    {
+      "path": "results/Generic_19_EdgeMLP_metrics.json",
+      "bytes": 3652,
+      "sha256": "f7b953a1f61a2ebb7d909b8fb71d000a68b1084fbe61e3c46d1a42aa7c084020"
+    },
+    {
+      "path": "results/Generic_19_EGraphSAGE_cost.json",
+      "bytes": 261,
+      "sha256": "e299802e93fbe348bd8a0efed48fd8cc2385ad322db613d0713692a8d99fbf4f"
+    },
+    {
+      "path": "results/Generic_19_EGraphSAGE_metrics.json",
+      "bytes": 3495,
+      "sha256": "47601b0212764a46739544a6f79f59dee47dfc630d33ddf7289e1da22eb18742"
+    },
+    {
+      "path": "results/Generic_19_IsolationForest_cost.json",
+      "bytes": 266,
+      "sha256": "d53a600db34c4101a76f8a72d6d4533e7535a6eba0eaaa89ff6ec32a16e167eb"
+    },
+    {
+      "path": "results/Generic_19_IsolationForest_metrics.json",
+      "bytes": 3783,
+      "sha256": "30d87fff65492c39f8c4eaa3a7eeb841111cb36e881cc81a845c8deb7cb9fa9a"
+    },
+    {
+      "path": "results/Generic_19_RewiredSAGE_cost.json",
+      "bytes": 261,
+      "sha256": "d21e4e5d7a1f11b84d8c2fb27488e24304f918a786cdcd035bae3f3f64b9024a"
+    },
+    {
+      "path": "results/Generic_19_RewiredSAGE_metrics.json",
+      "bytes": 3366,
+      "sha256": "307fa6abc0d02636ac6bd68d890713f4daa292dcf8ceaf01b1171ca8896da5e2"
+    },
+    {
+      "path": "results/Generic_43_Autoencoder_cost.json",
+      "bytes": 265,
+      "sha256": "24da8ae1866679aa8672001ee6b38aa79c74122feb60263fe46ef82cf326e373"
+    },
+    {
+      "path": "results/Generic_43_Autoencoder_metrics.json",
+      "bytes": 3484,
+      "sha256": "a39adf2a24cb1e51db77a5c16dea2cb2f2c881eacd328756243d7e5b8054dead"
+    },
+    {
+      "path": "results/Generic_43_EdgeMLP_cost.json",
+      "bytes": 259,
+      "sha256": "abc40f4ce14f76bfcaf6dd2b861ff8d6c9467b36de68521fba27388554af05ca"
+    },
+    {
+      "path": "results/Generic_43_EdgeMLP_metrics.json",
+      "bytes": 3635,
+      "sha256": "1a987eabdf891074bae59e2fe2660e8dc803eeff38a86b6bdff26696505234b1"
+    },
+    {
+      "path": "results/Generic_43_EGraphSAGE_cost.json",
+      "bytes": 263,
+      "sha256": "6249bafdf3fec8fff81842dddd0941c1cc4aba4d4531fdfed0959d1116a05f8e"
+    },
+    {
+      "path": "results/Generic_43_EGraphSAGE_metrics.json",
+      "bytes": 3495,
+      "sha256": "86824e241a6c1ddab82457cc0e7c4b9bb73277997e537632e9d581edbf4adbb1"
+    },
+    {
+      "path": "results/Generic_43_IsolationForest_cost.json",
+      "bytes": 265,
+      "sha256": "e052d9a112573ae229ab5cd92721d94a2d006a91be03f4cb4bdb6ad35ef5b6ee"
+    },
+    {
+      "path": "results/Generic_43_IsolationForest_metrics.json",
+      "bytes": 3777,
+      "sha256": "5534327c7b042a8798bf2569d924e0e2e21227c6249d95453dd60e09333c2b88"
+    },
+    {
+      "path": "results/Generic_43_RewiredSAGE_cost.json",
+      "bytes": 262,
+      "sha256": "9da264b1aab88a3cc7989ad3806d861a9273e2a14ee094b2522f7a93a60946e1"
+    },
+    {
+      "path": "results/Generic_43_RewiredSAGE_metrics.json",
+      "bytes": 3330,
+      "sha256": "0d8678599040d786b4cc7265192a6056a1d5f568f5d5eef2498184b6c3e1b9c9"
+    },
+    {
+      "path": "results/Generic_7_Autoencoder_cost.json",
+      "bytes": 263,
+      "sha256": "cc52c02bfdc06d2f8633cfd13e00da6154f3d66689ce2a77a8061007263a212e"
+    },
+    {
+      "path": "results/Generic_7_Autoencoder_metrics.json",
+      "bytes": 3519,
+      "sha256": "35bbf2f662d9e5950d8e87d5e64991d096503f938dad454321cd66dcee58c819"
+    },
+    {
+      "path": "results/Generic_7_EdgeMLP_cost.json",
+      "bytes": 259,
+      "sha256": "f6dcd86a9f51d461a9b735c81af6ae9a7c62d1427a41e5393c5253555e0a4900"
+    },
+    {
+      "path": "results/Generic_7_EdgeMLP_metrics.json",
+      "bytes": 3644,
+      "sha256": "f9cd010ac186c0ce4cca8ad6d8ab7b91e5a00d40477effccb0e14c6e98c42bb3"
+    },
+    {
+      "path": "results/Generic_7_EGraphSAGE_cost.json",
+      "bytes": 260,
+      "sha256": "5e1123c2e06b7428e3875c5879b6cfcf6859ea8d4b9e5c44405839be0e2541c9"
+    },
+    {
+      "path": "results/Generic_7_EGraphSAGE_metrics.json",
+      "bytes": 3488,
+      "sha256": "1bd7a1cf365909f11d6f8a89c5679fa81cc826a7484d7b7603a1edb935d682f8"
+    },
+    {
+      "path": "results/Generic_7_IsolationForest_cost.json",
+      "bytes": 264,
+      "sha256": "40f8057b6dc8e140353dd2f1a008cb8af0cbaca419ce446eadf3d26498bad3a1"
+    },
+    {
+      "path": "results/Generic_7_IsolationForest_metrics.json",
+      "bytes": 3759,
+      "sha256": "47d3698efbabb20fdee6e8251a6e0008d8a39399650e1007ed8f63f851268799"
+    },
+    {
+      "path": "results/Generic_7_RewiredSAGE_cost.json",
+      "bytes": 262,
+      "sha256": "af523ac12cf0d8ae90387650e092c949e98255877ae8a360d5e3e4ea0691fc63"
+    },
+    {
+      "path": "results/Generic_7_RewiredSAGE_metrics.json",
+      "bytes": 3324,
+      "sha256": "05716c375d5ebe6ff81753b624fea479f2613f9391fee36449b3b21cf6f8fd3c"
+    },
+    {
+      "path": "results/graph_context_audit.json",
+      "bytes": 1563,
+      "sha256": "15e8ed39e0bdb4515394503e2bd24eceb64ff2697d545bdb119d63d0f9a541f7"
+    },
+    {
+      "path": "results/macro_supported_families.csv",
+      "bytes": 4018,
+      "sha256": "a2dce873114814101637b58cff779e81e39696119104c9078f8c41ca2092faaa"
+    },
+    {
+      "path": "results/method_checks.json",
+      "bytes": 213,
+      "sha256": "e9accf4b58235ba5949dab8a7f191503232dbe83a9dcc6c12766f3d90157a2b0"
+    },
+    {
+      "path": "results/metrics.csv",
+      "bytes": 156682,
+      "sha256": "ddcd1275aa718db4e03cd0c588bb30ee15a7b6cb97006dfafe1f870feddaeb92"
+    },
+    {
+      "path": "results/paired_topology_deltas.csv",
+      "bytes": 536,
+      "sha256": "411dd184db70417c480f4915a9f980b27104144136923d8660603b3c197a6028"
+    },
+    {
+      "path": "results/Reconnaissance_19_Autoencoder_cost.json",
+      "bytes": 271,
+      "sha256": "911af894c2b23b54f8ac8f6a23e12bc682b7e304ea841c8a8b6d46bf3aadf435"
+    },
+    {
+      "path": "results/Reconnaissance_19_Autoencoder_metrics.json",
+      "bytes": 3502,
+      "sha256": "47715071334eaa4c67cfd55e48bc6557b45aa32ac3c46a3ca7cfeed73df6ae14"
+    },
+    {
+      "path": "results/Reconnaissance_19_EdgeMLP_cost.json",
+      "bytes": 265,
+      "sha256": "b137bcf14a54763ed43ee7f1b4588f75a7581ee9225cffdf1a3f327ea292a810"
+    },
+    {
+      "path": "results/Reconnaissance_19_EdgeMLP_metrics.json",
+      "bytes": 3649,
+      "sha256": "19f55e502d798deb168a5c1fda47969e7f56e47f564082c3134899dd7e978c2e"
+    },
+    {
+      "path": "results/Reconnaissance_19_EGraphSAGE_cost.json",
+      "bytes": 267,
+      "sha256": "e1de58fd36889110b491a8f99156d1ad8fd8a94f3659def22af27e3ad684e454"
+    },
+    {
+      "path": "results/Reconnaissance_19_EGraphSAGE_metrics.json",
+      "bytes": 3537,
+      "sha256": "5cb7dfc7ef2734ff51cc96ed0fd690a464968c6ed662b0e73b6e1d35666283ea"
+    },
+    {
+      "path": "results/Reconnaissance_19_IsolationForest_cost.json",
+      "bytes": 272,
+      "sha256": "89e1d11f99d6250c0b168bbdc543287e26b1000a17cb9c9abc1f864e4af726f5"
+    },
+    {
+      "path": "results/Reconnaissance_19_IsolationForest_metrics.json",
+      "bytes": 3790,
+      "sha256": "486e5ce13958009e32b0e86f68b10dd79643a49980fbe1237e5789e19d53a82d"
+    },
+    {
+      "path": "results/Reconnaissance_19_RewiredSAGE_cost.json",
+      "bytes": 269,
+      "sha256": "9bd7948cf6a081a4419ef10fb2fd4e6d3dbdbe54b5a4abdfb793b845b834a335"
+    },
+    {
+      "path": "results/Reconnaissance_19_RewiredSAGE_metrics.json",
+      "bytes": 3416,
+      "sha256": "b944d0744b231fe9664be400c369e8a1e065fa12e0ce4c62a5d1e7f95bf60921"
+    },
+    {
+      "path": "results/Reconnaissance_43_Autoencoder_cost.json",
+      "bytes": 271,
+      "sha256": "5a3e92af414247254b31cf142ff7e9b0316baa459555e01dcedded2806768f18"
+    },
+    {
+      "path": "results/Reconnaissance_43_Autoencoder_metrics.json",
+      "bytes": 3524,
+      "sha256": "7631a09c37d78bc6b14ecf7fc63159ee699c59d08e1550eb92967381b24d9994"
+    },
+    {
+      "path": "results/Reconnaissance_43_EdgeMLP_cost.json",
+      "bytes": 264,
+      "sha256": "72fa4480d1136f629fe58e09e5365c9bcb572441397c529bf609b96a6573bc58"
+    },
+    {
+      "path": "results/Reconnaissance_43_EdgeMLP_metrics.json",
+      "bytes": 3666,
+      "sha256": "ea5bd7b57cc8d322019f1b3387c2c0ac7ef72f2c23aa94c3b08d14b1979fefba"
+    },
+    {
+      "path": "results/Reconnaissance_43_EGraphSAGE_cost.json",
+      "bytes": 268,
+      "sha256": "7278e6d2ff4ef2530091a41a564132452289acea7f12ddaf65c488b7eaec1fcf"
+    },
+    {
+      "path": "results/Reconnaissance_43_EGraphSAGE_metrics.json",
+      "bytes": 3529,
+      "sha256": "977cb510902613a4e0f00fed61a94f732c7e1f1afe215c42ffb7a3991c3f671a"
+    },
+    {
+      "path": "results/Reconnaissance_43_IsolationForest_cost.json",
+      "bytes": 272,
+      "sha256": "c06ed39d93e498e69dbfa8425057ef4bfee51e405aa65582d2e87865fde124a6"
+    },
+    {
+      "path": "results/Reconnaissance_43_IsolationForest_metrics.json",
+      "bytes": 3740,
+      "sha256": "a1c89b9cf0231f7fa324d6e054295b9d7d6db5e8ac948dad887ddd8661b61c54"
+    },
+    {
+      "path": "results/Reconnaissance_43_RewiredSAGE_cost.json",
+      "bytes": 269,
+      "sha256": "259183da4025c568fdf514e3fbdb5f96a818f5696b0411b7fb22927fd0168b49"
+    },
+    {
+      "path": "results/Reconnaissance_43_RewiredSAGE_metrics.json",
+      "bytes": 3369,
+      "sha256": "fc7a27674c9c083030fdc615b43b17338ccc9a010ed6105d27c39f7365561972"
+    },
+    {
+      "path": "results/Reconnaissance_7_Autoencoder_cost.json",
+      "bytes": 270,
+      "sha256": "57c54c1b719392268b40492c1ad3c1adda85c44e3ad26882fe556ab93dc29a6b"
+    },
+    {
+      "path": "results/Reconnaissance_7_Autoencoder_metrics.json",
+      "bytes": 3536,
+      "sha256": "af121585757a86a06dc38027287d1e7e646c2e4cf71faeb997b2e1195515346a"
+    },
+    {
+      "path": "results/Reconnaissance_7_EdgeMLP_cost.json",
+      "bytes": 265,
+      "sha256": "c443af1ca5156d9526b8432c5993db1e2c90b36b6b800bf1dac8632eb66e7e5a"
+    },
+    {
+      "path": "results/Reconnaissance_7_EdgeMLP_metrics.json",
+      "bytes": 3656,
+      "sha256": "215370c12ebfeb97a49415210a58cb50e17e7b686b02f29c0759a50cf9b1e511"
+    },
+    {
+      "path": "results/Reconnaissance_7_EGraphSAGE_cost.json",
+      "bytes": 266,
+      "sha256": "f98f9fdc68a1ab3ab8da19897bb733ada9d39ea4899cbfb6c988cae1e3ae0f0f"
+    },
+    {
+      "path": "results/Reconnaissance_7_EGraphSAGE_metrics.json",
+      "bytes": 3529,
+      "sha256": "cf47975a01e836c81249e1d0aba317a6fb5fd7215587bfeba29ac4ee3205019b"
+    },
+    {
+      "path": "results/Reconnaissance_7_IsolationForest_cost.json",
+      "bytes": 271,
+      "sha256": "0bde851a02f630e1dd2dd12f9745873e7e49f01d9267e88ca38870c695b031bc"
+    },
+    {
+      "path": "results/Reconnaissance_7_IsolationForest_metrics.json",
+      "bytes": 3770,
+      "sha256": "08d6c28d7c0821b54a5cdc6ab6f1fffb52db78b2fbc139ceecbfab9c620a531b"
+    },
+    {
+      "path": "results/Reconnaissance_7_RewiredSAGE_cost.json",
+      "bytes": 268,
+      "sha256": "27afda6bdcf8fdade8e9809c4a79a168806d6393d6674580fa58a07d07dfe64b"
+    },
+    {
+      "path": "results/Reconnaissance_7_RewiredSAGE_metrics.json",
+      "bytes": 3365,
+      "sha256": "b61c318419c71fb772de67da08e3a5c486a25b9d5017d297477fdd0cdb816273"
+    },
+    {
+      "path": "results/scores/Backdoor_19_Autoencoder.csv.gz",
+      "bytes": 588641,
+      "sha256": "ae793d5e33994b0f061cc48cb28863bdfe08123533be65584c10021fdd9461e9"
+    },
+    {
+      "path": "results/scores/Backdoor_19_EdgeMLP.csv.gz",
+      "bytes": 568424,
+      "sha256": "84d7a93528f41920dfeaca88d377ff714fe1ae608befcd3e969608654cd52675"
+    },
+    {
+      "path": "results/scores/Backdoor_19_EGraphSAGE.csv.gz",
+      "bytes": 245527,
+      "sha256": "c7315ed80b254e39646f4465c4df158e929a33e748185d2a1f34f8eed64c0c21"
+    },
+    {
+      "path": "results/scores/Backdoor_19_IsolationForest.csv.gz",
+      "bytes": 549034,
+      "sha256": "21b933998d78c6473c4e173b9428c9eddca7e5e7d518ce088d90e7cadd69aa63"
+    },
+    {
+      "path": "results/scores/Backdoor_19_RewiredSAGE.csv.gz",
+      "bytes": 282884,
+      "sha256": "cd74f5c56eea64bd37ba6907d2a85d8034ce05181d5b64be41a1f8650e2dcb39"
+    },
+    {
+      "path": "results/scores/Backdoor_43_Autoencoder.csv.gz",
+      "bytes": 588074,
+      "sha256": "985cc0a76a701470331e0cf4493706bfdd143595517cb3826eeef1f96c52031e"
+    },
+    {
+      "path": "results/scores/Backdoor_43_EdgeMLP.csv.gz",
+      "bytes": 571527,
+      "sha256": "144618af46d768525d3d1fa1f8a371b4574b8993cf6ca83d542ba5cc9a05b555"
+    },
+    {
+      "path": "results/scores/Backdoor_43_EGraphSAGE.csv.gz",
+      "bytes": 245844,
+      "sha256": "bb61c37228b2d3bba8e6b84b94933d08c57af4dcb9731222b6c8a5d4b6d278ab"
+    },
+    {
+      "path": "results/scores/Backdoor_43_IsolationForest.csv.gz",
+      "bytes": 545246,
+      "sha256": "66511a57515de0044482d35218fc4020070fedbaa33632596d961a9ae614fcfa"
+    },
+    {
+      "path": "results/scores/Backdoor_43_RewiredSAGE.csv.gz",
+      "bytes": 284849,
+      "sha256": "5a564613617f00c7ea37d8adf1f29b1baf3c674c026e07c82bcf127cede62668"
+    },
+    {
+      "path": "results/scores/Backdoor_7_Autoencoder.csv.gz",
+      "bytes": 589184,
+      "sha256": "bfd07965313f97f4aa7f3ef5a2ad1c6470a888b624c1ab101848828b40c158be"
+    },
+    {
+      "path": "results/scores/Backdoor_7_EdgeMLP.csv.gz",
+      "bytes": 565038,
+      "sha256": "c22e4a86b19e55a5f5e084529d1b67d9067d596c820c239564fcbf86cb4f67fd"
+    },
+    {
+      "path": "results/scores/Backdoor_7_EGraphSAGE.csv.gz",
+      "bytes": 245575,
+      "sha256": "982ac1c9a93ee2e9e926bf53635ae40a640ee1772605dc5e505e1b34b36630d2"
+    },
+    {
+      "path": "results/scores/Backdoor_7_IsolationForest.csv.gz",
+      "bytes": 548896,
+      "sha256": "1ca2a45f1d3871caab6e2619bcde0263e58763354323cdd9f3438b5756c76457"
+    },
+    {
+      "path": "results/scores/Backdoor_7_RewiredSAGE.csv.gz",
+      "bytes": 281677,
+      "sha256": "865818e00763778b99f5a32be56dfbaad89c7ff2a4ef14f1764e1d91741f7072"
+    },
+    {
+      "path": "results/scores/DoS_19_Autoencoder.csv.gz",
+      "bytes": 590630,
+      "sha256": "72bd1f9a8cc6b90865d0a999bfbc806e465415d12cd1e9c5ad33321496e9af0c"
+    },
+    {
+      "path": "results/scores/DoS_19_EdgeMLP.csv.gz",
+      "bytes": 568753,
+      "sha256": "7cee68855ba643cf56e5982ccc3868aade67f6d86d0806f72b56ac864702eefc"
+    },
+    {
+      "path": "results/scores/DoS_19_EGraphSAGE.csv.gz",
+      "bytes": 246063,
+      "sha256": "911936bfe39825d15d5391276f732bbc54360c3e3523be545cfc5690df1ee0a0"
+    },
+    {
+      "path": "results/scores/DoS_19_IsolationForest.csv.gz",
+      "bytes": 550980,
+      "sha256": "fa0d040cc10d53ed3723cc626c11a61b51011bb12a248b1c12783cc484c192ab"
+    },
+    {
+      "path": "results/scores/DoS_19_RewiredSAGE.csv.gz",
+      "bytes": 284036,
+      "sha256": "2c3a698be5b0b32d29674603cdeae7882bfff9407b1e232e7dc912290e13b60a"
+    },
+    {
+      "path": "results/scores/DoS_43_Autoencoder.csv.gz",
+      "bytes": 590074,
+      "sha256": "23c9f25870a8ca7975ea3777bcbb21944c7332f00f925bebf1ff6d01816dc691"
+    },
+    {
+      "path": "results/scores/DoS_43_EdgeMLP.csv.gz",
+      "bytes": 559879,
+      "sha256": "03e4049b7c1437250316a335f28fc51f232f04849fb6c3725eb8723f2cf04fad"
+    },
+    {
+      "path": "results/scores/DoS_43_EGraphSAGE.csv.gz",
+      "bytes": 247267,
+      "sha256": "aa1cf12177c7dd941ab55915fd95e86fce452d5f64493b51530edbb30b936b57"
+    },
+    {
+      "path": "results/scores/DoS_43_IsolationForest.csv.gz",
+      "bytes": 547201,
+      "sha256": "a3b34234b64aa846a665b29a19706ef53ea5b64a0f4cd181a36cfbecefd2448f"
+    },
+    {
+      "path": "results/scores/DoS_43_RewiredSAGE.csv.gz",
+      "bytes": 284942,
+      "sha256": "73ec318547c8d3e911e13b2c7b9531d4bfa339d6039c61b32c3946aabd8a5170"
+    },
+    {
+      "path": "results/scores/DoS_7_Autoencoder.csv.gz",
+      "bytes": 591232,
+      "sha256": "ba141d803efc9230c53689235683b73f2372267e8ec7b35e68d27682419baee5"
+    },
+    {
+      "path": "results/scores/DoS_7_EdgeMLP.csv.gz",
+      "bytes": 558745,
+      "sha256": "357f8a25a798ebe04b854e9aea2b90d6d68585696b230aa338026c73548b6e3e"
+    },
+    {
+      "path": "results/scores/DoS_7_EGraphSAGE.csv.gz",
+      "bytes": 248715,
+      "sha256": "88873b6bfebc2d25c954cafb95aea68e009f8e0937ec23b6473c8ebdaf2fca04"
+    },
+    {
+      "path": "results/scores/DoS_7_IsolationForest.csv.gz",
+      "bytes": 550882,
+      "sha256": "cee621532444ca2158c24663bbe8c6b304c32b9c5d0dc06c2d01754ad5b914eb"
+    },
+    {
+      "path": "results/scores/DoS_7_RewiredSAGE.csv.gz",
+      "bytes": 288058,
+      "sha256": "ac6aeaf740afcb3a01f854a0c9bdbdb64e6fc2ce4f77e4f1e6e3d1fb9f3ebcaf"
+    },
+    {
+      "path": "results/scores/Exploits_19_Autoencoder.csv.gz",
+      "bytes": 586574,
+      "sha256": "8919e514aeed7d9d7034cf05cc62f94ac4917455ddd3bc1cbbfbf303b37189ad"
+    },
+    {
+      "path": "results/scores/Exploits_19_EdgeMLP.csv.gz",
+      "bytes": 564591,
+      "sha256": "8e7be2aa83e6e5e83372d3b04aea47d29d5d0b41bb83bcf6ea359cdd4f7685e1"
+    },
+    {
+      "path": "results/scores/Exploits_19_EGraphSAGE.csv.gz",
+      "bytes": 243762,
+      "sha256": "d3aac5fa1dcd3a4537b8c250fa0d3308bdee5d77605492b358c11d81e8d65135"
+    },
+    {
+      "path": "results/scores/Exploits_19_IsolationForest.csv.gz",
+      "bytes": 547177,
+      "sha256": "2295b1d6efafeeae21017014fda203b1b4008d3f11c12f79bc999f6f2d252c62"
+    },
+    {
+      "path": "results/scores/Exploits_19_RewiredSAGE.csv.gz",
+      "bytes": 281407,
+      "sha256": "7174b51d95efe82dfc1e79390bed4ac9035c6cd0410d02dc048e8ec73e2de89d"
+    },
+    {
+      "path": "results/scores/Exploits_43_Autoencoder.csv.gz",
+      "bytes": 586103,
+      "sha256": "e1f8ad21a767d129afd0c20df164476466357234d9a1ae985672ca8593b075b7"
+    },
+    {
+      "path": "results/scores/Exploits_43_EdgeMLP.csv.gz",
+      "bytes": 561973,
+      "sha256": "f2c58a551e81044c9ea9c2cbed9b7441fcfbf86506db77bd990963db0159e67a"
+    },
+    {
+      "path": "results/scores/Exploits_43_EGraphSAGE.csv.gz",
+      "bytes": 244405,
+      "sha256": "9dbe3f0b4751961b5e268bcfe5a2435a1686332aaa4bc2e8ef86023fe89ade3d"
+    },
+    {
+      "path": "results/scores/Exploits_43_IsolationForest.csv.gz",
+      "bytes": 543398,
+      "sha256": "dff84e66ecd59fff17d16687f44d1cb9d2155150574d5d771376b2bfaa7de761"
+    },
+    {
+      "path": "results/scores/Exploits_43_RewiredSAGE.csv.gz",
+      "bytes": 284119,
+      "sha256": "e69b7f02ebc46a575983658d0d333135f54e0db924bedf1f92918ceb4011d377"
+    },
+    {
+      "path": "results/scores/Exploits_7_Autoencoder.csv.gz",
+      "bytes": 587216,
+      "sha256": "96c402384352b676f7054e730bf7a6fc5b0cf4a820e29d3703a1661f9cef73c1"
+    },
+    {
+      "path": "results/scores/Exploits_7_EdgeMLP.csv.gz",
+      "bytes": 563433,
+      "sha256": "a96c52f547a8dcdad7fd3595a4fdbdbd15c942099fc55e01c4b597ad890be255"
+    },
+    {
+      "path": "results/scores/Exploits_7_EGraphSAGE.csv.gz",
+      "bytes": 244819,
+      "sha256": "4f1d051e0ed894863bf70298f10d94250f9b52af2cbb1ae7cb2f4b05707cb6ad"
+    },
+    {
+      "path": "results/scores/Exploits_7_IsolationForest.csv.gz",
+      "bytes": 547079,
+      "sha256": "3bb4890a59243296046276485f0fbf774f87899bdc867da2ede32e07eeac0464"
+    },
+    {
+      "path": "results/scores/Exploits_7_RewiredSAGE.csv.gz",
+      "bytes": 285545,
+      "sha256": "9d1bcce28c95ca23c08cc0bb64df21eac9d84b3c12cf37e86ffb2a7a1f5ebb81"
+    },
+    {
+      "path": "results/scores/Fuzzers_19_Autoencoder.csv.gz",
+      "bytes": 587688,
+      "sha256": "f517ad5a7821b222c3082e52039a393d73a36c3b9162a6f5d82cc2a308f8f753"
+    },
+    {
+      "path": "results/scores/Fuzzers_19_EdgeMLP.csv.gz",
+      "bytes": 581107,
+      "sha256": "54a463d40f26f7d0cdcfe1279c89748dbd8297b8b84893a34f43fc213c9c1ef9"
+    },
+    {
+      "path": "results/scores/Fuzzers_19_EGraphSAGE.csv.gz",
+      "bytes": 245746,
+      "sha256": "8518a81ce12529218fc664b638a2a19561ba5c43d9c641025a2754b72dc7f711"
+    },
+    {
+      "path": "results/scores/Fuzzers_19_IsolationForest.csv.gz",
+      "bytes": 548158,
+      "sha256": "b33b899bd4ee94f4bd1f4de4a65f36c526031a80d40655e1bf7f7aa8a2335a0e"
+    },
+    {
+      "path": "results/scores/Fuzzers_19_RewiredSAGE.csv.gz",
+      "bytes": 289312,
+      "sha256": "6b103f4a8eecda83445e9ecc9026147892e5293c37bac660330ed3cf81acf6b6"
+    },
+    {
+      "path": "results/scores/Fuzzers_43_Autoencoder.csv.gz",
+      "bytes": 587229,
+      "sha256": "6fb5736a996104f1f9daf3f8a32229a648fac72ddbeeeb2e85bf197c90fe54ca"
+    },
+    {
+      "path": "results/scores/Fuzzers_43_EdgeMLP.csv.gz",
+      "bytes": 562881,
+      "sha256": "a5d87c713bfef01eb074f4079cedbd26a54e5a4d0e7d53be3261cc67c9c5d715"
+    },
+    {
+      "path": "results/scores/Fuzzers_43_EGraphSAGE.csv.gz",
+      "bytes": 248419,
+      "sha256": "dadfd031635e921d896b425ef7023a4bce3307658f75728736005fdbd36a90bb"
+    },
+    {
+      "path": "results/scores/Fuzzers_43_IsolationForest.csv.gz",
+      "bytes": 544324,
+      "sha256": "0fa86fae2d9a29f6ac7bc77de681869e06c3024590c6a17a0f9546cc48b50543"
+    },
+    {
+      "path": "results/scores/Fuzzers_43_RewiredSAGE.csv.gz",
+      "bytes": 282105,
+      "sha256": "afab9e0e394bad53fc6a71eb44f77a5da64e626deab1783ab8d8bf06cbf61ab3"
+    },
+    {
+      "path": "results/scores/Fuzzers_7_Autoencoder.csv.gz",
+      "bytes": 588306,
+      "sha256": "97d8a273af45c0a88b9e53bb359840c1da0e7f30f3b23f3cfa8ebc9a36165d57"
+    },
+    {
+      "path": "results/scores/Fuzzers_7_EdgeMLP.csv.gz",
+      "bytes": 565789,
+      "sha256": "6ee9ea34a7aff213049db6e122e7f025c3a2c8eba8efdfe351dd4d9608cb8b9a"
+    },
+    {
+      "path": "results/scores/Fuzzers_7_EGraphSAGE.csv.gz",
+      "bytes": 247504,
+      "sha256": "bddb04223fae92a36de91cf585cd187f934c5983a7281dc6733344c0750889d1"
+    },
+    {
+      "path": "results/scores/Fuzzers_7_IsolationForest.csv.gz",
+      "bytes": 548012,
+      "sha256": "c619ba5ca8eaa60e525cebfb0ceb5ad12a7d3892407228f22d7a03ed909878fe"
+    },
+    {
+      "path": "results/scores/Fuzzers_7_RewiredSAGE.csv.gz",
+      "bytes": 286029,
+      "sha256": "05805a4d0a218c72156330f10825f1a54cfc96d2dff8c1218767ebf9bc49a1b1"
+    },
+    {
+      "path": "results/scores/Generic_19_Autoencoder.csv.gz",
+      "bytes": 590603,
+      "sha256": "c7f4c84373c5305f89841dda4f42af365ce20883a4c772f488437d78f751117a"
+    },
+    {
+      "path": "results/scores/Generic_19_EdgeMLP.csv.gz",
+      "bytes": 568686,
+      "sha256": "6282c437959b863ac31b769176b7142cf6d7981e8923c1e3b51c2d961ae4d713"
+    },
+    {
+      "path": "results/scores/Generic_19_EGraphSAGE.csv.gz",
+      "bytes": 250105,
+      "sha256": "405acce0e03958e4420f3ad59f039077832a5c904e693fe960296fc5dfb96a58"
+    },
+    {
+      "path": "results/scores/Generic_19_IsolationForest.csv.gz",
+      "bytes": 550977,
+      "sha256": "1c347d487c0b672290587425b73026de6441411e592b92702b9e127a31aad02e"
+    },
+    {
+      "path": "results/scores/Generic_19_RewiredSAGE.csv.gz",
+      "bytes": 290883,
+      "sha256": "ae393629dc4eacda12ce4a3bda53e5879089bde27c2e4eef1b1a8fe5859edb85"
+    },
+    {
+      "path": "results/scores/Generic_43_Autoencoder.csv.gz",
+      "bytes": 590055,
+      "sha256": "fc4866a3af4e7adf74ca492f2d832c45fa8db02db27d47230ba4c4755f1936b9"
+    },
+    {
+      "path": "results/scores/Generic_43_EdgeMLP.csv.gz",
+      "bytes": 566204,
+      "sha256": "a242e8b52e1db951f8a1dd3545a542c16d5096a4ab8496931060ae5c64ae65b0"
+    },
+    {
+      "path": "results/scores/Generic_43_EGraphSAGE.csv.gz",
+      "bytes": 246936,
+      "sha256": "eebffeb8d1927c6d09ed4a0e9ebade554081f01ac53ed6abc7f22c1b777f543e"
+    },
+    {
+      "path": "results/scores/Generic_43_IsolationForest.csv.gz",
+      "bytes": 547208,
+      "sha256": "31d29cb6dac40b126a327505ddc556a4736d2ed665c844419329fb86490b8b67"
+    },
+    {
+      "path": "results/scores/Generic_43_RewiredSAGE.csv.gz",
+      "bytes": 288418,
+      "sha256": "19b93126817728039ac000f6b64d94a64a9a1a50fc7f2fe970f398d5c9621af8"
+    },
+    {
+      "path": "results/scores/Generic_7_Autoencoder.csv.gz",
+      "bytes": 591224,
+      "sha256": "7c124df47da92fa169627e635e78d3067f1602acc2ff0ffb9a9568a029fd4a6f"
+    },
+    {
+      "path": "results/scores/Generic_7_EdgeMLP.csv.gz",
+      "bytes": 565734,
+      "sha256": "0c2738c07c6b01ba0f1cc4a22e3402b431fea7b4b78755155d6ca8eda7ea4f9d"
+    },
+    {
+      "path": "results/scores/Generic_7_EGraphSAGE.csv.gz",
+      "bytes": 248989,
+      "sha256": "23772ef2dfde05d8a3d1d181e4aac62c6e7ca3291b5dab65793fe80d911a3b5e"
+    },
+    {
+      "path": "results/scores/Generic_7_IsolationForest.csv.gz",
+      "bytes": 550886,
+      "sha256": "1fafe9007333543f16ca4ef03c1ca6671f90ebe3e8811e05b707c93d22270ec9"
+    },
+    {
+      "path": "results/scores/Generic_7_RewiredSAGE.csv.gz",
+      "bytes": 288165,
+      "sha256": "36b6a92f080ee4bb88c5059a4778d61aaf84ac5ba191cfcb94f763e0fb49279b"
+    },
+    {
+      "path": "results/scores/Reconnaissance_19_Autoencoder.csv.gz",
+      "bytes": 589701,
+      "sha256": "b8d5c401bdacaf2f7e719977beb1d46e970485632ac06c53e5b4928e6cff7ba1"
+    },
+    {
+      "path": "results/scores/Reconnaissance_19_EdgeMLP.csv.gz",
+      "bytes": 583341,
+      "sha256": "c1754e4b7b3a6b288ed9d7df0c673b6ff94f101b01e32a5b20fb1b6e645ab4c3"
+    },
+    {
+      "path": "results/scores/Reconnaissance_19_EGraphSAGE.csv.gz",
+      "bytes": 248904,
+      "sha256": "115a9e5f9a8f50bcef2072950895536c907b2fe309a407a9dadb4579b68c7cd7"
+    },
+    {
+      "path": "results/scores/Reconnaissance_19_IsolationForest.csv.gz",
+      "bytes": 550111,
+      "sha256": "fa221c6962d8ca1c4069fd3a1257561a50e008c30548e53b654672a63815ecbe"
+    },
+    {
+      "path": "results/scores/Reconnaissance_19_RewiredSAGE.csv.gz",
+      "bytes": 289363,
+      "sha256": "282cb95d5d24529ededbc04691e90084fb939022a56bb6ab343683d4320271dc"
+    },
+    {
+      "path": "results/scores/Reconnaissance_43_Autoencoder.csv.gz",
+      "bytes": 589192,
+      "sha256": "9e9575a37378cd4249d8099f1fb065cfef32d60b43374316db112743fe5d1d8f"
+    },
+    {
+      "path": "results/scores/Reconnaissance_43_EdgeMLP.csv.gz",
+      "bytes": 563713,
+      "sha256": "fa331468123452b96bde990e574ec6bfa06f6962fff8655b05bf0e4db09d8842"
+    },
+    {
+      "path": "results/scores/Reconnaissance_43_EGraphSAGE.csv.gz",
+      "bytes": 245756,
+      "sha256": "a43e231327ec47d23cec18f242d3917db5a2bde2bb201b431e6b434aa33e2fbc"
+    },
+    {
+      "path": "results/scores/Reconnaissance_43_IsolationForest.csv.gz",
+      "bytes": 546315,
+      "sha256": "703c99583d13503ad477cc161f0509e7314c41a125a9e4c99f376e5ab760b946"
+    },
+    {
+      "path": "results/scores/Reconnaissance_43_RewiredSAGE.csv.gz",
+      "bytes": 287565,
+      "sha256": "3cdb5e5b9f3d846a28e6106327aa702d6803d0b065967f2056057a92713f54f1"
+    },
+    {
+      "path": "results/scores/Reconnaissance_7_Autoencoder.csv.gz",
+      "bytes": 590375,
+      "sha256": "632d6b667c423ffd3527b8e144a435ea1c3a1c1a7c1a3e13a7785309e8722687"
+    },
+    {
+      "path": "results/scores/Reconnaissance_7_EdgeMLP.csv.gz",
+      "bytes": 565984,
+      "sha256": "52bee41e405e673c1db1b8780652841da09147972b2712470a3cad1023e2814c"
+    },
+    {
+      "path": "results/scores/Reconnaissance_7_EGraphSAGE.csv.gz",
+      "bytes": 247707,
+      "sha256": "1b50bee79488af27e318ce303eea533c9b075c933cfd101f8aaf5dce7f1e69a5"
+    },
+    {
+      "path": "results/scores/Reconnaissance_7_IsolationForest.csv.gz",
+      "bytes": 550040,
+      "sha256": "122cf8aeb97b655c6be92b1b713223c7b028029c98aa5e291e2b410cb078141e"
+    },
+    {
+      "path": "results/scores/Reconnaissance_7_RewiredSAGE.csv.gz",
+      "bytes": 284168,
+      "sha256": "d43db92b6d6ba063ef8726bc45746410fbf9514aec7c90177a9326fb0c6b5155"
+    },
+    {
+      "path": "results/scores/Shellcode_19_Autoencoder.csv.gz",
+      "bytes": 590730,
+      "sha256": "50863c69a2da444afe77406071e3b2281e741a4ad4fa600d394dfab2a0388a4b"
+    },
+    {
+      "path": "results/scores/Shellcode_19_EdgeMLP.csv.gz",
+      "bytes": 567499,
+      "sha256": "01f828eb87af56e97dd5e90858e4e3709944224a57681f27c068b88d2bfa7b8a"
+    },
+    {
+      "path": "results/scores/Shellcode_19_EGraphSAGE.csv.gz",
+      "bytes": 248535,
+      "sha256": "03aecc56b4d4d11faf47dc28bf583b1787393a97c70aaeff9ac70b09ec65480f"
+    },
+    {
+      "path": "results/scores/Shellcode_19_IsolationForest.csv.gz",
+      "bytes": 551081,
+      "sha256": "d453f4751a426fbb56398de88bb75c510592742d51f6ac96fb4d9e6a632c7cbb"
+    },
+    {
+      "path": "results/scores/Shellcode_19_RewiredSAGE.csv.gz",
+      "bytes": 281426,
+      "sha256": "602c17c9a14c93c5bca0454a71d73ececcc307bc8069f7ef83e46c32a5d00431"
+    },
+    {
+      "path": "results/scores/Shellcode_43_Autoencoder.csv.gz",
+      "bytes": 590175,
+      "sha256": "9bcd58df3b0f42b4e92f09fb54ac3b2db777b08f771c9cfb0bf4df0c3abf3055"
+    },
+    {
+      "path": "results/scores/Shellcode_43_EdgeMLP.csv.gz",
+      "bytes": 571223,
+      "sha256": "6747a080398ff580c65de3f0610b5e789b399a7d38fa2d4006c214a045176fbc"
+    },
+    {
+      "path": "results/scores/Shellcode_43_EGraphSAGE.csv.gz",
+      "bytes": 249077,
+      "sha256": "900bcf8a891e94169245e0ef0b6193d7d7d11eb76b3abb5b80b33210d9594dd8"
+    },
+    {
+      "path": "results/scores/Shellcode_43_IsolationForest.csv.gz",
+      "bytes": 547278,
+      "sha256": "b92835b820501470892a674742e4a04c3c38496b338e784b0bdc3539bf2bc1d4"
+    },
+    {
+      "path": "results/scores/Shellcode_43_RewiredSAGE.csv.gz",
+      "bytes": 287428,
+      "sha256": "898844d66797345409133bb270a488e304b270e610dd28c0fad9a810cb49562f"
+    },
+    {
+      "path": "results/scores/Shellcode_7_Autoencoder.csv.gz",
+      "bytes": 591340,
+      "sha256": "10ff392d739a9fcf1176d00d08ec3b8b3777f7a911c351588d91c07c4092d71d"
+    },
+    {
+      "path": "results/scores/Shellcode_7_EdgeMLP.csv.gz",
+      "bytes": 567367,
+      "sha256": "4512ada459106ba17d94fb7f6c9fb489766696c503ee6703a2c168a43da1927a"
+    },
+    {
+      "path": "results/scores/Shellcode_7_EGraphSAGE.csv.gz",
+      "bytes": 246530,
+      "sha256": "2062a34ede3e941812898314a6037bafe20b6121b0358d2034b6710308ed1e13"
+    },
+    {
+      "path": "results/scores/Shellcode_7_IsolationForest.csv.gz",
+      "bytes": 550969,
+      "sha256": "a536ca506b915f90e65db9265ce22e5ce03b05f0b568e6d8d8f104e6eb20e750"
+    },
+    {
+      "path": "results/scores/Shellcode_7_RewiredSAGE.csv.gz",
+      "bytes": 288249,
+      "sha256": "914ac47f8c2bbc17dca76685059fc15c05760a814f1be2e4c7e20eb80126199b"
+    },
+    {
+      "path": "results/scores/Worms_19_Autoencoder.csv.gz",
+      "bytes": 591112,
+      "sha256": "1972649159534a294ae7c54a6d3e9a1f75d33b623debcf44240251960b62e17c"
+    },
+    {
+      "path": "results/scores/Worms_19_EdgeMLP.csv.gz",
+      "bytes": 568817,
+      "sha256": "83b2797d62e04e2d7fabf20a8db0bd356bb2c620e3a98ec30004bfe4c3f781b1"
+    },
+    {
+      "path": "results/scores/Worms_19_EGraphSAGE.csv.gz",
+      "bytes": 246677,
+      "sha256": "ceb13b13fa2322f3fab24de18a7954d3bea5c584e5e04a2032dcd6e84b9a2907"
+    },
+    {
+      "path": "results/scores/Worms_19_IsolationForest.csv.gz",
+      "bytes": 551414,
+      "sha256": "b1f4326329d63e818409434475099a9f9f81601fc8f8c365ea1a39b473ded0f6"
+    },
+    {
+      "path": "results/scores/Worms_19_RewiredSAGE.csv.gz",
+      "bytes": 287728,
+      "sha256": "53e8001d81482805a40829240d90295e4ab89fce428d8a9cd9f796ce3f629dcd"
+    },
+    {
+      "path": "results/scores/Worms_43_Autoencoder.csv.gz",
+      "bytes": 590575,
+      "sha256": "fb9db9ebaf1c1e4841ad682bd5954da2ad8fbe48207ac5574b8152919e450cc7"
+    },
+    {
+      "path": "results/scores/Worms_43_EdgeMLP.csv.gz",
+      "bytes": 571057,
+      "sha256": "4ed3ff4fb7cb65cb0de45cae102dd5bab54c663e3c2fb3708fabce054b342b9a"
+    },
+    {
+      "path": "results/scores/Worms_43_EGraphSAGE.csv.gz",
+      "bytes": 246192,
+      "sha256": "ffbd5c600e58df0cc407e369c0d2d3205921f95c4420201deb5a35bf300dbe9d"
+    },
+    {
+      "path": "results/scores/Worms_43_IsolationForest.csv.gz",
+      "bytes": 547635,
+      "sha256": "05a0abe44710e7376215b85a23052548a8f046a9878d1e9649a092ade7cfe961"
+    },
+    {
+      "path": "results/scores/Worms_43_RewiredSAGE.csv.gz",
+      "bytes": 281603,
+      "sha256": "baf7cc9329e664d3d2f6600dc7e0bb70905e07295d509c7c22d01825af2bae40"
+    },
+    {
+      "path": "results/scores/Worms_7_Autoencoder.csv.gz",
+      "bytes": 591723,
+      "sha256": "d28f3f24034afe254eacd690cbb8484240a79fafa9fb28ac26a72ae6d83cfb62"
+    },
+    {
+      "path": "results/scores/Worms_7_EdgeMLP.csv.gz",
+      "bytes": 568172,
+      "sha256": "4ce9f3b6d8ae019a5c5504650650e1753fb990f9af5dd0b2ae091108c2a1d3f0"
+    },
+    {
+      "path": "results/scores/Worms_7_EGraphSAGE.csv.gz",
+      "bytes": 248888,
+      "sha256": "6423e1f35187100bc3b3c83d4d31e0e67116169cd29cfb607db81c4c1f435eb9"
+    },
+    {
+      "path": "results/scores/Worms_7_IsolationForest.csv.gz",
+      "bytes": 551325,
+      "sha256": "4a20838a7901d612e67c9d1c2f62be7f4238cec880eb34c00172e0e2303bcfe0"
+    },
+    {
+      "path": "results/scores/Worms_7_RewiredSAGE.csv.gz",
+      "bytes": 288809,
+      "sha256": "b063d0695c2c6ec88024f6366dc0bc7e63402b7e8b07403765a1f37ef6eb081c"
+    },
+    {
+      "path": "results/Shellcode_19_Autoencoder_cost.json",
+      "bytes": 267,
+      "sha256": "947e9014f6601a0b3ebc26ead4ba0ffe96cad12313b16351063927117aa28575"
+    },
+    {
+      "path": "results/Shellcode_19_Autoencoder_metrics.json",
+      "bytes": 3468,
+      "sha256": "2f02f86e0341ec10e04532cfda012730897181ff0731ca369a53623adb2c8c6b"
+    },
+    {
+      "path": "results/Shellcode_19_EdgeMLP_cost.json",
+      "bytes": 261,
+      "sha256": "f7364b118d326e30c69ca25a5b4d899c603f161dcd7829a666d04adb77771293"
+    },
+    {
+      "path": "results/Shellcode_19_EdgeMLP_metrics.json",
+      "bytes": 3617,
+      "sha256": "718aea2c0230304bb871faf33e7c3db128660baed20d1a7acdd521bfd3998a71"
+    },
+    {
+      "path": "results/Shellcode_19_EGraphSAGE_cost.json",
+      "bytes": 264,
+      "sha256": "ee95a9a60f66353a86ee45e9b743556efb0940157b99a7fc963de3908f70eccc"
+    },
+    {
+      "path": "results/Shellcode_19_EGraphSAGE_metrics.json",
+      "bytes": 3480,
+      "sha256": "2bc376799f3cdec9f0a82d4a3a4654420704c183c1d5e6ec8b67cfda678f91ae"
+    },
+    {
+      "path": "results/Shellcode_19_IsolationForest_cost.json",
+      "bytes": 268,
+      "sha256": "b00e462283cb7316a7ec5fc8a3fa671b8a17cd98beeb014d2e667c9d8a651956"
+    },
+    {
+      "path": "results/Shellcode_19_IsolationForest_metrics.json",
+      "bytes": 3742,
+      "sha256": "4ca83b0dfe698f5fb7eb116089d6c3e65e7c47a0ae4e5588cf187fb342cb0c87"
+    },
+    {
+      "path": "results/Shellcode_19_RewiredSAGE_cost.json",
+      "bytes": 263,
+      "sha256": "3d9b8c026f35737f5ca175a55835a47c3d6cc977fe9b08caf1cbbdc3e306def6"
+    },
+    {
+      "path": "results/Shellcode_19_RewiredSAGE_metrics.json",
+      "bytes": 3320,
+      "sha256": "d7125914c9f2f34680fe6f8f6488e6bdbf7967ffff3ffdf939deb0a7c02157bd"
+    },
+    {
+      "path": "results/Shellcode_43_Autoencoder_cost.json",
+      "bytes": 267,
+      "sha256": "08cc2e998aec93570750e4e1a3a3beff0e41c57a045c73e1048929d35350ee06"
+    },
+    {
+      "path": "results/Shellcode_43_Autoencoder_metrics.json",
+      "bytes": 3490,
+      "sha256": "a51a258357548b24aa2ece8da738cdee43c6f0f13c1670396360040960c9db9f"
+    },
+    {
+      "path": "results/Shellcode_43_EdgeMLP_cost.json",
+      "bytes": 261,
+      "sha256": "a8663f8fdde5456f61b2f8d825fa6b591268a9bc12f30f849f5de3aa3488602a"
+    },
+    {
+      "path": "results/Shellcode_43_EdgeMLP_metrics.json",
+      "bytes": 3615,
+      "sha256": "3fd2851c72361f4900a1b21196ec1a9114341e3535298b626a1186abfde150be"
+    },
+    {
+      "path": "results/Shellcode_43_EGraphSAGE_cost.json",
+      "bytes": 264,
+      "sha256": "d82b2543cd2b8532ef658e7ed70cf23f2a10e4c9447ec118b80b86944dbc2aac"
+    },
+    {
+      "path": "results/Shellcode_43_EGraphSAGE_metrics.json",
+      "bytes": 3489,
+      "sha256": "6982cafe76502985cba7ed1637fd029a1fc6d1d9a649ce863a3b181552d38d30"
+    },
+    {
+      "path": "results/Shellcode_43_IsolationForest_cost.json",
+      "bytes": 268,
+      "sha256": "96b04ef6710a0b12a2165bc73cbecf4325fa94e89781e4536244b148843460d7"
+    },
+    {
+      "path": "results/Shellcode_43_IsolationForest_metrics.json",
+      "bytes": 3721,
+      "sha256": "bbf5669767f00d04c13ab4893dcd2f8a62f0877d3f7b9aeb7091a45579fdf424"
+    },
+    {
+      "path": "results/Shellcode_43_RewiredSAGE_cost.json",
+      "bytes": 265,
+      "sha256": "ad84c522ab1ce326800e4cc97815c808731ee3009c69c0e55975c048b8988413"
+    },
+    {
+      "path": "results/Shellcode_43_RewiredSAGE_metrics.json",
+      "bytes": 3317,
+      "sha256": "827962ce8592c97926fcdcb475519a6c2f77fad9c1ec6f1b724bd5ca4ccff15e"
+    },
+    {
+      "path": "results/Shellcode_7_Autoencoder_cost.json",
+      "bytes": 266,
+      "sha256": "3a1156e6a85b8e4390a0329bc434b0065ca5b4b7d4ce287b18f47d5c9599331b"
+    },
+    {
+      "path": "results/Shellcode_7_Autoencoder_metrics.json",
+      "bytes": 3511,
+      "sha256": "32f9ddd6536fb06294333e6342bc74050c1e189db7f04659b5da2a5e34fa9d16"
+    },
+    {
+      "path": "results/Shellcode_7_EdgeMLP_cost.json",
+      "bytes": 260,
+      "sha256": "eded2566209dd3c92502afe3415f760693b0b5a0d5c0e462aa27c3e13f52b821"
+    },
+    {
+      "path": "results/Shellcode_7_EdgeMLP_metrics.json",
+      "bytes": 3610,
+      "sha256": "978e4613a70571f97dfadbddd467f56d45b9de0f1a516af6892fa3049b6f609e"
+    },
+    {
+      "path": "results/Shellcode_7_EGraphSAGE_cost.json",
+      "bytes": 263,
+      "sha256": "1bf63c714f36a55708adbea24c1c635b9198eda477feac87f127dbd3479f47df"
+    },
+    {
+      "path": "results/Shellcode_7_EGraphSAGE_metrics.json",
+      "bytes": 3478,
+      "sha256": "00c3d649e91947f20da55ec9c4c13d616f5b5a7246cfd0503781079239940d99"
+    },
+    {
+      "path": "results/Shellcode_7_IsolationForest_cost.json",
+      "bytes": 267,
+      "sha256": "e3ef38f828d9d64aae16dfd89bc2011f2a5da8706e6ccbc76a09829dadfb8b40"
+    },
+    {
+      "path": "results/Shellcode_7_IsolationForest_metrics.json",
+      "bytes": 3717,
+      "sha256": "67de462bcf9476984041b447f0566d6192d1c07d1a37cff171221201955b1cfe"
+    },
+    {
+      "path": "results/Shellcode_7_RewiredSAGE_cost.json",
+      "bytes": 264,
+      "sha256": "dd4a6c8c840f6e2cd25d1e36c191de4ef8a51f01faeff635abbb7b982381b837"
+    },
+    {
+      "path": "results/Shellcode_7_RewiredSAGE_metrics.json",
+      "bytes": 3315,
+      "sha256": "4acfa542ade6372d0db67ccc414168963d30bb49f8cb6e04e11be345f2a95f0d"
+    },
+    {
+      "path": "results/summary.csv",
+      "bytes": 46473,
+      "sha256": "911de1eec233bdda3c4db010aa8b97e019c3e9b7579f9651ba3ed63964ebfb76"
+    },
+    {
+      "path": "results/training/Backdoor_19_Autoencoder.csv",
+      "bytes": 1378,
+      "sha256": "bf3828cbf6075373d0eb5f3b40a7fb33a2f037e39490ac868743c27f31f9646d"
+    },
+    {
+      "path": "results/training/Backdoor_19_EdgeMLP.csv",
+      "bytes": 933,
+      "sha256": "b098a6c8556cbcd881d977d3c24fc3be8e29ddb73513fb367834e493784e0827"
+    },
+    {
+      "path": "results/training/Backdoor_19_EGraphSAGE.csv",
+      "bytes": 921,
+      "sha256": "5928e9b4e5824efe43c0bdfeab0f5b30f3962cc16c00ed06d8457bc8eb2d6fbc"
+    },
+    {
+      "path": "results/training/Backdoor_19_RewiredSAGE.csv",
+      "bytes": 973,
+      "sha256": "a0d6c2fe6cb40ce18dfad73d33baea2cd7ba11ea0ec8e6295e6a3396a100f031"
+    },
+    {
+      "path": "results/training/Backdoor_43_Autoencoder.csv",
+      "bytes": 1389,
+      "sha256": "c6aee065b3d084dc7711909dbb160f4121e34d672d53fe8986f5b342d773f7f5"
+    },
+    {
+      "path": "results/training/Backdoor_43_EdgeMLP.csv",
+      "bytes": 932,
+      "sha256": "70030c88ceddd25d335086d24d7a8e4e55bb696881b0d7f8dea4b0f29d1ae52f"
+    },
+    {
+      "path": "results/training/Backdoor_43_EGraphSAGE.csv",
+      "bytes": 924,
+      "sha256": "5a9420df47917624fc8344d29275fe6b5a86d643e1b054519ea19017940a5975"
+    },
+    {
+      "path": "results/training/Backdoor_43_RewiredSAGE.csv",
+      "bytes": 943,
+      "sha256": "e6f31c1eb25e16595fcc527a397f18ceb80e0558c3f275203e7be5f8cb13f03a"
+    },
+    {
+      "path": "results/training/Backdoor_7_Autoencoder.csv",
+      "bytes": 1388,
+      "sha256": "90302fae3536de153d641df5e3ef02cd77f5a4eca331c6a661113199feeee5de"
+    },
+    {
+      "path": "results/training/Backdoor_7_EdgeMLP.csv",
+      "bytes": 933,
+      "sha256": "c66f54a494660f731dc4b5c165552cfdf225d99f21f2adca7350dcb05cfa087f"
+    },
+    {
+      "path": "results/training/Backdoor_7_EGraphSAGE.csv",
+      "bytes": 1007,
+      "sha256": "0882efd559bf2c556863f392d6a7f1ea4fd5cf6c2f5474061f3717706549bc96"
+    },
+    {
+      "path": "results/training/Backdoor_7_RewiredSAGE.csv",
+      "bytes": 1084,
+      "sha256": "cc335468f71801d6552eb544060b3a33b9e3a3e2a85539928cb6f53887012c3d"
+    },
+    {
+      "path": "results/training/DoS_19_Autoencoder.csv",
+      "bytes": 1378,
+      "sha256": "bf3828cbf6075373d0eb5f3b40a7fb33a2f037e39490ac868743c27f31f9646d"
+    },
+    {
+      "path": "results/training/DoS_19_EdgeMLP.csv",
+      "bytes": 996,
+      "sha256": "3c71b6a5e15e312dbf1b715c42360a82bfa7346e4bad05147a310ffa881f3c81"
+    },
+    {
+      "path": "results/training/DoS_19_EGraphSAGE.csv",
+      "bytes": 920,
+      "sha256": "743687006754e5178c06fa1b9c7bb0ee62d23df57657a3d19fd166919bde2aeb"
+    },
+    {
+      "path": "results/training/DoS_19_RewiredSAGE.csv",
+      "bytes": 934,
+      "sha256": "bc67f511a156283ea792f86fd2e34390081066a01a18807b8e869318c9cd7eb3"
+    },
+    {
+      "path": "results/training/DoS_43_Autoencoder.csv",
+      "bytes": 1389,
+      "sha256": "c6aee065b3d084dc7711909dbb160f4121e34d672d53fe8986f5b342d773f7f5"
+    },
+    {
+      "path": "results/training/DoS_43_EdgeMLP.csv",
+      "bytes": 1078,
+      "sha256": "eb0ebfc22b76c3121659218ba1e3a35f227685d1b1b74e14d7eb234e011852c7"
+    },
+    {
+      "path": "results/training/DoS_43_EGraphSAGE.csv",
+      "bytes": 953,
+      "sha256": "bff5d61d3ff5a19c73a1ad4e3c9f51f4834f84562704ef93ea26a7355b67c670"
+    },
+    {
+      "path": "results/training/DoS_43_RewiredSAGE.csv",
+      "bytes": 927,
+      "sha256": "d0075b632351e42e1414e29ac17bd85cb86b06d0200570a2e5dd1b5dddb1a29b"
+    },
+    {
+      "path": "results/training/DoS_7_Autoencoder.csv",
+      "bytes": 1388,
+      "sha256": "90302fae3536de153d641df5e3ef02cd77f5a4eca331c6a661113199feeee5de"
+    },
+    {
+      "path": "results/training/DoS_7_EdgeMLP.csv",
+      "bytes": 1065,
+      "sha256": "a25cd0169fdf35f4b592037b3b396cc40f00f45ee03691e7e5cdae5b17c1f969"
+    },
+    {
+      "path": "results/training/DoS_7_EGraphSAGE.csv",
+      "bytes": 1026,
+      "sha256": "c9c96321b1348bafa58e8dd2fd85bdccddaf4537f68b2d3c166701af01cb9d47"
+    },
+    {
+      "path": "results/training/DoS_7_RewiredSAGE.csv",
+      "bytes": 1011,
+      "sha256": "af7aff6baa9e3eab46f766dcd25719c6f4878a440c4fa82671b3773f6d40bc5e"
+    },
+    {
+      "path": "results/training/Exploits_19_Autoencoder.csv",
+      "bytes": 1378,
+      "sha256": "bf3828cbf6075373d0eb5f3b40a7fb33a2f037e39490ac868743c27f31f9646d"
+    },
+    {
+      "path": "results/training/Exploits_19_EdgeMLP.csv",
+      "bytes": 934,
+      "sha256": "c604b2af642fe5c485959c7b093aaa187d66b551ed03f489c6d17c2a0fbc82df"
+    },
+    {
+      "path": "results/training/Exploits_19_EGraphSAGE.csv",
+      "bytes": 1132,
+      "sha256": "dfe6b799f4cb8128228fe04af6dde7a37485a628c2a173a54109c510fc0350df"
+    },
+    {
+      "path": "results/training/Exploits_19_RewiredSAGE.csv",
+      "bytes": 1180,
+      "sha256": "42fcd361b0c8c8c565b101121233f7d2fb24e3532ad3b8410a7263ddbbdb2bf2"
+    },
+    {
+      "path": "results/training/Exploits_43_Autoencoder.csv",
+      "bytes": 1389,
+      "sha256": "c6aee065b3d084dc7711909dbb160f4121e34d672d53fe8986f5b342d773f7f5"
+    },
+    {
+      "path": "results/training/Exploits_43_EdgeMLP.csv",
+      "bytes": 1182,
+      "sha256": "550f6bc381e65fc28f836d523f344de1f21f408b3102c7546f6f732ffe9de1bb"
+    },
+    {
+      "path": "results/training/Exploits_43_EGraphSAGE.csv",
+      "bytes": 1329,
+      "sha256": "4c35f67e7a773af119a8779481d0997afeb3da9a4b2906a44c48fb8749660098"
+    },
+    {
+      "path": "results/training/Exploits_43_RewiredSAGE.csv",
+      "bytes": 1123,
+      "sha256": "077536a03d18dc7480d99cc48e7a276daa5d8bbdc4e2541da0c33c0525cade7c"
+    },
+    {
+      "path": "results/training/Exploits_7_Autoencoder.csv",
+      "bytes": 1388,
+      "sha256": "90302fae3536de153d641df5e3ef02cd77f5a4eca331c6a661113199feeee5de"
+    },
+    {
+      "path": "results/training/Exploits_7_EdgeMLP.csv",
+      "bytes": 928,
+      "sha256": "d0666a357435201d172ca246da822a429d549c48bad669594e22404ad95598f6"
+    },
+    {
+      "path": "results/training/Exploits_7_EGraphSAGE.csv",
+      "bytes": 1128,
+      "sha256": "9ed285066dfdcd570518249ab29fbaa580fa29808bae002cb6937039cc21aca2"
+    },
+    {
+      "path": "results/training/Exploits_7_RewiredSAGE.csv",
+      "bytes": 932,
+      "sha256": "7a505a11ce11e32c1fb9502d6d4cbbb760ed6e8de644f5cdf6f16b56ad1fdca2"
+    },
+    {
+      "path": "results/training/Fuzzers_19_Autoencoder.csv",
+      "bytes": 1378,
+      "sha256": "bf3828cbf6075373d0eb5f3b40a7fb33a2f037e39490ac868743c27f31f9646d"
+    },
+    {
+      "path": "results/training/Fuzzers_19_EdgeMLP.csv",
+      "bytes": 925,
+      "sha256": "04cfc0f3fbcafc9fe52f1ff7eb4f8ed24b2204fde03524f6cfa79c0646d75b29"
+    },
+    {
+      "path": "results/training/Fuzzers_19_EGraphSAGE.csv",
+      "bytes": 1011,
+      "sha256": "d48d8f345403134997dd437205a338e4087400af8fa91b4d27d16d9afa4e5404"
+    },
+    {
+      "path": "results/training/Fuzzers_19_RewiredSAGE.csv",
+      "bytes": 958,
+      "sha256": "0fbf91dbde6395b1af42c669ab8e8b3596e6c587d699947d44e6f4b15438479b"
+    },
+    {
+      "path": "results/training/Fuzzers_43_Autoencoder.csv",
+      "bytes": 1389,
+      "sha256": "c6aee065b3d084dc7711909dbb160f4121e34d672d53fe8986f5b342d773f7f5"
+    },
+    {
+      "path": "results/training/Fuzzers_43_EdgeMLP.csv",
+      "bytes": 933,
+      "sha256": "2ed38f79c2ad8b3eb25e9d4554b0924691441b537ef40c5726ae036b8b499f9f"
+    },
+    {
+      "path": "results/training/Fuzzers_43_EGraphSAGE.csv",
+      "bytes": 1024,
+      "sha256": "b15a5772d7a27926cb5599c10c7f05e172f047c20e0d7327d76ef2682c04ae31"
+    },
+    {
+      "path": "results/training/Fuzzers_43_RewiredSAGE.csv",
+      "bytes": 1020,
+      "sha256": "f365c45522ee74c3088950ca8750eba27332a8c47ade0d6d733855466d2cd28f"
+    },
+    {
+      "path": "results/training/Fuzzers_7_Autoencoder.csv",
+      "bytes": 1388,
+      "sha256": "90302fae3536de153d641df5e3ef02cd77f5a4eca331c6a661113199feeee5de"
+    },
+    {
+      "path": "results/training/Fuzzers_7_EdgeMLP.csv",
+      "bytes": 940,
+      "sha256": "f340c606c33bfc1e573ee80bd5ec033ff16886dae13a245e1ca19624ad8f6b3b"
+    },
+    {
+      "path": "results/training/Fuzzers_7_EGraphSAGE.csv",
+      "bytes": 1053,
+      "sha256": "02de231cc04d5e26139a706ea3c8c0dfffee65e1600b851512ca021316677a88"
+    },
+    {
+      "path": "results/training/Fuzzers_7_RewiredSAGE.csv",
+      "bytes": 1252,
+      "sha256": "c90080a77fdcbe29c07831fbca8a90efdb6fd9a94fa46b978c2b06a08e92a20e"
+    },
+    {
+      "path": "results/training/Generic_19_Autoencoder.csv",
+      "bytes": 1378,
+      "sha256": "bf3828cbf6075373d0eb5f3b40a7fb33a2f037e39490ac868743c27f31f9646d"
+    },
+    {
+      "path": "results/training/Generic_19_EdgeMLP.csv",
+      "bytes": 1055,
+      "sha256": "4d88a22d0d87d8427a3b8d9ce40431de0223b78cc6796b4c3e8b222b6f48271e"
+    },
+    {
+      "path": "results/training/Generic_19_EGraphSAGE.csv",
+      "bytes": 1042,
+      "sha256": "fb45d8e52732b7a26762ca8eee50f19def2149a7c9b22510dff76c6d5141332c"
+    },
+    {
+      "path": "results/training/Generic_19_RewiredSAGE.csv",
+      "bytes": 1168,
+      "sha256": "c5bf099be2817c9bb6f2cfdf779b9d01dc41df5c5fa61a72b0b8843117e8d586"
+    },
+    {
+      "path": "results/training/Generic_43_Autoencoder.csv",
+      "bytes": 1389,
+      "sha256": "c6aee065b3d084dc7711909dbb160f4121e34d672d53fe8986f5b342d773f7f5"
+    },
+    {
+      "path": "results/training/Generic_43_EdgeMLP.csv",
+      "bytes": 1034,
+      "sha256": "69d17b6b6ab6be848a3eccb146f48c58fd6e28d282d909555cae3e2541565bc8"
+    },
+    {
+      "path": "results/training/Generic_43_EGraphSAGE.csv",
+      "bytes": 942,
+      "sha256": "66e0e74816ffb913ab652e4d905f8173724d2d5de71cd4b12a52017af206054f"
+    },
+    {
+      "path": "results/training/Generic_43_RewiredSAGE.csv",
+      "bytes": 1258,
+      "sha256": "482f371caed603f1a526be6f4834e64b3a6a632031444f59bc1bc91f25bc3162"
+    },
+    {
+      "path": "results/training/Generic_7_Autoencoder.csv",
+      "bytes": 1388,
+      "sha256": "90302fae3536de153d641df5e3ef02cd77f5a4eca331c6a661113199feeee5de"
+    },
+    {
+      "path": "results/training/Generic_7_EdgeMLP.csv",
+      "bytes": 1016,
+      "sha256": "413b83d9f953fe9809583550dcbf214a1e278ee479dc57fcb90b80b49bff9c54"
+    },
+    {
+      "path": "results/training/Generic_7_EGraphSAGE.csv",
+      "bytes": 900,
+      "sha256": "5dabc08b42d10f63d517bbd2163d9a41831131571c15e6e6a634587a92615afd"
+    },
+    {
+      "path": "results/training/Generic_7_RewiredSAGE.csv",
+      "bytes": 1214,
+      "sha256": "126b0975599e106f7e87c4405ced61d5d168bd1ea69b374d77075fe20cbb9292"
+    },
+    {
+      "path": "results/training/Reconnaissance_19_Autoencoder.csv",
+      "bytes": 1378,
+      "sha256": "bf3828cbf6075373d0eb5f3b40a7fb33a2f037e39490ac868743c27f31f9646d"
+    },
+    {
+      "path": "results/training/Reconnaissance_19_EdgeMLP.csv",
+      "bytes": 922,
+      "sha256": "9b8143c1ef86395f6aa3f21380a4c24f3afa130b215a900026a8a4ca3e2d3a1f"
+    },
+    {
+      "path": "results/training/Reconnaissance_19_EGraphSAGE.csv",
+      "bytes": 902,
+      "sha256": "ece6bace6990a717d817de9a405ba548252becf1b2ec9c20b92df8e4f232377b"
+    },
+    {
+      "path": "results/training/Reconnaissance_19_RewiredSAGE.csv",
+      "bytes": 1025,
+      "sha256": "f809bd00ac5481bfd6b5b9a9c3ef8e3f27d694b85d93e01f0176af9dac459913"
+    },
+    {
+      "path": "results/training/Reconnaissance_43_Autoencoder.csv",
+      "bytes": 1389,
+      "sha256": "c6aee065b3d084dc7711909dbb160f4121e34d672d53fe8986f5b342d773f7f5"
+    },
+    {
+      "path": "results/training/Reconnaissance_43_EdgeMLP.csv",
+      "bytes": 928,
+      "sha256": "507292e147688492463d3c7cf8d51c46756ec6f0f09ba9c5cc59590b72b0ba58"
+    },
+    {
+      "path": "results/training/Reconnaissance_43_EGraphSAGE.csv",
+      "bytes": 916,
+      "sha256": "4925dd06653797211c0e07ad431942caa0df9a91ffa55a49c26ed2eeb5482ac3"
+    },
+    {
+      "path": "results/training/Reconnaissance_43_RewiredSAGE.csv",
+      "bytes": 1021,
+      "sha256": "3980d40ee07313f02ba16f08017e82cac0f5dea307c41b31a8e74db1b69ac2da"
+    },
+    {
+      "path": "results/training/Reconnaissance_7_Autoencoder.csv",
+      "bytes": 1388,
+      "sha256": "90302fae3536de153d641df5e3ef02cd77f5a4eca331c6a661113199feeee5de"
+    },
+    {
+      "path": "results/training/Reconnaissance_7_EdgeMLP.csv",
+      "bytes": 928,
+      "sha256": "c839f010a066aed4c5d53d70a43efa42ec0825d72328e9756d9b43584e792750"
+    },
+    {
+      "path": "results/training/Reconnaissance_7_EGraphSAGE.csv",
+      "bytes": 906,
+      "sha256": "2fb1b63843b36e20b79bd7729f458f52e1ec9c56e7bea44db78cfd541944511c"
+    },
+    {
+      "path": "results/training/Reconnaissance_7_RewiredSAGE.csv",
+      "bytes": 1104,
+      "sha256": "e65081d76c85450924bbb2ab641b5803c3bd14788c2155df7406a58823f7434a"
+    },
+    {
+      "path": "results/training/Shellcode_19_Autoencoder.csv",
+      "bytes": 1378,
+      "sha256": "bf3828cbf6075373d0eb5f3b40a7fb33a2f037e39490ac868743c27f31f9646d"
+    },
+    {
+      "path": "results/training/Shellcode_19_EdgeMLP.csv",
+      "bytes": 933,
+      "sha256": "f129270e0fa07129950a0e4e6a34eff8ce1c4b3c86077c606ee71f023fec7e46"
+    },
+    {
+      "path": "results/training/Shellcode_19_EGraphSAGE.csv",
+      "bytes": 950,
+      "sha256": "e04a8df2875c94b510e94cdafd7b78170f524d91dbc1879c5fcad524fccf9fca"
+    },
+    {
+      "path": "results/training/Shellcode_19_RewiredSAGE.csv",
+      "bytes": 947,
+      "sha256": "8993b1bccbf689c4908afc78b36de222e79263ea6240a6cdae2e6a1e349ecac4"
+    },
+    {
+      "path": "results/training/Shellcode_43_Autoencoder.csv",
+      "bytes": 1389,
+      "sha256": "c6aee065b3d084dc7711909dbb160f4121e34d672d53fe8986f5b342d773f7f5"
+    },
+    {
+      "path": "results/training/Shellcode_43_EdgeMLP.csv",
+      "bytes": 927,
+      "sha256": "165edd207b1a501032b5b2dd0087ad4bdb2b1f0409c9a4e414ea7d6db7e422a1"
+    },
+    {
+      "path": "results/training/Shellcode_43_EGraphSAGE.csv",
+      "bytes": 923,
+      "sha256": "eb90cb6fea3f1f26a66bffd4dba2403a21fe947968ee713081a98a80f434d6ff"
+    },
+    {
+      "path": "results/training/Shellcode_43_RewiredSAGE.csv",
+      "bytes": 984,
+      "sha256": "3628a0955a7dd128634bb4ddeb2cee1026cb1737a5c7cb4d41a7e592c62c7869"
+    },
+    {
+      "path": "results/training/Shellcode_7_Autoencoder.csv",
+      "bytes": 1388,
+      "sha256": "90302fae3536de153d641df5e3ef02cd77f5a4eca331c6a661113199feeee5de"
+    },
+    {
+      "path": "results/training/Shellcode_7_EdgeMLP.csv",
+      "bytes": 931,
+      "sha256": "9d7a16ae1290d41a9bfe80338e0c1fcfd68984fdd59809970bd10510f5fa738b"
+    },
+    {
+      "path": "results/training/Shellcode_7_EGraphSAGE.csv",
+      "bytes": 937,
+      "sha256": "b91d68d7a6667b36ced4299f93a5cd4dcbbd2cbb5172080068b9c5169378c9c0"
+    },
+    {
+      "path": "results/training/Shellcode_7_RewiredSAGE.csv",
+      "bytes": 1048,
+      "sha256": "f61a00ee3d6e13c0dd2df5836162a7758da48c1b09c17783df8690a55d2a3a05"
+    },
+    {
+      "path": "results/training/Worms_19_Autoencoder.csv",
+      "bytes": 1378,
+      "sha256": "bf3828cbf6075373d0eb5f3b40a7fb33a2f037e39490ac868743c27f31f9646d"
+    },
+    {
+      "path": "results/training/Worms_19_EdgeMLP.csv",
+      "bytes": 933,
+      "sha256": "7761e895b2bb500ca39ae52935ea2e8b021ecc114b8c4de89851f9113b0ddce7"
+    },
+    {
+      "path": "results/training/Worms_19_EGraphSAGE.csv",
+      "bytes": 1039,
+      "sha256": "853e690ba9a93d5951ef5d6e16278e032265b93b3cac9d0688545bf6610ea9c1"
+    },
+    {
+      "path": "results/training/Worms_19_RewiredSAGE.csv",
+      "bytes": 976,
+      "sha256": "eca6aa4b7c93ebfb12e49de55151a37470ab54bc43d09edd273f2c7acfd291e6"
+    },
+    {
+      "path": "results/training/Worms_43_Autoencoder.csv",
+      "bytes": 1389,
+      "sha256": "c6aee065b3d084dc7711909dbb160f4121e34d672d53fe8986f5b342d773f7f5"
+    },
+    {
+      "path": "results/training/Worms_43_EdgeMLP.csv",
+      "bytes": 934,
+      "sha256": "8cb42765fea0029472b40973dc2406a875846aaec054507a8f57b9c16b669d1a"
+    },
+    {
+      "path": "results/training/Worms_43_EGraphSAGE.csv",
+      "bytes": 968,
+      "sha256": "96026198bb8d11109aac14ce5b30bf800b85c1b47869cc3e47fc14761345f274"
+    },
+    {
+      "path": "results/training/Worms_43_RewiredSAGE.csv",
+      "bytes": 944,
+      "sha256": "d0800dbcbdcf6f7725eb8819dc043811a7f20b0d93c75f2a49b855a777df7854"
+    },
+    {
+      "path": "results/training/Worms_7_Autoencoder.csv",
+      "bytes": 1388,
+      "sha256": "90302fae3536de153d641df5e3ef02cd77f5a4eca331c6a661113199feeee5de"
+    },
+    {
+      "path": "results/training/Worms_7_EdgeMLP.csv",
+      "bytes": 929,
+      "sha256": "bcf95bf8e151a38826d8a21b920f7ba291e6a48b69d577a8d0413ab006a8f9ad"
+    },
+    {
+      "path": "results/training/Worms_7_EGraphSAGE.csv",
+      "bytes": 904,
+      "sha256": "aa54183f49798c91a06e77a6ec63a69a6bbdb0aeefe5e5104cb1763e5b5d915e"
+    },
+    {
+      "path": "results/training/Worms_7_RewiredSAGE.csv",
+      "bytes": 1018,
+      "sha256": "20c57e67143d8e2e8cce8deba0f74819a4c8ee09254f0b7323b21d0a888fa3be"
+    },
+    {
+      "path": "results/unseen_vs_benign_ap.csv",
+      "bytes": 10759,
+      "sha256": "b4a0aecdb240d390a0ef9be4dd88720924eb2f204c957fc3bd70d1a332641fa7"
+    },
+    {
+      "path": "results/window_bootstrap_intervals.csv",
+      "bytes": 13200,
+      "sha256": "13ca5016e5ab90aaaa9c9b5a49a687b896b2c3e95a5fd36b049edd2c1ef1a852"
+    },
+    {
+      "path": "results/window_confusion_counts.csv",
+      "bytes": 182022,
+      "sha256": "00bc9c473183f0c0e2e9a58aa140511bedd4753efcd74ac4a7fe62c9e1f6f032"
+    },
+    {
+      "path": "results/Worms_19_Autoencoder_cost.json",
+      "bytes": 263,
+      "sha256": "9ebe18a786dec1011249c091827ac0c3ccc76958801ed9b0cc5d34d11c9833d5"
+    },
+    {
+      "path": "results/Worms_19_Autoencoder_metrics.json",
+      "bytes": 3441,
+      "sha256": "77c98b006c1bd7c0f354bcab5f46c5acfa0216cd3ede011b84eae5e838dbbd95"
+    },
+    {
+      "path": "results/Worms_19_EdgeMLP_cost.json",
+      "bytes": 258,
+      "sha256": "75ff6c2a700d7ce553e7c16aacda282e2b2f371abe8e622879f8900340a65f5b"
+    },
+    {
+      "path": "results/Worms_19_EdgeMLP_metrics.json",
+      "bytes": 3582,
+      "sha256": "46045b3e3283cb31c7c57e41c6c96fa8b0226388bf1a6683206acc449788088a"
+    },
+    {
+      "path": "results/Worms_19_EGraphSAGE_cost.json",
+      "bytes": 261,
+      "sha256": "32cedb55f0d61675a8f0d1aa79c7a1c3c0d84cd7344e37332a5713a01a08b454"
+    },
+    {
+      "path": "results/Worms_19_EGraphSAGE_metrics.json",
+      "bytes": 3451,
+      "sha256": "216a35a0ef06ef23a74651bc3a9925128af45b674e40f4f0e0d6bad2407ea41f"
+    },
+    {
+      "path": "results/Worms_19_IsolationForest_cost.json",
+      "bytes": 263,
+      "sha256": "42dbf37aa77471207660fda857d798dff75c95b645acb6bbea3f5c63dea6b111"
+    },
+    {
+      "path": "results/Worms_19_IsolationForest_metrics.json",
+      "bytes": 3680,
+      "sha256": "3811e1aac4ddda01a1f5506b20d398b341c34f7455794429dfffe6bac3b9f4a2"
+    },
+    {
+      "path": "results/Worms_19_RewiredSAGE_cost.json",
+      "bytes": 261,
+      "sha256": "d083374ae6a885c4b283f7480749de45cc7020137a9f50b536025f392a25c645"
+    },
+    {
+      "path": "results/Worms_19_RewiredSAGE_metrics.json",
+      "bytes": 3246,
+      "sha256": "cf712df0fc2907eef8ee870dd514b2f597cf5aefae1a854711cb9f5503f99b0b"
+    },
+    {
+      "path": "results/Worms_43_Autoencoder_cost.json",
+      "bytes": 260,
+      "sha256": "76e6834acbf80fd0988bd92d6fa6c2005c8bb0e310d12a59dc2de1045638acad"
+    },
+    {
+      "path": "results/Worms_43_Autoencoder_metrics.json",
+      "bytes": 3463,
+      "sha256": "8293c47f0635be09311679b9b473d411650cbbb9e036f9f82214a3c8f9d0e77f"
+    },
+    {
+      "path": "results/Worms_43_EdgeMLP_cost.json",
+      "bytes": 258,
+      "sha256": "ce4c4857220295db526370c6d86f6a75a045090c0ede6b29feaef5c17ba6db1c"
+    },
+    {
+      "path": "results/Worms_43_EdgeMLP_metrics.json",
+      "bytes": 3582,
+      "sha256": "44816eafe874a33e01e860eddd4dc5dc4b6736625d5199d956cbe26cf4af2166"
+    },
+    {
+      "path": "results/Worms_43_EGraphSAGE_cost.json",
+      "bytes": 261,
+      "sha256": "912cb274973dfbd7a1ea74e4d303290bfc4efbc327a092b362d693870cd2a8d9"
+    },
+    {
+      "path": "results/Worms_43_EGraphSAGE_metrics.json",
+      "bytes": 3455,
+      "sha256": "84d2d872e4f6cd1b43ee790aa71d68b97013873c6454cf23f454f9ac90be09b1"
+    },
+    {
+      "path": "results/Worms_43_IsolationForest_cost.json",
+      "bytes": 265,
+      "sha256": "ce2f384f35bb36cfd1c2c2e8ef9c25d23fef9f66ac525140b16408aa92481bd2"
+    },
+    {
+      "path": "results/Worms_43_IsolationForest_metrics.json",
+      "bytes": 3676,
+      "sha256": "74497f5144c073113b97582395859b6153fee5a6fca1b55b4905aaa7581f6a36"
+    },
+    {
+      "path": "results/Worms_43_RewiredSAGE_cost.json",
+      "bytes": 260,
+      "sha256": "650389c94d93b1de6d58e6e431e5be0545aaf474a3d4586081bdd745a385b9f3"
+    },
+    {
+      "path": "results/Worms_43_RewiredSAGE_metrics.json",
+      "bytes": 3289,
+      "sha256": "67d2fb3daaf78b8525ff69dc0893c876a53e5b28ae11c9faea77416067194a04"
+    },
+    {
+      "path": "results/Worms_7_Autoencoder_cost.json",
+      "bytes": 262,
+      "sha256": "3bc9b367e5e156c2fa28106a093857f8c822eaf417511b3bb9c6312ac4b5759c"
+    },
+    {
+      "path": "results/Worms_7_Autoencoder_metrics.json",
+      "bytes": 3483,
+      "sha256": "94a71e84c15375b87e2f88c847a459a090a8ec04fea28a296f7a65fbfc9bd9f2"
+    },
+    {
+      "path": "results/Worms_7_EdgeMLP_cost.json",
+      "bytes": 256,
+      "sha256": "daa9b605006f151b9fec88d9ba1b660326a27c857fbeb3ee28ab706d8fe39670"
+    },
+    {
+      "path": "results/Worms_7_EdgeMLP_metrics.json",
+      "bytes": 3579,
+      "sha256": "b434386d1b961f89e4c96e615b191b4f5307a23d8eef4f8d02c90d206f685730"
+    },
+    {
+      "path": "results/Worms_7_EGraphSAGE_cost.json",
+      "bytes": 259,
+      "sha256": "3a8db12d164b3e1d200e077d6865558335f8dbe49d9240837854898c6dd42c17"
+    },
+    {
+      "path": "results/Worms_7_EGraphSAGE_metrics.json",
+      "bytes": 3449,
+      "sha256": "db8e4d714008c5c54996ff76fb7da7d935445114e2c944ed655d45ac44aee2ef"
+    },
+    {
+      "path": "results/Worms_7_IsolationForest_cost.json",
+      "bytes": 263,
+      "sha256": "c611b9d6b550c1bf35464604ea401b3296d0b69574fb76f45a5ac033670b13db"
+    },
+    {
+      "path": "results/Worms_7_IsolationForest_metrics.json",
+      "bytes": 3659,
+      "sha256": "28f7e22404d1417fcc249874f28679dbbf117ba8d9bb68563c01a2888124fb5f"
+    },
+    {
+      "path": "results/Worms_7_RewiredSAGE_cost.json",
+      "bytes": 258,
+      "sha256": "dd3d3fa8d296d39e672b8d26a7df336a7592382e670910eac1310fc41230e0e2"
+    },
+    {
+      "path": "results/Worms_7_RewiredSAGE_metrics.json",
+      "bytes": 3333,
+      "sha256": "ec44c3e2ea20e861baa84cdd26e9be289fb9938145a78bf701236598d23aa776"
+    },
+    {
+      "path": "run_python.ps1",
+      "bytes": 920,
+      "sha256": "18b371414edca4f4e878af22a1e613eeefc2c9b0dd31af63b6dc00ba782bb701"
+    },
+    {
+      "path": "src/analyze_benchmark.py",
+      "bytes": 10432,
+      "sha256": "307d8b7d04a89a76c87e326247d086fa1efb32400a633cf513972df8db707ba7"
+    },
+    {
+      "path": "src/audit_data.py",
+      "bytes": 3909,
+      "sha256": "989ac0bac0df181fc0c120e390a7da2618928f0c4d07c5a2483588ce88c8206d"
+    },
+    {
+      "path": "src/audit_graph_context.py",
+      "bytes": 1277,
+      "sha256": "44eebc07f82102a7f3018444bb85a6b31773cb2229ef8712e24d1adbb75c9a22"
+    },
+    {
+      "path": "src/build_manuscript.py",
+      "bytes": 51284,
+      "sha256": "1732148394354d36443ced56a907739f9faffcdc9869e903b66742ced472426c"
+    },
+    {
+      "path": "src/check_environment.py",
+      "bytes": 396,
+      "sha256": "8cbf83e9f792f1b6aedd8883159c5facbe48a2088d5dac10a10bd5d498f9136f"
+    },
+    {
+      "path": "src/check_method.py",
+      "bytes": 2028,
+      "sha256": "f65592cfa89737ede20d1b611444bdf66cd460ea42cfe8675116f8d25227bbc5"
+    },
+    {
+      "path": "src/fetch_dataset.py",
+      "bytes": 987,
+      "sha256": "7973098fbcaabff2c8801cce8c087962999b4b876dd5c69ee0ed53476ac8a042"
+    },
+    {
+      "path": "src/models.py",
+      "bytes": 3480,
+      "sha256": "2c940278dac750b1378aa5e6e6c644720dff24d5091650eb01fdab9d0a970759"
+    },
+    {
+      "path": "src/package_research.py",
+      "bytes": 2420,
+      "sha256": "b5635f35ad42bfba6f222ccb954311f6366a386c958450ff669cc9a00f9c1a94"
+    },
+    {
+      "path": "src/paper_equations.py",
+      "bytes": 2640,
+      "sha256": "fbc40199f114b3acf44e5dc6a5e6baa5795f7d84b06d0123be237524e23bc5e5"
+    },
+    {
+      "path": "src/prepare.py",
+      "bytes": 3904,
+      "sha256": "72b37956e61cf62ac0fa271286d390419e7471358db4d933c81b3c36639778a9"
+    },
+    {
+      "path": "src/render_review.py",
+      "bytes": 1393,
+      "sha256": "b3c6877f53b8226c295a3d02af3ea0d6c8474c2786aa763bd7e0ae17815855f6"
+    },
+    {
+      "path": "src/run_benchmark.py",
+      "bytes": 12262,
+      "sha256": "f1dab00186d3b215a2bfdbaf483b585d46bbeaa16e115852126eb1d25c33b272"
+    },
+    {
+      "path": "src/runtime_setup.py",
+      "bytes": 556,
+      "sha256": "cf5e97c1f39fff8ccf331c530aa0b827b94009161ae02607440b5d630e188612"
+    },
+    {
+      "path": "src/verify_checkpoints.py",
+      "bytes": 2125,
+      "sha256": "27699a50debcc2d81d79f880ebf40c12d60d8fc3b66284c64355ae74defbf65d"
+    }
+  ]
+}

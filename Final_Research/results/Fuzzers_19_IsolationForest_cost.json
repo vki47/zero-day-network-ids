@@ -1,0 +1,10 @@
+{
+  "held_out": "Fuzzers",
+  "seed": 19,
+  "model": "IsolationForest",
+  "fit_seconds": 0.5272768000140786,
+  "all_scoring_seconds": 0.7286419000010937,
+  "graph_build_seconds_both_versions": 0.5036357000353746,
+  "selected_epoch": 0,
+  "parameters": null
+}

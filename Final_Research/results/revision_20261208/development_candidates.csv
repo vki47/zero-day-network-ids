@@ -1,0 +1,82 @@
+model,held_out,seed,config,criterion,objective
+IF_benign_selected,shared,7,256,absolute benign development FPR deviation from .01,0.0014511416513364357
+IF_benign_selected,shared,7,2048,absolute benign development FPR deviation from .01,0.0005854344767882262
+IF_benign_selected,shared,7,8192,absolute benign development FPR deviation from .01,0.000604912888215561
+RandomForest,Exploits,7,1,known attack development AP,1.0
+RandomForest,Exploits,7,10,known attack development AP,1.0
+RandomForest,Exploits,7,50,known attack development AP,0.9998421396589798
+RandomForest,Fuzzers,7,1,known attack development AP,1.0
+RandomForest,Fuzzers,7,10,known attack development AP,1.0
+RandomForest,Fuzzers,7,50,known attack development AP,1.0
+RandomForest,Generic,7,1,known attack development AP,1.0
+RandomForest,Generic,7,10,known attack development AP,1.0
+RandomForest,Generic,7,50,known attack development AP,1.0
+RandomForest,Reconnaissance,7,1,known attack development AP,1.0
+RandomForest,Reconnaissance,7,10,known attack development AP,1.0
+RandomForest,Reconnaissance,7,50,known attack development AP,1.0
+RandomForest,DoS,7,1,known attack development AP,1.0
+RandomForest,DoS,7,10,known attack development AP,1.0
+RandomForest,DoS,7,50,known attack development AP,1.0
+RandomForest,Backdoor,7,1,known attack development AP,1.0
+RandomForest,Backdoor,7,10,known attack development AP,1.0
+RandomForest,Backdoor,7,50,known attack development AP,1.0
+RandomForest,Shellcode,7,1,known attack development AP,1.0
+RandomForest,Shellcode,7,10,known attack development AP,1.0
+RandomForest,Shellcode,7,50,known attack development AP,1.0
+RandomForest,Worms,7,1,known attack development AP,1.0
+RandomForest,Worms,7,10,known attack development AP,1.0
+RandomForest,Worms,7,50,known attack development AP,1.0
+IF_benign_selected,shared,19,256,absolute benign development FPR deviation from .01,0.0013429282545179087
+IF_benign_selected,shared,19,2048,absolute benign development FPR deviation from .01,0.001559355048154961
+IF_benign_selected,shared,19,8192,absolute benign development FPR deviation from .01,0.00015258088951412146
+RandomForest,Exploits,19,1,known attack development AP,1.0
+RandomForest,Exploits,19,10,known attack development AP,1.0
+RandomForest,Exploits,19,50,known attack development AP,0.999929065932667
+RandomForest,Fuzzers,19,1,known attack development AP,1.0
+RandomForest,Fuzzers,19,10,known attack development AP,1.0
+RandomForest,Fuzzers,19,50,known attack development AP,1.0
+RandomForest,Generic,19,1,known attack development AP,1.0
+RandomForest,Generic,19,10,known attack development AP,1.0
+RandomForest,Generic,19,50,known attack development AP,0.9999999999999998
+RandomForest,Reconnaissance,19,1,known attack development AP,1.0
+RandomForest,Reconnaissance,19,10,known attack development AP,1.0
+RandomForest,Reconnaissance,19,50,known attack development AP,1.0
+RandomForest,DoS,19,1,known attack development AP,1.0
+RandomForest,DoS,19,10,known attack development AP,1.0
+RandomForest,DoS,19,50,known attack development AP,1.0
+RandomForest,Backdoor,19,1,known attack development AP,1.0
+RandomForest,Backdoor,19,10,known attack development AP,1.0
+RandomForest,Backdoor,19,50,known attack development AP,1.0
+RandomForest,Shellcode,19,1,known attack development AP,1.0
+RandomForest,Shellcode,19,10,known attack development AP,1.0
+RandomForest,Shellcode,19,50,known attack development AP,1.0
+RandomForest,Worms,19,1,known attack development AP,1.0
+RandomForest,Worms,19,10,known attack development AP,1.0
+RandomForest,Worms,19,50,known attack development AP,1.0
+IF_benign_selected,shared,43,256,absolute benign development FPR deviation from .01,0.0012347148576993833
+IF_benign_selected,shared,43,2048,absolute benign development FPR deviation from .01,6.384590412293091e-05
+IF_benign_selected,shared,43,8192,absolute benign development FPR deviation from .01,0.001559355048154961
+RandomForest,Exploits,43,1,known attack development AP,1.0
+RandomForest,Exploits,43,10,known attack development AP,1.0
+RandomForest,Exploits,43,50,known attack development AP,0.9999576003693461
+RandomForest,Fuzzers,43,1,known attack development AP,1.0
+RandomForest,Fuzzers,43,10,known attack development AP,0.9999999999999999
+RandomForest,Fuzzers,43,50,known attack development AP,0.9999999999999999
+RandomForest,Generic,43,1,known attack development AP,1.0
+RandomForest,Generic,43,10,known attack development AP,1.0
+RandomForest,Generic,43,50,known attack development AP,1.0
+RandomForest,Reconnaissance,43,1,known attack development AP,1.0
+RandomForest,Reconnaissance,43,10,known attack development AP,1.0
+RandomForest,Reconnaissance,43,50,known attack development AP,1.0
+RandomForest,DoS,43,1,known attack development AP,1.0
+RandomForest,DoS,43,10,known attack development AP,1.0
+RandomForest,DoS,43,50,known attack development AP,0.9999999999999999
+RandomForest,Backdoor,43,1,known attack development AP,1.0
+RandomForest,Backdoor,43,10,known attack development AP,1.0
+RandomForest,Backdoor,43,50,known attack development AP,1.0
+RandomForest,Shellcode,43,1,known attack development AP,1.0
+RandomForest,Shellcode,43,10,known attack development AP,1.0
+RandomForest,Shellcode,43,50,known attack development AP,1.0
+RandomForest,Worms,43,1,known attack development AP,1.0
+RandomForest,Worms,43,10,known attack development AP,1.0
+RandomForest,Worms,43,50,known attack development AP,1.0

@@ -1,0 +1,31 @@
+{
+  "verified_metric_rows": 720,
+  "completed_folds": [
+    "Backdoor",
+    "DoS",
+    "Exploits",
+    "Fuzzers",
+    "Generic",
+    "Reconnaissance",
+    "Shellcode",
+    "Worms"
+  ],
+  "primary_supported_families": [
+    "Exploits",
+    "Fuzzers",
+    "Generic",
+    "Reconnaissance"
+  ],
+  "not_estimable": [
+    "Analysis"
+  ],
+  "seeds": [
+    7,
+    19,
+    43
+  ],
+  "trained_checkpoints": 120,
+  "test_rows": 10905,
+  "integrity_checks": "All saved confusion matrices, AP values and benign rank thresholds recomputed from per-flow scores.",
+  "uncertainty": "Seeds share data and folds share test rows. Window bootstrap is descriptive, conditional on fitted models; campaign independence is not established."
+}

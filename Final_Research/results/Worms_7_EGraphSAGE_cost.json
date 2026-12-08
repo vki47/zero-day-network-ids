@@ -1,0 +1,10 @@
+{
+  "held_out": "Worms",
+  "seed": 7,
+  "model": "EGraphSAGE",
+  "fit_seconds": 8.609950500016566,
+  "all_scoring_seconds": 0.10938879998866469,
+  "graph_build_seconds_both_versions": 0.5202508000074886,
+  "selected_epoch": 2,
+  "parameters": 19265
+}

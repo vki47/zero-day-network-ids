@@ -1,0 +1,10 @@
+{
+  "held_out": "Worms",
+  "seed": 43,
+  "model": "Autoencoder",
+  "fit_seconds": 7.670920799952,
+  "all_scoring_seconds": 0.062098999973386526,
+  "graph_build_seconds_both_versions": 0.5202508000074886,
+  "selected_epoch": 29,
+  "parameters": 19901
+}

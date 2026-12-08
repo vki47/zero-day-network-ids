@@ -1,0 +1,713 @@
+ 
+ 
+RESEARCH DOSSIER 
+Machine Learning -Based Detection of 
+Unseen (Zero-Day) Network Intrusions  
+A Comparative Study of E -GraphSAGE, Deep Autoencoder, and 
+Isolation Forest  
+Machine Learning and Algorithms Course Project 
+Research plan, experimental protocol, implementation architecture, and delivery roadmap  
+Prepared by: [Student 1] and [Student 2] 
+Prepared for: Faculty mentor and project team 
+Document status: Topic and algorithm selection locked; methodology proposed 
+Version: 1.0 | 1 September 2026 
+Academic scope note: “zero-day” in this dossier means an attack category deliberately withheld from training and introduced 
+only during evaluation. It does not claim discovery of a previously unknown software vulnerability. 
+  
+MACHINE LEARNING & ALGORITHMS  |  RESEARCH DOSSIER 
+Research dossier  |  Page 2 of 21 
+Contents 
+1. Executive Summary 
+2. Locked Research Choice and Rationale 
+3. Scope and Terminology 
+4. Research Objectives, Questions, and Hypotheses 
+5. Algorithm Selection and Technical Rationale 
+6. Two-Person Work Allocation 
+7. Dataset Acquisition and Management Plan 
+8. Unified Data Representation 
+9. Unseen-Attack Experimental Protocol 
+10. Data Cleaning and Preprocessing 
+11. Evaluation Framework 
+12. Project Architecture and Software Stack 
+13. Literature-History Roadmap 
+14. Feasibility and Hardware 
+15. Risks and Mitigations 
+16. Staged Roadmap and Deliverables 
+17. Locked Decisions 
+18. Appendix and References 
+HOW TO USE THIS DOSSIER  Sections 1-5 justify the research choice; Sections 7 -11 define the experimental 
+contract; Sections 12-16 guide implementation and delivery; Section 17 is the concise decision record. 
+ 
+MACHINE LEARNING & ALGORITHMS  |  RESEARCH DOSSIER 
+Research dossier  |  Page 3 of 21 
+1. Executive Summary 
+LOCKED PROJECT  Machine Learning -Based Detection of Unseen (Zero -Day) Network Intrusions: A 
+Comparative Study of E-GraphSAGE, Deep Autoencoder, and Isolation Forest. 
+ 
+The project investigates whether a network -intrusion model can identify malicious traffic belonging to 
+an attack category that was absent during training. It compares three distinct learning philosophies: 
+relational graph learning, reconstruction -based deep anomaly detection, and classical isolation -based 
+anomaly detection. The academic contribution is not the invention of these algorithms; it is a 
+reproducible, controlled comparison under a common dataset, held -out attack -class protocol, 
+preprocessing policy, and evaluation framework. 
+NF-UNSW-NB15-v3 is the primary dataset because it provides a standardized 53 -feature NetFlow 
+representation, 2,365,424 flows, and nine labelled attack categories. Its official distribution is strongly 
+imbalanced: 94.6% benign and 5.4% attack traffic [10]. This makes accuracy an inadequate headline 
+metric and motivates PR -AUC, unseen-attack recall, false -positive rate, and per -class analysis. NF -CSE-
+CIC-IDS2018-v3 is the preferred validation dataset if time and compute permit; CICIDS2017 remains a 
+secondary alternative with both PCAP and labelled flow CSVs [10, 12]. 
+The implementation path is feasible for a two -person course team. Student 1 owns E -GraphSAGE, 
+Student 2 owns the deep autoencoder, and both jointly implement Isolation Forest as a shared baseline. 
+A laptop can support data engineering and Isolation Forest; a CUDA -capable GPU is helpful for the 
+autoencoder and strongly preferable for E -GraphSAGE at larger scales. The plan therefore begins with 
+reproducible 50k-100k flow subsets and scales only after the full pipeline passes leakage and correctness 
+checks. 
+2. Locked Research Choice and Rationale 
+2.1 Why this topic was chosen 
+It addresses a current and meaningful cybersecurity problem: generalization beyond attack categories 
+present in labelled training data. 
+It has a mature research lineage from GraphSAGE through E -GraphSAGE, self-supervised graph IDS, 
+contrastive learning, masked reconstruction, and temporal graph models [1, 2, 4-9]. 
+It has strong public -data support, official documentation, reusable Python libraries, and published 
+reference implementations. 
+MACHINE LEARNING & ALGORITHMS  |  RESEARCH DOSSIER 
+Research dossier  |  Page 4 of 21 
+It allows two students to own substantial, conceptually different algorithms while sharing a 
+lightweight third baseline. 
+It produces both a defensible research paper and a compelling software demonstration rather than 
+ending as a notebook-only accuracy comparison. 
+2.2 Why the topic was locked 
+The title was deliberately revised from a broad “zero -day network intrusion detection” label to “unseen 
+(zero-day)” detection. This avoids implying that the course project will discover an actual unknown 
+vulnerability. The locked phrasing states exactly what the experiment can establish: whether models 
+detect attack classes deliberately hidden from training. 
+2.3 Distinction from generic and UAV-focused IDS projects 
+Dimension Generic / UAV IDS topic This project 
+Primary scope Intrusion detection within a selected 
+network domain, such as UAV networks Generalization to attack classes absent during training 
+Research emphasis Often closed -set benign -vs-attack 
+classification 
+Open-set / held-out-class evaluation with simulated zero -
+day attacks 
+Algorithmic design May compare similar classifiers Graph, reconstruction, and isolation paradigms 
+Evidence Overall accuracy or F1 Known-vs-unseen performance, PR -AUC, FPR, cost and 
+robustness 
+Deliverable Domain-specific IDS prototype Comparative research engine plus dashboard and 
+reproducible protocol 
+ 
+POSITIONING  The project shares the broad cybersecurity family with UAV intrusion detection, but its 
+research problem, protocol, and comparative contribution are materially different. 
+ 
+3. Scope and Terminology 
+3.1 Operational definition of simulated zero-day 
+DEFINITION  An attack category intentionally excluded from all training and model -selection data, then 
+introduced only in the final test set, is treated as an unseen or simulated zero-day attack. 
+ 
+MACHINE LEARNING & ALGORITHMS  |  RESEARCH DOSSIER 
+Research dossier  |  Page 5 of 21 
+This is an evaluation of attack-class novelty, not proof of real-world zero-day vulnerability discovery. The 
+held-out category must not influence feature selection, hyperparameter tuning, anomaly thresholds, 
+sampling decisions, or preprocessing statistics. A model succeeds only if it flags the held -out traffic as 
+malicious or anomalous without having learned that class directly. 
+3.2 In-scope and out-of-scope work 
+In scope Out of scope 
+Offline detection on labelled public flow datasets Claiming discovery of unknown software vulnerabilities 
+One or more attack classes held out by experimental design Automated blocking or production network enforcement 
+Comparison of three model paradigms using common 
+evidence Packet-payload inspection as a mandatory feature source 
+Optional PCAP-to-flow demonstration with Zeek Guaranteeing real-time production performance 
+Dashboard for results, replay and model comparison Collecting private institutional traffic without approval 
+ 
+4. Research Objectives, Questions, and Hypotheses 
+4.1 Objectives 
+Design a leakage -resistant protocol that simulates unseen attacks by holding out complete attack 
+categories. 
+Implement E -GraphSAGE, a deep autoencoder, and Isolation Forest on harmonized network -flow 
+features. 
+Compare detection quality, false alarms, computational cost, and scalability under identical final -test 
+conditions. 
+Determine how graph topology changes performance relative to tabular anomaly detection. 
+Deliver a reproducible research package and integrate the models into a demonstrable network -
+threat analysis system. 
+4.2 Research questions 
+RQ1. Which of the three paradigms achieves the highest recall on attack categories absent during 
+training? 
+RQ2. Which model gives the best precision -recall trade -off under the dataset’s severe class 
+imbalance? 
+MACHINE LEARNING & ALGORITHMS  |  RESEARCH DOSSIER 
+Research dossier  |  Page 6 of 21 
+RQ3. Does graph topology provide measurable benefit beyond the same flow attributes used by 
+tabular models? 
+RQ4. How sensitive are results to the identity and prevalence of the held-out attack category? 
+RQ5. What accuracy-cost trade-offs appear in training time, inference time, memory use, and model 
+size? 
+RQ6. How well do findings transfer to a second NetFlow dataset with a different attack distribution? 
+4.3 Testable hypotheses 
+H1: E -GraphSAGE will outperform tabular baselines when malicious behaviour is expressed through 
+communication structure and repeated endpoint interactions. H2: the deep autoencoder will achieve 
+strong unseen-attack recall but may require careful threshold calibration to control false positives. H3: 
+Isolation Forest will provide the lowest implementation and inference cost, establishing a meaningful 
+classical baseline. H4: model ranking will vary by held -out attack class, so macro -averaged results and 
+per-class evidence will be more informative than a single split. 
+INTERPRETATION RULE  The primary conclusion should identify trade -offs, not force a universal winner. A 
+model can be preferable for recall, false-positive control, compute cost, or cross-dataset robustness even 
+if it does not lead every metric. 
+ 
+5. Algorithm Selection and Technical Rationale 
+Algorithm Paradigm Core signal Why included Principal risk 
+E-GraphSAGE Graph neural network Flow edge attributes + host 
+topology 
+Captures relational attack 
+patterns; purpose -built for flow -
+based NIDS 
+Graph 
+construction, 
+scale, and split 
+leakage 
+Deep Autoencoder Deep reconstruction Distance between input and 
+reconstruction 
+Learns normal behaviour without 
+requiring an attack signature 
+Threshold drift 
+and false positives 
+Isolation Forest Classical anomaly 
+detection 
+Short isolation paths in 
+random trees 
+Fast, interpretable baseline with 
+low infrastructure cost 
+May ignore 
+topology and 
+correlated 
+structure 
+ 
+5.1 E-GraphSAGE 
+GraphSAGE is an inductive framework that learns an aggregation function over local neighbourhood 
+features rather than memorizing one embedding per node, allowing it to generate representations for 
+MACHINE LEARNING & ALGORITHMS  |  RESEARCH DOSSIER 
+Research dossier  |  Page 7 of 21 
+previously unseen nodes [1]. E -GraphSAGE adapts this idea to network intrusion detection by 
+incorporating edge features - the natural location of flow attributes such as duration, packet counts, 
+bytes, protocol and flags - while also learning network topology [2]. 
+For this project, hosts/IPs form nodes and directed flows form edges. The model performs 
+neighbourhood aggregation and predicts an edge -level maliciousness score. E -GraphSAGE is the 
+technically ambitious model and the main source of research depth. It is included because a scanning, 
+lateral-movement, or coordinated attack may be visible in who communicates with whom even when a 
+single row does not look extreme. 
+Initial implementation: two message -passing layers, 64 - or 128 -dimensional hidden state, ReLU, 
+dropout, edge -classification head, weighted binary cross -entropy or focal loss, early stopping on 
+validation PR-AUC, and neighbour sampling for larger graphs. PyTorch Geometric supplies GraphSAGE 
+operators and scalable neighbour -loading infrastructure, but E -GraphSAGE edge integration must be 
+implemented explicitly and verified against the original formulation [2, 13]. 
+5.2 Deep Autoencoder 
+The autoencoder learns a compressed representation of benign traffic and reconstructs its input. At 
+inference, high reconstruction error suggests that the observed feature pattern does not resemble the 
+learned normal manifold. A practical starting architecture is input -> 64 -> 32 -> 16 latent units -> 32 -> 
+64 -> reconstructed input, adjusted after the final feature dimension is known. ReLU or LeakyReLU 
+hidden activations, linear output for standardized continuous features, Adam optimization, and mean -
+squared or Huber reconstruction loss are suitable starting choices. 
+Training should use benign training data only. Hyperparameters and the decision threshold are chosen 
+on a development validation set that excludes the held -out attack class. The threshold may be selected 
+to maximize validation F1 or to satisfy a fixed false -positive-rate target; both should be reported. 
+Denoising noise and dropout are optional ablations, not baseline requirements. The key risk is that 
+normal traffic is diverse and non -stationary, which can raise false positives even when unseen -attack 
+recall is high. 
+5.3 Isolation Forest 
+Isolation Forest explicitly isolates anomalies through random feature and split selection. Outliers tend to 
+require shorter paths in the ensemble’s isolation trees. The original method was designed for efficient 
+anomaly detection using subsampling and relatively low memory [3]. Scikit -learn provides a mature 
+implementation with controllable tree count, sample size, feature sampling and 
+contamination/threshold behaviour [14]. 
+It will be trained on benign data using the same cleaned tabular features as the autoencoder. The 
+anomaly score is oriented consistently across models so that larger values always mean more suspicious 
+MACHINE LEARNING & ALGORITHMS  |  RESEARCH DOSSIER 
+Research dossier  |  Page 8 of 21 
+traffic. Isolation Forest is not a throwaway baseline: its speed, low setup cost and potential robustness 
+on high-dimensional tabular data make it a credible operational alternative. 
+5.4 Comparability caveat 
+SUPERVISION IS PART OF THE COMPARISON  E-GraphSAGE is trained with benign and known -attack labels, 
+while the baseline autoencoder and Isolation Forest learn from benign traffic and use labels only for 
+validation thresholding. The study compares intended paradigms under the same final test, not identical 
+training objectives. This difference must be reported and discussed. 
+ 
+6. Two-Person Work Allocation 
+Owner Primary responsibility Shared interfaces and acceptance evidence 
+Student 1 
+E-GraphSAGE: graph design, PyG data objects, 
+message passing, edge classifier, neighbour sampling 
+and graph ablations 
+Consumes the frozen split manifest and feature 
+schema; exports scores, timings and checkpoints 
+through the common evaluator 
+Student 2 
+Deep Autoencoder: benign-only training, architecture, 
+reconstruction loss, threshold calibration and 
+reconstruction diagnostics 
+Consumes the same tabular feature matrix and split 
+manifest; exports standardized anomaly scores and 
+checkpoints 
+Both 
+Isolation Forest baseline, preprocessing contract, 
+metrics, experiment registry, paper writing, dashboard 
+and presentation 
+Jointly review leakage, reproduce each other’s results, 
+and sign off the locked final test 
+ 
+Workload fairness is achieved by assigning the harder graph model to one student, the neural 
+reconstruction model to the other, and keeping the simpler Isolation Forest implementation shared. No 
+model owner should control the final evaluation alone: preprocessing, split generation, metric code, and 
+final-test execution require cross-review. 
+7. Dataset Acquisition and Management Plan 
+7.1 Dataset hierarchy 
+Priority Dataset Role Rationale and cautions 
+Primary NF-UNSW-NB15-v3 Development and main 
+held-out-class study 
+2,365,424 flows; 53 extended NetFlow features; nine 
+attack categories; severe imbalance. Worms has only 
+158 flows [10]. 
+Validation NF-CSE-CIC-IDS2018-v3 External or secondary 
+confirmation 
+20,115,529 flows and multiple attack families; larger 
+storage/compute burden [10]. 
+MACHINE LEARNING & ALGORITHMS  |  RESEARCH DOSSIER 
+Research dossier  |  Page 9 of 21 
+Priority Dataset Role Rationale and cautions 
+Alternative CICIDS2017 PCAP/CSV validation and 
+demo source 
+Public PCAP plus labelled flow CSV; more than 80 flow 
+features; known quality and duplicate/infinite -value 
+cleaning needs [12]. 
+Provenance Original UNSW-NB15 Schema and attack -history 
+reference 
+100 GB raw traffic; 49 engineered features; nine attack 
+families; official train/test partitions available [11]. 
+ 
+7.2 Acquisition procedure 
+Download only from the official UQ, UNSW, or Canadian Institute for Cybersecurity pages; record the 
+exact URL, version, date and license/citation text. 
+Store original archives and CSV/PCAP files under data/raw/<dataset>/<version>/ and treat them as 
+immutable. 
+Create SHA-256 checksums, a file manifest, byte sizes, row counts, column names, label counts, and a 
+short provenance README. 
+Extract cleaned, typed data to Parquet under data/interim/ and model -ready matrices/graphs under 
+data/processed/<experiment_id>/. 
+Do not commit large datasets to Git. Commit manifests, schemas, checksums, scripts, small synthetic 
+samples, and exact download instructions. 
+7.3 Storage and sampling strategy 
+Use a staged scale -up: 50k flows for end -to-end smoke testing, 100k -250k for model debugging and 
+initial ablations, 500k or more only after correctness is established, then the largest feasible run. 
+Sampling must preserve the held -out attack policy and be reproducible with a recorded seed. The final 
+test should retain natural prevalence where feasible; any balanced diagnostic test is reported separately 
+and never substituted for the natural-prevalence result. 
+8. Unified Data Representation 
+8.1 Canonical flow record 
+The common unit of analysis is a network flow: a directional communication summary containing 
+endpoints, ports, protocol, duration, packet/byte statistics, TCP flags or state, time, and labels. A single 
+canonical schema is created first; model-specific views are derived from it without changing row identity 
+or split membership. 
+MACHINE LEARNING & ALGORITHMS  |  RESEARCH DOSSIER 
+Research dossier  |  Page 10 of 21 
+8.2 Tabular view for Autoencoder and Isolation Forest 
+Each flow is a row. Continuous and count attributes are transformed and scaled using training -only 
+statistics; low -cardinality protocol/state/service attributes are one -hot encoded with an explicit 
+unknown category. IP addresses and flow identifiers are excluded from the tabular feature vector 
+because they can cause memorization and dataset -specific leakage. Ports may be retained as numeric, 
+frequency-encoded, or coarse service bins, but the chosen representation is fixed before final testing. 
+8.3 Graph view for E-GraphSAGE 
+Each unique host/IP is a node, and each directional flow is an edge from source to destination. The 
+cleaned tabular feature vector becomes edge attributes. Node features begin with topology -derived 
+statistics such as in/out degree or learned constant embeddings, computed only inside each graph split. 
+Multiple flows between the same endpoints remain separate edges or are aggregated within a fixed 
+time window using count, sum, mean and maximum statistics. 
+NO CROSS-SPLIT GRAPH LEAKAGE  Do not build one global graph that contains training and test edges. Build 
+independent train, validation and test graphs - preferably time-windowed - so message passing cannot 
+expose test topology or attributes during training. 
+ 
+Figure 1. End-to-end system architecture 
+ 
+
+MACHINE LEARNING & ALGORITHMS  |  RESEARCH DOSSIER 
+Research dossier  |  Page 11 of 21 
+9. Unseen-Attack Experimental Protocol 
+Figure 2. Held-out attack-class protocol 
+ 
+9.1 Primary protocol: leave-one-attack-class-out 
+Choose an eligible attack class Z. Apply a minimum independent-sample rule; very rare classes such as 
+Worms should be grouped, excluded from standalone rotation, or treated as an exploratory case. 
+Partition data by time block, capture day, session, or endpoint group where metadata permit. Avoid 
+random row splits that place near-duplicate flows from the same event in multiple sets. 
+Remove all class -Z records from training and validation before any feature selection, scaler fitting, 
+graph construction, hyperparameter search, or threshold selection. 
+Train E -GraphSAGE on benign plus known attacks. Train the autoencoder and Isolation Forest on 
+benign training flows only. 
+Tune hyperparameters and thresholds on a validation set containing benign and known attacks but no 
+class Z. Freeze code, configuration and checkpoint hashes. 
+Evaluate once on a disjoint final test containing benign traffic, known attacks, and class Z. Record 
+overall, known-attack and unseen-attack metrics separately. 
+Rotate Z through all eligible attack categories and report macro -average, dispersion and class-specific 
+results. Use at least three random seeds for stochastic models. 
+
+MACHINE LEARNING & ALGORITHMS  |  RESEARCH DOSSIER 
+Research dossier  |  Page 12 of 21 
+9.2 Recommended split policy 
+Partition Contents Permitted uses Prohibited uses 
+Training Disjoint benign + known attacks; 
+no Z 
+Fit preprocessing and E -GraphSAGE; 
+benign subset trains AE/IF 
+Thresholding or decisions informed by 
+Z 
+Validation Disjoint benign + known attacks; 
+no Z 
+Early stopping, hyperparameters, 
+threshold calibration Final claims; any exposure to Z 
+Final test Disjoint benign + known + unseen 
+Z One locked evaluation and plots Feature changes, retraining, repeated 
+tuning 
+ 
+A practical starting allocation is 70% training, 15% validation and 15% final test within eligible 
+benign/known data, with all held -out class-Z samples reserved for final testing or divided only for post -
+hoc robustness analysis that is clearly labelled exploratory. Group -aware or temporal partitioning takes 
+precedence over exact percentages. 
+9.3 Secondary validation 
+If resources permit, repeat a reduced protocol on NF -CSE-CIC-IDS2018-v3. A true cross -dataset test is 
+harder because feature semantics and attack taxonomies differ; it should use an explicitly intersected 
+feature set, training -only preprocessing, and a documented label mapping. Report it as external 
+robustness evidence, not as a direct substitute for the primary study. 
+10. Data Cleaning and Preprocessing 
+Schema and labels 
+Normalize column names and dtypes; trim whitespace; map label spelling/case to a versioned 
+taxonomy; preserve original labels in a provenance column outside model inputs. 
+Duplicates 
+Remove exact duplicates before splitting. Investigate near -duplicates and repeated event windows; use 
+group/time splitting to prevent event leakage. 
+Missing / infinite 
+Coerce numeric values; replace +/ -infinity with missing; report missingness; drop unusable columns or 
+impute continuous values with training-set medians and categorical values with 'unknown'. 
+Validity rules 
+Reject or flag negative durations/counts, impossible ports, malformed protocol codes and rows with 
+inconsistent endpoint or label fields. Log every rule and affected count. 
+MACHINE LEARNING & ALGORITHMS  |  RESEARCH DOSSIER 
+Research dossier  |  Page 13 of 21 
+Categorical encoding 
+One-hot encode protocol/service/state with handle_unknown='ignore'. Fit the encoder on training only. 
+Avoid label encoding that invents ordinal relationships. 
+Leakage prevention 
+Remove binary/multiclass labels, attack category, dataset row IDs, split indicators, flow IDs, ground -
+truth event names and post -event fields. Exclude IPs from tabular models; use endpoints only for graph 
+structure. 
+Transforms 
+Apply log1p to highly skewed nonnegative counts where justified; then fit StandardScaler or 
+RobustScaler on training only and serialize it. Reuse identical transformed features for AE and IF. 
+Imbalance 
+Keep natural-prevalence test data. For E -GraphSAGE, use class -weighted loss, focal loss, or controlled 
+benign downsampling. Do not apply SMOTE before splitting or synthesize graph edges with tabular 
+SMOTE. 
+Graph construction 
+Create directed multi -edge or time -windowed graphs; attach scaled flow features to edges; compute 
+node statistics inside each split; use neighbour sampling and batch edge labels. 
+Reproducibility 
+Record dataset checksum, code commit, environment lock, seed, split manifest, feature list, 
+scaler/encoder hash, graph-window policy, model config and hardware. 
+10.1 Leakage audit before training 
+No row hash or event group appears in more than one partition. 
+The held-out attack label has zero rows in training and validation. 
+Scalers, imputers, encoders, feature selectors and samplers were fitted only on training data. 
+Training graph message passing cannot traverse validation or test edges/nodes through a shared 
+global graph. 
+Thresholds and stopping decisions were made without viewing final-test metrics. 
+MACHINE LEARNING & ALGORITHMS  |  RESEARCH DOSSIER 
+Research dossier  |  Page 14 of 21 
+11. Evaluation Framework 
+Metric Definition / use Why it matters 
+Precision TP / (TP + FP) How trustworthy an alert is 
+Recall TP / (TP + FN) Fraction of malicious flows detected 
+F1 Harmonic mean of precision and recall Single thresholded balance measure 
+ROC-AUC Ranking quality across thresholds Useful but can appear optimistic under heavy imbalance 
+PR-AUC Precision-recall area across thresholds Primary ranking metric for rare attacks 
+False-positive rate FP / (FP + TN) Operational cost imposed on benign traffic 
+Unseen-attack 
+recall Detected Z flows / all Z flows Direct measure of the research objective 
+Recall at fixed FPR Recall when FPR is constrained (for example, 1%) Compares usable operating points 
+Training / inference 
+time Wall-clock with warm-up and repeated runs Feasibility and scalability 
+Memory / model 
+size Peak RAM/VRAM and serialized artefact bytes Deployment and hardware cost 
+ 
+11.1 Reporting rules 
+Report confusion matrices and metrics for all attacks, known attacks, and the unseen class separately. 
+Use PR-AUC and unseen-attack recall as primary effectiveness metrics; do not headline accuracy. 
+Show mean, standard deviation and seed count for stochastic models; keep one common final test 
+per fold. 
+Plot ROC and precision-recall curves, anomaly-score distributions, and unseen-class recall by held-out 
+class. 
+Measure end-to-end latency separately from model-only inference; include preprocessing and graph -
+building time in the former. 
+Compare thresholds selected by validation F1 and a fixed -FPR operating point; never select a 
+threshold on the unseen class. 
+11.2 Statistical analysis 
+Use paired comparisons across the same held -out-class folds and seeds. Bootstrap confidence intervals 
+over final-test flows can quantify uncertainty, but resampling should respect event/session groups when 
+MACHINE LEARNING & ALGORITHMS  |  RESEARCH DOSSIER 
+Research dossier  |  Page 15 of 21 
+possible. A Friedman test across folds followed by corrected pairwise comparisons is an optional 
+extension if the number of eligible folds is sufficient; practical effect sizes and confidence intervals are 
+more important than a p-value alone. 
+12. Project Architecture and Software Stack 
+12.1 Processing architecture 
+The research pipeline and application share one architecture: data ingestion -> optional PCAP flow 
+extraction -> schema validation -> preprocessing -> tabular and graph views -> three model adapters -> 
+common results engine -> dashboard/API. Zeek can convert PCAP traffic into connection logs containing 
+endpoints, protocol, duration, bytes and packets, providing a practical demonstration path without 
+implementing a packet parser [15]. 
+12.2 Recommended Python stack 
+Layer Tools Responsibility 
+Data pandas, NumPy, PyArrow Ingestion, typing, cleaning, Parquet storage and feature arrays 
+Classical ML scikit-learn Preprocessing, Isolation Forest, metrics, calibration and split utilities 
+Deep learning PyTorch Autoencoder, training loops, checkpoints and device control 
+Graph ML PyTorch Geometric Graph objects, GraphSAGE layers, neighbour sampling and batching 
+Graph utilities NetworkX Construction checks, statistics and small-graph visual diagnostics 
+Traffic Zeek Optional PCAP-to-connection-log extraction 
+Application Streamlit and/or FastAPI Interactive demonstration, result browsing and model-serving interface 
+Reproducibility Git, YAML/TOML configs, MLflow 
+optional Versioning, experiment registry, metrics and artefact provenance 
+ 
+12.3 Results engine contract 
+Every model adapter should expose fit(), score(), predict(), save(), load(), and metadata() operations. 
+score() returns a continuous value oriented so larger means more suspicious. The results engine applies 
+the frozen threshold, writes a row -level prediction file keyed by immutable flow ID, calculates all 
+metrics, times execution, captures memory, and produces dashboard -ready summaries. This contract 
+prevents each model owner from using incompatible evaluation code. 
+MACHINE LEARNING & ALGORITHMS  |  RESEARCH DOSSIER 
+Research dossier  |  Page 16 of 21 
+13. Literature-History Roadmap 
+Stage Anchor work What to learn Relevance to this project 
+Foundations Isolation Forest (2008) [3] Isolation paths, subsampling, 
+anomaly scoring 
+Classical baseline and computational 
+reference 
+Inductive graphs GraphSAGE (2017) [1] Neighbour sampling and inductive 
+aggregation 
+Foundation for unseen -node graph 
+representation 
+Edge-centric NIDS E-GraphSAGE (2021/2022) [2] Using flow edges and topology for 
+NIDS Locked graph algorithm 
+Self-supervised 
+graph IDS Anomal-E (2022) [4] 
+E-GraphSAGE + self -supervised 
+edge embeddings + anomaly 
+detectors 
+Closest conceptual bridge between 
+graph and anomaly paradigms 
+Contrastive / 
+imbalance EG-ConMix (2024) [5] Graph contrastive learning and 
+imbalance-aware augmentation 
+Extension ideas and class -imbalance 
+discussion 
+Masked 
+reconstruction 
+SAFE (2025) [6] and GraphIDS 
+(2025/2026) [7] 
+Self-supervised normal modelling 
+and masked autoencoding 
+Motivates modern reconstruction 
+baselines and future work 
+Open-set zero-day Novel contrastive loss (2026) [8] 
+Known vs unseen attack 
+degradation and open -set 
+evaluation 
+Supports the held -out-class research 
+framing 
+Temporal graphs Timestamp-aware spatio -
+temporal GCL (2026) [9] 
+Real timestamps, E -GraphSAGE + 
+temporal encoding 
+Post-course extension toward evolving 
+traffic 
+ 
+13.1 Literature-review method 
+Build a structured evidence matrix with columns for year, dataset, representation, supervision level, 
+held-out/unseen protocol, class imbalance handling, metrics, compute, code availability, limitations and 
+claimed contribution. Prioritize peer -reviewed versions and official repositories; use preprints for the 
+newest 2026 direction while labelling their status. The literature review should culminate in a gap 
+statement: few course-scale studies compare graph, deep reconstruction and isolation paradigms under 
+the same leakage-resistant held-out-class protocol with both detection and computational metrics. 
+14. Feasibility and Hardware 
+Component Minimum viable Preferred Scaling tactic 
+Isolation Forest Modern laptop CPU, 8-16 GB RAM Multi-core CPU, 16+ GB RAM Subsampling and parallel trees 
+Autoencoder Laptop CPU for small subsets CUDA GPU with 6-8+ GB VRAM Mini-batches, mixed precision, early 
+stopping 
+MACHINE LEARNING & ALGORITHMS  |  RESEARCH DOSSIER 
+Research dossier  |  Page 17 of 21 
+Component Minimum viable Preferred Scaling tactic 
+E-GraphSAGE Small graphs/subsets on CPU CUDA GPU with 8-12+ GB VRAM Time-window graphs, neighbour 
+sampling, feature pruning 
+Storage Enough for selected CSV/Parquet 
+subset 
+20-50+ GB working space if 
+keeping multiple datasets; 
+substantially more for PCAP 
+Keep raw archives once; use Parquet 
+and manifests 
+ 
+Overall feasibility is high. Dataset and library access are not the bottlenecks; experimental discipline and 
+graph engineering are. The course project should guarantee a strong NF-UNSW-NB15-v3 result first. Full-
+dataset and cross-dataset runs are stretch goals, not prerequisites for a complete paper. 
+14.1 Definition of minimum viable success 
+One reproducible NF-UNSW-NB15-v3 pipeline with immutable split manifests and leakage audit. 
+All three algorithms trained and evaluated on at least three eligible held-out attack classes. 
+Known-vs-unseen metrics, compute metrics, ablations and limitations reported honestly. 
+A demonstration that loads a flow file, runs model adapters and displays comparative alerts/results. 
+A paper and presentation whose claims match the evidence and the simulated-zero-day definition. 
+15. Risks and Mitigations 
+Risk Likelihood / impact Mitigation Trigger / fallback 
+Graph exceeds memory Medium / High Windowed graphs, neighbour sampling, staged 
+subsets, sparse features 
+Fallback to 100k -500k flows with 
+justified sampling 
+Split leakage inflates 
+results Medium / Critical Deduplication, event/time grouping, row hashes, 
+independent graphs 
+Invalidate run and regenerate all 
+downstream artefacts 
+Rare held-out class High / Medium Minimum sample rule; group or exploratory -only 
+reporting 
+Do not headline Worms as a 
+standalone fold 
+False positives dominate High / High Fixed-FPR calibration, PR analysis, benign diversity, 
+threshold sensitivity 
+Report operating curves and 
+practical alert cost 
+Unfair supervision 
+comparison Medium / Medium Disclose training regimes; common final test; 
+optional ablation 
+Frame conclusion as paradigm 
+trade-off 
+Dataset-specific 
+memorization Medium / High Remove IDs/IPs from tabular view; group splits; 
+second-dataset validation 
+Narrow claims to benchmark 
+scope 
+Schedule overrun Medium / High Freeze minimum viable scope; weekly evidence 
+gates 
+Defer ensemble, live capture and 
+cross-dataset work 
+Unsafe live deployment Low / High Offline PCAP/file replay only; no automatic blocking Demonstration remains read-only 
+ 
+MACHINE LEARNING & ALGORITHMS  |  RESEARCH DOSSIER 
+Research dossier  |  Page 18 of 21 
+16. Staged Roadmap and Deliverables 
+Stage Weeks Core work Exit evidence 
+1. Literature and 
+scope 1-2 Evidence matrix; terminology; gap; research questions; 
+mentor review 
+Approved title, protocol sketch and 20-
+30 candidate sources 
+2. Data audit 2-3 Download, checksums, schema, label distribution, cleaning 
+report 
+Immutable raw manifest and data -
+quality notebook/report 
+3. Split and feature 
+contract 3-4 Held-out folds, leakage checks, tabular schema, graph policy Versioned split manifests and 
+preprocessing artefacts 
+4. Shared baseline 4-5 Isolation Forest and common evaluator Reproducible baseline metrics and 
+timing 
+5. Parallel model 
+development 5-7 Student 1 E-GraphSAGE; Student 2 autoencoder Both adapters pass smoke, save/load 
+and evaluator tests 
+6. Main 
+experiments 7-9 Rotating held -out classes, seeds, ablations, compute 
+profiling 
+Frozen result tables, curves and error 
+analysis 
+7. Paper 9-10 Methods, results, discussion, limitations, related work Faculty-ready draft with reproducibility 
+appendix 
+8. Application 10-11 Results engine, file replay, Streamlit/FastAPI dashboard End-to-end demo using saved models 
+9. Presentation 11-12 Slides, demo script, backup video/screenshots, Q&A 
+rehearsal 
+Final paper, code package, demo and 
+presentation 
+ 
+16.1 Weekly governance 
+Maintain one experiment ledger with hypothesis, dataset checksum, split ID, config, commit, hardware, 
+start/end time, outputs and conclusion. Hold a weekly 30-minute cross-review: each student reproduces 
+one result owned by the other, reviews one leakage or methodology check, and agrees whether scope 
+changes are justified. Do not change the final test after Stage 3 without documenting a protocol 
+amendment. 
+16.2 Presentation storyline 
+Lead with the closed -set limitation, define simulated zero -day, show the held -out protocol, explain the 
+three paradigms visually, present known -vs-unseen results and false -positive trade -offs, demonstrate 
+one flow file through the system, then close with limitations and next steps. Keep the live 
+demonstration offline and reproducible; prepare saved outputs as a fallback. 
+MACHINE LEARNING & ALGORITHMS  |  RESEARCH DOSSIER 
+Research dossier  |  Page 19 of 21 
+17. Locked Decisions 
+FINAL TITLE  Machine Learning-Based Detection of Unseen (Zero-Day) Network Intrusions: A Comparative 
+Study of E-GraphSAGE, Deep Autoencoder, and Isolation Forest. 
+ 
+Decision Locked choice 
+Area Cybersecurity / flow-based network intrusion detection 
+Problem Generalization to simulated zero-day or unseen attack categories 
+Algorithms E-GraphSAGE; Deep Autoencoder; Isolation Forest 
+Team split Student 1: E-GraphSAGE; Student 2: Autoencoder; both: Isolation Forest and shared pipeline 
+Primary data NF-UNSW-NB15-v3 
+Validation data NF-CSE-CIC-IDS2018-v3 preferred; CICIDS2017 alternative 
+Representation Hosts as graph nodes and flows as edges; the same cleaned flow attributes form tabular rows 
+Protocol Rotating leave-one-attack-class-out with zero exposure to the held-out class during development 
+Primary metrics PR-AUC, unseen-attack recall, FPR, precision, recall and F1; ROC-AUC is supplementary 
+Efficiency metrics Training time, inference time, peak memory and serialized model size 
+Stack pandas, NumPy, scikit-learn, PyTorch, PyTorch Geometric, NetworkX, Zeek, Streamlit/FastAPI 
+Delivery order Literature -> data/protocol -> experiments -> paper -> integrated application -> presentation 
+Claim boundary A benchmark simulation of unseen attacks, not discovery of a real unknown vulnerability 
+ 
+MACHINE LEARNING & ALGORITHMS  |  RESEARCH DOSSIER 
+Research dossier  |  Page 20 of 21 
+Appendix A. Reproducibility Checklist 
+Dataset name/version, source URL, license/citation, download date and SHA-256 recorded. 
+Raw data immutable; cleaning log reports row counts before/after every rule. 
+Feature schema names, dtypes, transformations and leakage exclusions versioned. 
+Held-out class, group/time policy, seed and row-hash split manifests stored. 
+Scaler/encoder fitted on training only and serialized with a content hash. 
+Graph nodes, edges, windowing, aggregation and node-feature computation documented. 
+Model configuration, code commit, environment, hardware and seed recorded. 
+Threshold selection uses validation only; final test remains locked. 
+Row-level scores, predictions, metrics, curves, timings and memory logs retained. 
+At least one teammate reproduces each final result from manifests and configs. 
+Appendix B. Suggested Feature Groups 
+Group Examples Treatment 
+Endpoint structure Source/destination IP or host Graph nodes only; hash/pseudonymize if needed; 
+exclude from tabular features 
+Service context Ports, protocol, service, connection state One-hot or documented binning; unknown -safe 
+encoding 
+Volume Packets, bytes, payload bytes Validity check, log1p when skewed, train-only scaling 
+Timing Duration, inter-arrival summaries, timestamp Duration as feature; timestamps for split/windowing 
+unless temporal model is studied 
+Directionality Source-to-destination and reverse 
+counts/bytes Retain direction; align semantics across datasets 
+Labels / IDs Binary label, attack category, flow ID, event 
+name Targets/provenance only; never model inputs 
+ 
+MACHINE LEARNING & ALGORITHMS  |  RESEARCH DOSSIER 
+Research dossier  |  Page 21 of 21 
+References 
+[1] Hamilton, W. L., Ying, R., and Leskovec, J. (2017). Inductive Representation Learning on Large Graphs. NeurIPS 30. Source 
+[2] Lo, W. W., Layeghy, S., Sarhan, M., Gallagher, M., and Portmann, M. (2022). E -GraphSAGE: A Graph Neural Network based 
+Intrusion Detection System for IoT. IEEE/IFIP NOMS. Source 
+[3] Liu, F. T., Ting, K. M., and Zhou, Z. -H. (2008). Isolation Forest. Eighth IEEE International Conference on Data Mining, 413 -422. 
+DOI: 10.1109/ICDM.2008.17. Source 
+[4] Caville, E., Lo, W. W., Layeghy, S., and Portmann, M. (2022). Anomal -E: A Self -Supervised Network Intrusion Detection 
+System based on Graph Neural Networks. Knowledge-Based Systems, 258, 110030. Source 
+[5] Wu, L. et al. (2024). EG-ConMix: An Intrusion Detection Method based on Graph Contrastive Learning. Source 
+[6] Li, E., Shang, Z., Gungor, O., and Rosing, T. (2025). SAFE: Self -Supervised Anomaly Detection Framework for Intrusion 
+Detection. Source 
+[7] Guerra et al. (2025/2026). GraphIDS: Self -Supervised Learning of Graph Representations for Network Intrusion Detection. 
+OpenReview preprint. Source 
+[8] Wilkie, J. et al. (2026). A Novel Contrastive Loss for Zero-Day Network Intrusion Detection. Source 
+[9] Dai, J. et al. (2026). Timestamp -Aware Spatio -Temporal Graph Contrastive Learning for Network Intrusion Detection. 
+Source 
+[10] University of Queensland. ML-Based NIDS Datasets: NetFlow v3 dataset descriptions and downloads. Source 
+[11] UNSW Research. The UNSW-NB15 Dataset: official dataset description and downloads. Source 
+[12] Canadian Institute for Cybersecurity. CIC-IDS2017: official dataset description and downloads. Source 
+[13] PyTorch Geometric documentation. SAGEConv and neighbour sampling. Source 
+[14] scikit-learn documentation. sklearn.ensemble.IsolationForest. Source 
+[15] Zeek documentation. conn.log and core connection-log fields. Source 

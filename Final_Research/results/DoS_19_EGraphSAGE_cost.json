@@ -1,0 +1,10 @@
+{
+  "held_out": "DoS",
+  "seed": 19,
+  "model": "EGraphSAGE",
+  "fit_seconds": 6.256132699956652,
+  "all_scoring_seconds": 0.07805540005210787,
+  "graph_build_seconds_both_versions": 0.3635098999948241,
+  "selected_epoch": 28,
+  "parameters": 19265
+}

@@ -1,0 +1,10 @@
+{
+  "held_out": "Backdoor",
+  "seed": 7,
+  "model": "EGraphSAGE",
+  "fit_seconds": 7.064189299999271,
+  "all_scoring_seconds": 0.16520869999658316,
+  "graph_build_seconds_both_versions": 0.5586446999805048,
+  "selected_epoch": 3,
+  "parameters": 19265
+}

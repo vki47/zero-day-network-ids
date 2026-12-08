@@ -1,0 +1,10 @@
+{
+  "held_out": "Fuzzers",
+  "seed": 7,
+  "model": "EdgeMLP",
+  "fit_seconds": 2.677444899978582,
+  "all_scoring_seconds": 0.02379609999479726,
+  "graph_build_seconds_both_versions": 0.5036357000353746,
+  "selected_epoch": 3,
+  "parameters": 9665
+}

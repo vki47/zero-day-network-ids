@@ -1,0 +1,38 @@
+# Local environments, credentials and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Local archives and unrelated work
+/Archives/
+/case_study/
+/Presentations/Sources/
+*.zip
+
+# Downloaded datasets and prepared flow data belong in the verification bundle
+/Final_Research/data/raw/
+/Final_Research/data/external/
+/Final_Research/data/*.csv.gz
+
+# Large checkpoints and per-flow predictions belong in the verification bundle
+/Final_Research/models/
+/Final_Research/results/scores/
+/Final_Research/results/revision_20261208/*.joblib
+/Final_Research/results/revision_20261208/*.csv.gz
+
+# Generated document previews and compiler intermediates
+/Final_Research/qa/**/*.png
+*.aux
+*.out
+*.xdv
+*.log
+
+# Historical temporary download URLs are not needed to reproduce acquisition
+/Final_Research/references/dataset_metadata.json

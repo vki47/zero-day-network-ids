@@ -1,0 +1,3759 @@
+<!DOCTYPE html>
+<!-- paulirish.com/2008/conditional-stylesheets-vs-css-hacks-answer-neither/ -->
+<!--[if IE 8]> <html class="no-js lt-ie9" lang="en"> <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js" lang="en"> <!--<![endif]-->
+
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+	<link rel="stylesheet" href="//eait.uqstatic.net/xweb/2014/css/normalize.css" type="text/css" />
+	<link rel="stylesheet" href="//eait.uqstatic.net/xweb/2014/css/uq.css" type="text/css" />
+
+	<script type="text/javascript" src="//eait.uqstatic.net/xweb/2014/js/uq.modernizr.js"></script>
+	
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="generator" content="Drupal 7 (http://drupal.org)" />
+    <link rel="canonical" href="https://www.itee.uq.edu.au/research/cyber-security/research-areas" />
+    <link rel="shortlink" href="https://www.itee.uq.edu.au/node/8360" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="ML-Based NIDS Datasets" />
+    <meta property="og:site_name" content="School of Information Technology and Electrical Engineering" />
+    <meta property="og:url" content="https://www.itee.uq.edu.au/research/cyber-security/research-areas" />
+    <meta property="twitter:card" content="summary" />
+    <meta property="twitter:title" content="School of Information Technology and Electrical Engineering" />
+    <meta property="twitter:url" content="https://www.itee.uq.edu.au/research/cyber-security/research-areas" />
+    <link rel="shortcut icon" href="https://eait.uqstatic.net/drupalcms/themes/fuq/favicon.ico" type="image/vnd.microsoft.icon" />
+    <meta name="theme-color" content="#49075E" />
+    <title>
+      ML-Based NIDS Datasets
+    </title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta content="IE=edge" http-equiv="X-UA-Compatible" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <link type="text/css" href="https://eait.uqstatic.net/xweb/2014/css/normalize.css" rel="stylesheet" />
+    <link type="text/css" href="https://eait.uqstatic.net/xweb/2014/css/uq.css" rel="stylesheet" />
+    <script src="https://eait.uqstatic.net/xweb/2014/js/uq.modernizr.js" type="text/javascript"></script>
+    <style>
+/* <![CDATA[ */
+
+    /*  */
+    body { font-family: Arial, Helvetica, sans-serif; font-size: 20px; }
+    #myBtn { display: none; position: fixed; bottom: 20px; right: 30px; z-index: 99; font-size: 18px; border: none; outline: none; background-color: purple; color: white; cursor: pointer; padding: 15px; border-radius: 4px; }
+    #myBtn:hover { background-color: #555; }
+    /*  */
+    
+/* ]] */
+</style>
+    <style type="text/css" media="all">
+/* <![CDATA[ */
+
+    /*  */
+    @import url("https://eait.uqstatic.net/drupalcms/modules/system/system.base.css?q9iy5a");
+    @import url("https://eait.uqstatic.net/drupalcms/sites/all/modules/date/date_api/date.css?q9iy5a");
+    @import url("https://eait.uqstatic.net/drupalcms/sites/all/modules/date/date_popup/themes/datepicker.1.7.css?q9iy5a");
+    @import url("https://eait.uqstatic.net/drupalcms/sites/all/modules/flexslider/assets/css/flexslider_img.css?q9iy5a");
+    @import url("https://eait.uqstatic.net/drupalcms/modules/search/search.css?q9iy5a");
+    @import url("https://eait.uqstatic.net/drupalcms/sites/all/modules/uq_field_collection_block_grid/uq_field_collection_block_grid.css?q9iy5a");
+    @import url("https://eait.uqstatic.net/drupalcms/modules/user/user.css?q9iy5a");
+    @import url("https://eait.uqstatic.net/drupalcms/sites/all/modules/panels/css/panels.css?q9iy5a");
+    @import url("https://eait.uqstatic.net/drupalcms/themes/fuq/css/uq.css?q9iy5a");
+    /*  */
+    
+/* ]] */
+</style>
+    <style type="text/css">
+/* <![CDATA[ */
+
+    /*  */
+    .no-inset-bottom { padding-bottom: 0 !important; }
+    .uq-content { min-height: 0; }
+    .block-title { /* display: none; */ }
+    .view-banner p.suffix { text-align: right; margin-right: 0.2em; margin-bottom: 0; padding-bottom: 0; }
+    .img-text-block .body, .img-text-block .link { padding: 1em; background-color: #fff; color: #000; }
+    .img-text-block .body h3 a, .img-text-block .body h4 a, .img-text-block .body h5 a, .img-text-block .body h6 a { color: #000; }
+    .img-text-block .body p { margin-bottom: 0; }
+    .img-text-block p.link a { color: #2662E3; }
+    .img-text-block p.link a:hover, .img-text-block p.link a:focus { text-decoration: underline; color: #1a52ca !important; }
+    .img-text-block h5 a:hover, .img-text-block h5 a:focus { text-decoration: underline; }
+    .img-text-block p.link { border-top: 1px solid #f0f0f0; }
+    .img-text-block img { width: 100%; }
+    a:hover, a:focus, .reversed a:hover, .reversed a:focus { text-decoration: underline; }
+    a.button:hover, .button:hover, .reversed a.button:hover, .reversed a.button:focus, .reversed button .a:focus, .reversed button a:hover { text-decoration: none; }
+    .reversed a { color: #87CEFA; }
+    .reversed a:hover, .reversed a:focus { color: #79b9e1; }
+    button a, button a:hover, button a:focus, button a:active, button a:visited { color: #fff; text-decoration: none; }
+    button, a.button { padding: 1em 2em; border-radius: 0; font-weight: 500; }
+    .button.we { background: #cd0f45; }
+    .button.we:hover, .button.we:focus { background: #b20032; }
+    .research-theme a.button.alt.primary { border-color: #3A7DDA; background: none; color: #3A7DDA; }
+    .research-theme a:hover.button.alt.primary { background: #3A7DDA; color: #fff; }
+    .uq-theme a.button.alt.primary { border-color: #49075E; background: none; color: #49075E; }
+    .uq-theme a:hover.button.alt.primary { background: #49075E; color: #fff; }
+    a.button.alt.success { border-color: #5cb85c; background: none; color: #5cb85c; }
+    a:hover.button.alt.success { background: #5cb85c; color: #fff; }
+    a.button.alt.danger { border-color: #d9534f; background: none; color: #d9534f; }
+    a:hover.button.alt.danger { background: #d9534f; color: #fff; }
+    .colour-block span.title { font-weight: 500; font-size: 1.2em; padding-right: 1em; display: inline-block; }
+    .colour-block .content { display: block; margin-top: 0.5em; color: black; -webkit-margin-before: 1em; -webkit-margin-after: 1em; -webkit-margin-start: 0px; -webkit-margin-end: 0px; }
+    .colour-block p { color: black; }
+    .colour-block li:hover span, .colour-block li:hover p { color: white; }
+    .colour-block li { position: relative; }
+    .colour-block li a { border-bottom: 1px solid #cccccc; display: block; position: relative; padding-right: 1em; margin-bottom: 0; padding: 15px; padding: 1rem; }
+    .reversed .colour-block li a { color: white; }
+    .colour-block li:hover a { background-color: #477ae7 !important; text-decoration: none; }
+    img.colour-block-chevron { height: 1em; height: 20px; display: none; position: absolute; top: 1.25em; right: 1.25em; }
+    .colour-block li:hover img.colour-block-chevron { display: block; }
+    .region-suffix .row:first-of-type { margin-right: 0; margin-left: 0; }
+    .other-news li { margin-bottom: 0 !important; }
+    .inset-bottom { padding-bottom: 1em; }
+    .inset-right { padding-right: 1em !important; }
+    .inset-left { padding-left: 1em !important; }
+    .shadowed { box-shadow: 0px 1px 4px 0px rgba(0,0,0,0.2); webkit-box-shadow: 0px 1px 4px 0px rgba(0,0,0,0.2); }
+    .breadcrumb { padding-bottom: 1em; font-size: 1em !important; }
+    .breadcrumb a:first:before { color: #666666; content: url('https://eait.uqstatic.net/lib/iconic/open-iconic-1.1.1/svg/home.svg'); width: 50px; height: 50px; display: block; }
+    .eyebrow { color: gray; font-size: 1.2em; }
+    p.cta a:after, a.cta:after { content: " \203A"; font-weight: 400; position: relative; line-height: 1; }
+    .cta.lead:after { top: 2px; }
+    a.cta.blank:after { content: " ↗"; color: #2662E3; font-size: 1em; position: relative; top: 0; }
+    .cta { font-weight: 400; }
+    .circular, div.circular img { border-radius: 50%; }
+    .banner, .shadowed { text-shadow: 0 1px 1px rgba(0,0,0,0.2); }
+    .uq-core-image.portrait-article-image, .uq-core-image.landscape-article-image, .article-image { padding-left: 1em; padding-bottom: 1em; float: right; max-width: 400px; }
+    .uq-core-image.portrait-article-image img, .uq-core-image.landscape-article-image img, .article-image img { width: 100%; }
+    .grayscale img { -webkit-filter: grayscale(1); -ms-filter: grayscale(1); -moz-filter: grayscale(1); -o-filter: grayscale(1); filter: grayscale(1); }
+    .grayscale img:hover { -webkit-filter: grayscale(1); -ms-filter: grayscale(1); -moz-filter: grayscale(1); -o-filter: grayscale(1); filter: grayscale(1); }
+    ul.quicktabs-tabs { padding: 0; margin: 0; margin-bottom: 1.5em; border-bottom: 1px solid #e3dbe8; overflow-x: auto; overflow-y: hidden; text-align: center; }
+    ul.quicktabs-tabs li { display: inline-block; text-align: left; padding: 0; }
+    ul.quicktabs-tabs li a { font-size: 1.1rem; display: block; padding: 1rem; padding: 15px; font-weight: 400; color: #926a9e; border: 1px solid transparent; border-bottom-width: 5px; }
+    ul.quicktabs-tabs li a:hover, ul.quicktabs-tabs li a:active, ul.quicktabs-tabs li a:focus { text-decoration: none; color: #49075e; }
+    ul.quicktabs-tabs li.active a { color: #49075e; border-bottom-color: #49075e; }
+    .quicktabs-wrapper .quicktabs_main { max-width: 1140px; max-width: 76rem; width: 100%; min-width: 0; margin: 0 auto; padding: 0 15px; padding: 0 1rem; }
+    .card-overlay-content { height: 24em; vertical-align: middle; display: table-cell; color: white !important; }
+    .card-overlay { display: table; width: 100%; }
+    a.card-overlay-link:hover { text-decoration: none !important; }
+    a.card-overlay-link:hover h4 { text-decoration: underline; }
+    .card-overlay .eyebrow { margin-bottom: 0.1em; color: white; }
+    .card-overlay .wrapper { position: relative; width: 100%; height: 100%; overflow: hidden; height: 24em; }
+    .card-overlay .wrapper.small { height: 15em; }
+    .card-overlay .wrapper a { position: absolute; top: 0; left: 0; width: 100%; height: 100%; opacity: 0; z-index: 1000; }
+    .card-overlay .wrapper .background { position: absolute; width: 100%; height: 100%; z-index: 1; transition: all 150ms ease-out; }
+    .card-overlay .wrapper .background > * { display: none; }
+    .card-overlay .wrapper .overlay { z-index: 200; position: absolute; height: 100%; width: 100%; display: table; }
+    .card-overlay .wrapper .overlay .content-wrapper { vertical-align: middle; display: table-cell; color: white !important; }
+    .card-overlay .wrapper a:hover + div.background { -ms-transform: scale(1.2); -moz-transform: scale(1.2); -webkit-transform: scale(1.2); -o-transform: scale(1.2); transform: scale(1.2); }
+    .card-overlay .wrapper a:hover ~ .overlay h4 { text-decoration: underline !important; }
+    .card-overlay .wrapper a:hover ~ .overlay { background-color: rgba(0,0,0,0.5); transition: all 150ms ease-out; }
+    @media only screen and (max-width: 767px) { .card-overlay-content { height: 8em; } }
+    @media only screen and (max-width: 767px) { .portrait-article-image, .landscape-article-image, .article-image { width: 100%; padding-bottom: 1em; } .portrait-article-image img, .landscape-article-image img, .article-image img { width: 100%; } .featured.full { padding: 3em 0; } }
+    .bordered-left { border-left: 1px solid #EDEDED; }
+    .bordered-right { border-right: 1px solid #EDEDED; }
+    .bordered-bottom { border-bottom: 1px solid #EDEDED; }
+    .tags span { background: #f5f5f5; padding: 1px 5px; border-radius: 3px; display: inline-block; color: #000; font-size: 14px; font-size: 0.875rem; margin-bottom: 4px; margin-left: 4px; }
+    .uppercase { text-transform: uppercase; }
+    .social-media li { padding: 0 !important; }
+    .facebook { background-color: #3B5998; }
+    .facebook:hover { background-color: #344f87; }
+    .twitter { background-color: #1da1f2; }
+    .twitter:hover { background-color: #2b96e8; }
+    .linkedin { background-color: #1a85bb; }
+    .linkedin:hover { background-color: #287bbc; }
+    .social-media a { display: block; }
+    .social-media { margin: 2em 0; }
+    .social-media svg, .social-media g path, .social-media g polygon, .social-media path { fill: white; }
+    .social-media a:hover g path, .social-media a:hover g polygon { fill: #ebebeb; }
+    .ingenuity-wrapper { position: relative; width: 100%; height: 100%; overflow: hidden; height: 24em; }
+    .ingenuity-wrapper a { position: absolute; top: 0; left: 0; width: 100%; height: 100%; opacity: 0; z-index: 1000; }
+    .ingenuity-wrapper a:hover + div.background { -ms-transform: scale(1.2); -moz-transform: scale(1.2); -webkit-transform: scale(1.2); -o-transform: scale(1.2); transform: scale(1.2); }
+    .ingenuity-wrapper a:hover ~ div.overlay h4 { text-decoration: underline; }
+    .ingenuity-wrapper a:hover ~ div.overlay { background-color: rgba(0,0,0,0.5); transition: all 150ms ease-out; }
+    div.ingenuity-wrapper div.background { position: absolute; width: 100%; height: 100%; z-index: 1; transition: all 150ms ease-out; }
+    div.ingenuity-wrapper div.overlay { z-index: 200; position: absolute; height: 100%; width: 100%; }
+    .reversed .overlay.light { background-color: rgba(0,0,0,0.3); }
+    @media only screen and (max-width: 767px) { .ingenuity-wrapper { height: 8em; } }
+    /*  */
+    
+/* ]] */
+</style>
+    <style type="text/css">
+/* <![CDATA[ */
+
+    /*  */
+    .overlay-collection .card-wrapper { position: relative; width: 100%; height: 100%; overflow: hidden; height: 24em; }
+    .overlay-collection .small-cards .card-wrapper { height: 15em; }
+    .overlay-collection .compact-cards .card-wrapper { height: 12em; }
+    .overlay-collection .card-wrapper a { position: absolute; top: 0; left: 0; width: 100%; height: 100%; opacity: 0; z-index: 1000; }
+    .overlay-collection .card-wrapper .background { position: absolute; width: 100%; height: 100%; z-index: 1; transition: all 150ms ease-out; }
+    .overlay-collection .card-wrapper .background > * { display: none; }
+    .overlay-collection .card-wrapper .overlay { z-index: 200; position: absolute; height: 100%; width: 101%; display: table; }
+    .overlay-collection .card-wrapper .overlay .content-wrapper { vertical-align: middle; display: table-cell; color: white !important; }
+    .overlay-collection .card-wrapper .overlay .content-wrapper .eyebrow { margin-bottom: 0.1em; color: white; }
+    .overlay-collection .card-wrapper a:hover + div.background { -ms-transform: scale(1.2); -moz-transform: scale(1.2); -webkit-transform: scale(1.2); -o-transform: scale(1.2); transform: scale(1.2); }
+    .overlay-collection .card-wrapper a:hover ~ .overlay h4 { text-decoration: underline !important; }
+    .overlay-collection .card-wrapper a:hover ~ .overlay { background-color: rgba(0,0,0,0.5); transition: all 150ms ease-out; }
+    @media only screen and (max-width: 767px) { .overlay-collection .card-wrapper, .overlay-collection .small-cards .card-wrapper { height: 8em; } }
+    .grid-fields-collection .card-wrapper .body, .grid-fields-collection p.link { padding: 1em; background-color: white; color: #000; }
+    .grid-fields-collection .small-cards p.link { display: none; }
+    .grid-fields-collection .card-wrapper .body h3 a, .grid-fields-collection .card-wrapper .body h4 a, .grid-fields-collection .card-wrapper .body h5 a, .grid-fields-collection .card-wrapper .body h6 a { color: #000; }
+    .grid-fields-collection .card-wrapper .body p:last-of-type { margin-bottom: 0; }
+    .grid-fields-collection .card-wrapper p.link { border-top: 1px solid #f0f0f0; }
+    .grid-fields-collection .card-wrapper img { width: 100%; }
+    /*  */
+    
+/* ]] */
+</style>
+    <meta class="foundation-mq-small" />
+    <meta class="foundation-mq-medium" />
+    <meta class="foundation-mq-large" />
+    <meta class="foundation-mq-xlarge" />
+    <meta class="foundation-mq-xxlarge" />
+    <meta class="foundation-mq-topbar" />
+    
+
+    <style>
+/* <![CDATA[ */
+
+    
+    .high-tabs { overflow: hidden; border-bottom: 1px solid #ccc; }
+    .high-tab-button { background-color: #f1f1f1; float: left; border: none; outline: none; cursor: pointer; padding: 14px 16px; transition: 0.3s; color: black; }
+    .high-tab-button:hover { background-color: #ddd; }
+    .high-tab-button.active { background-color: #ccc; }
+    .high-tab-content { display: none; padding: 20px; border: 1px solid #ccc; border-top: none; }
+    .low-tabs { overflow: hidden; border-bottom: 1px solid #ddd; margin-top: 20px; }
+    .low-tab-button { background-color: #f9f9f9; float: left; border: none; outline: none; cursor: pointer; padding: 10px 12px; transition: 0.3s; color: black; }
+    .low-tab-button:hover { background-color: #eee; }
+    .low-tab-button.active { background-color: #ddd; }
+    .low-tab-content { display: none; padding: 15px; border: 1px solid #ddd; border-top: none; }
+    .dataset-list { margin-left: 20px; }
+    .tg-wrap table { border-collapse: collapse; border-spacing: 0; width: 100%; }
+    .tg-wrap td, .tg-wrap th { border: 1px solid black; padding: 10px 5px; word-break: normal; }
+    .tg-wrap th { font-weight: bold; text-align: center; }
+    .tg-wrap td { text-align: left; vertical-align: top; }
+    .block-content strong { font-weight: 700 !important; } /* Add this line */
+    
+    
+/* ]] */
+</style>
+    <style>
+/* <![CDATA[ */
+
+    
+    .bibtex-box {
+        background-color: #f0f0f0; /* Light grey background */
+        padding: 10px 10px 10px 0; /* Top, right, bottom, left: remove left padding */
+        margin-top: 10px;          /* Space above the box */
+        margin-bottom: 20px;       /* Space below the box */
+        margin-left: 0;            /* Ensure no left margin */
+        font-family: monospace;    /* Monospace font for code-like appearance */
+        font-size: 12px;           /* Smaller font size for readability */
+        white-space: pre-wrap;     /* Preserve line breaks and wrap text */
+        line-height: 0.8;          /* Adjust line spacing */
+        text-align: left;          /* Force left justification */
+    }
+    
+    
+/* ]] */
+</style>
+  
+</head>
+
+<body>
+	<div id="uq-header">
+		<div class="row equalize">
+			<div class="large-9 columns equalize">
+				<div id="uq-header-logo">
+					<a href="http://www.uq.edu.au/" title="UQ Homepage" class="valign">The University of Queensland</a>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div id="uq-top-nav">
+		<nav>
+			<a href="#" id="uq-top-nav-pull">Menu <img src="//eait.uqstatic.net/xweb/2014/images/nav-icon.png" height="20" width="20" /></a>
+			<ul>
+			
+			</ul>
+		</nav>
+	</div>
+	<div id="uq-content">
+		<div id="content-primary" class="row">
+			<div class="small-12 columns">
+				<ul class="crumbs">
+					
+						<li ><a href="/">Home</a></li>
+					
+						<li ><a href="/marius/">Marius</a></li>
+					
+						<li class="last"><a href="/marius/NIDS_datasets/">NIDS Datasets</a></li>
+					
+				</ul>
+				<div class="row">
+					
+					<div class="small-12 columns">
+					
+
+    <div class="region region-prefix">
+      <div class="shaded">
+        <div class="featured">
+          <div class="container">
+            <div id="block-block-54" class="block block-block">
+              <div class="block-content">
+                <h2 class="element-invisible">
+                  You are here
+                </h2>
+                <h2>
+                  Machine Learning-Based NIDS Datasets
+                </h2>
+                <p>
+                  The datasets on this page are designed for
+                  machine learning-based Network Intrusion
+                  Detection Systems (NIDS) and are organised into
+                  the following high-level collections:
+                </p>
+                <ul>
+                  <li>
+                    <strong>NetFlow V3 Datasets</strong>: This
+                    collection consists of four datasets in NetFlow
+                    format. This is the only version incorporating
+                    <strong>temporal features</strong>. These
+                    datasets build on the 43 features of V2 by
+                    adding <strong>10 temporal NetFlow
+                    features</strong>, totaling 53 features. They
+                    are provided in CSV format.
+                  </li>
+                  <li>
+                    <strong>NetFlow V2 Datasets</strong>:
+                    Comprising five datasets in NetFlow format,
+                    this collection extends the V1 datasets with 43
+                    enhanced NetFlow features. They are available
+                    in CSV format.
+                  </li>
+                  <li>
+                    <strong>NetFlow V1 Datasets</strong>: This
+                    collection includes five datasets converted
+                    from four diverse formats into NetFlow format,
+                    featuring 12 basic NetFlow features. They are
+                    provided in CSV format.
+                  </li>
+                  <li>
+                    <strong>CICFlowMeter Datasets</strong>:
+                    Consisting of five datasets, this collection is
+                    generated using the CICFlowMeter tool by
+                    converting three datasets from various formats
+                    into CICFlowMeter format, with 80 features.
+                    They are available in CSV format.
+                  </li>
+                </ul>
+                <p>
+                  For full details and the recommended citation for
+                  these datasets, please refer to the corresponding
+                  links in the tabs below.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="uq-content">
+      <div class="container">
+        <div class="row">
+          <div class="nine columns">
+            <div class="region region-content">
+              <div id="block-system-main" class="block block-system">
+                <div class="block-content">
+                  
+                  <div class="high-tabs">
+                    <button class="high-tab-button active" onclick="openHighTab(&#x27;v3&#x27;)">NetFlow V3
+                    Datasets</button> <button class="high-tab-button" onclick="openHighTab(&#x27;v2&#x27;)">NetFlow V2
+                    Datasets</button> <button class="high-tab-button" onclick="openHighTab(&#x27;v1&#x27;)">NetFlow V1
+                    Datasets</button> <button class="high-tab-button" onclick="openHighTab(&#x27;cic&#x27;)">CICFlowMeter
+                    Datasets</button>
+                  </div>
+                  
+                  <div id="v3" class="high-tab-content" style="display: block;">
+                    <h2>
+                      NetFlow v3 Datasets
+                    </h2>
+                    <p>
+                      Version 3 of the NetFlow datasets is made up
+                      of 53 extended NetFlow features. The details
+                      of the datasets are published in:
+                    </p>
+                    <p>
+                      Majed Luay, Siamak Layeghy, Seyedehfaezeh
+                      Hosseininoorbin, Mohanad Sarhan, Nour
+                      Moustafa, Marius Portmann, <a href="https://arxiv.org/abs/2503.04404" target="_blank"><i>&#x27;&#x27;Temporal Analysis of NetFlow
+                      Datasets for Network Intrusion Detection
+                      Systems&#x27;&#x27;.</i></a> Please use the following
+                      citation to reference these datasets:
+                    </p>
+                    <div class="bibtex-box">
+                      @misc{luay2025NetFlowDatasetsV3,<br />
+                      title = {Temporal Analysis of NetFlow
+                      Datasets for Network Intrusion Detection
+                      Systems},<br />
+                      author = {Majed Luay and Siamak Layeghy and
+                      Seyedehfaezeh Hosseininoorbin and Mohanad
+                      Sarhan and Nour Moustafa and Marius
+                      Portmann},<br />
+                      year = {2025},<br />
+                      eprint = {2503.04404},<br />
+                      archivePrefix= {arXiv},\<br />
+                      primaryClass = {cs.LG},<br />
+                      url =
+                      {https://arxiv.org/abs/2503.04404}<br />
+                      }
+                    </div>
+                    <div class="low-tabs" id="v3-low-tabs">
+                      <button class="low-tab-button active" onclick="openLowTab(&#x27;v3&#x27;, &#x27;nf-unsw-nb15-v3&#x27;)">
+                      NF-UNSW-NB15-v3</button> <button class="low-tab-button" onclick="openLowTab(&#x27;v3&#x27;, &#x27;nf-ton-iot-v3&#x27;)">NF-ToN-IoT-v3</button>
+                      <button class="low-tab-button" onclick="openLowTab(&#x27;v3&#x27;, &#x27;nf-bot-iot-v3&#x27;)">NF-BoT-IoT-v3</button>
+                      <button class="low-tab-button" onclick="openLowTab(&#x27;v3&#x27;, &#x27;nf-cse-cic-ids2018-v3&#x27;)">NF-CSE-CIC-IDS2018-v3</button>
+                      
+                    </div>
+                    <div id="v3-nf-unsw-nb15-v3" class="low-tab-content" style="display: block;">
+                      <h3>
+                        NF-UNSW-NB15-v3
+                      </h3>
+                      <p>
+                        Please <a href="https://rdm.uq.edu.au/files/abd2f5d8-e268-4ff0-84fb-f2f7b3ca3e8f" target="_blank">click here</a> to download
+                        the dataset.
+                      </p>
+                      <p>
+                        The <strong>NF-UNSW-NB15-v3</strong>
+                        dataset is a NetFlow-based version of the
+                        well-known UNSW-NB15 dataset, enhanced with
+                        additional NetFlow features and labelled
+                        according to its respective attack
+                        categories. It consists of a total of
+                        2,365,424 data flows, where 127,639 (5.4%)
+                        are attack samples and 2,237,731 (94.6%)
+                        are benign. The attack flows are
+                        categorised into nine classes, each
+                        representing a distinct cyber threat. The
+                        table below provides a detailed
+                        distribution of the dataset:
+                      </p>
+                      <div class="tg-wrap">
+                        <table>
+                          <thead>
+                            <tr>
+                              <th>
+                                Class
+                              </th>
+                              <th>
+                                Count
+                              </th>
+                              <th>
+                                Description
+                              </th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td>
+                                Benign
+                              </td>
+                              <td>
+                                2,237,731
+                              </td>
+                              <td>
+                                Normal unmalicious flows
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Fuzzers
+                              </td>
+                              <td>
+                                33,816
+                              </td>
+                              <td>
+                                An attack in which the attacker
+                                sends large amounts of random data
+                                which cause a system to crash and
+                                also aim to discover security
+                                vulnerabilities in a system.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Analysis
+                              </td>
+                              <td>
+                                2,381
+                              </td>
+                              <td>
+                                A group that presents a variety of
+                                threats that target web
+                                applications through ports, emails
+                                and scripts.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Backdoor
+                              </td>
+                              <td>
+                                1,226
+                              </td>
+                              <td>
+                                A technique that aims to bypass
+                                security mechanisms by replying to
+                                specific constructed client
+                                applications.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                DoS
+                              </td>
+                              <td>
+                                5,980
+                              </td>
+                              <td>
+                                Denial of Service is an attempt to
+                                overload a computer system&#x27;s
+                                resources with the aim of
+                                preventing access to or
+                                availability of its data.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Exploits
+                              </td>
+                              <td>
+                                42,748
+                              </td>
+                              <td>
+                                Are sequences of commands
+                                controlling the behaviour of a host
+                                through a known vulnerability
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Generic
+                              </td>
+                              <td>
+                                19,651
+                              </td>
+                              <td>
+                                A method that targets cryptography
+                                and causes a collision with each
+                                block-cipher.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Reconnaissance
+                              </td>
+                              <td>
+                                17,074
+                              </td>
+                              <td>
+                                A technique for gathering
+                                information about a network host
+                                and is also known as a probe.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Shellcode
+                              </td>
+                              <td>
+                                4,659
+                              </td>
+                              <td>
+                                A malware that penetrates a code to
+                                control a victim&#x27;s host.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Worms
+                              </td>
+                              <td>
+                                158
+                              </td>
+                              <td>
+                                Attacks that replicate themselves
+                                and spread to other computers.
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </div>
+                    <div id="v3-nf-ton-iot-v3" class="low-tab-content">
+                      <h3>
+                        NF-ToN-IoT-v3
+                      </h3>
+                      <p>
+                        Please <a href="https://rdm.uq.edu.au/files/343e2e8c-6e6e-4a0c-813d-a46acea1b7f4" target="_blank">click here</a> to download
+                        the dataset.
+                      </p>
+                      <p>
+                        The <strong>NF-ToN-IoT-v3</strong> dataset
+                        is a NetFlow-based version of the
+                        well-known ToN-IoT dataset, enhanced with
+                        additional NetFlow features and labelled
+                        according to its respective attack
+                        categories. The total number of data flows
+                        is 27,520,260 out of which 10,728,046
+                        (38.98%) are attack samples and 16,792,214
+                        (61.02%) are benign ones. The table below
+                        lists and defines the distribution of the
+                        NF-ToN-IoT-v3 classes.
+                      </p>
+                      <div class="tg-wrap">
+                        <table>
+                          <thead>
+                            <tr>
+                              <th>
+                                Class
+                              </th>
+                              <th>
+                                Count
+                              </th>
+                              <th>
+                                Description
+                              </th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td>
+                                Benign
+                              </td>
+                              <td>
+                                16,792,214
+                              </td>
+                              <td>
+                                Normal unmalicious flows
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Backdoor
+                              </td>
+                              <td>
+                                203,384
+                              </td>
+                              <td>
+                                A technique that aims to attack
+                                remote-access computers by replying
+                                to specific constructed client
+                                applications.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                DoS
+                              </td>
+                              <td>
+                                203,456
+                              </td>
+                              <td>
+                                An attempt to overload a computer
+                                system&#x27;s resources with the aim of
+                                preventing access to or
+                                availability of its data.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                DDoS
+                              </td>
+                              <td>
+                                4,141,256
+                              </td>
+                              <td>
+                                An attempt similar to DoS but has
+                                multiple different distributed
+                                sources.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Injection
+                              </td>
+                              <td>
+                                381,777
+                              </td>
+                              <td>
+                                A variety of attacks that supply
+                                untrusted inputs that aim to alter
+                                the course of execution, with SQL
+                                and Code injections two of the main
+                                ones.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                MITM
+                              </td>
+                              <td>
+                                6,013
+                              </td>
+                              <td>
+                                Man In The Middle is a method that
+                                places an attacker between a victim
+                                and host with which the victim is
+                                trying to communicate, with the aim
+                                of intercepting traffic and
+                                communications.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Password
+                              </td>
+                              <td>
+                                1,594,777
+                              </td>
+                              <td>
+                                Covers a variety of attacks aimed
+                                at retrieving passwords by either
+                                brute force or sniffing.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Ransomware
+                              </td>
+                              <td>
+                                3,971
+                              </td>
+                              <td>
+                                An attack that encrypts the files
+                                stored on a host and asks for
+                                compensation in exchange for the
+                                decryption technique/key.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Scanning
+                              </td>
+                              <td>
+                                1,358,977
+                              </td>
+                              <td>
+                                A group that consists of a variety
+                                of techniques that aim to discover
+                                information about networks and
+                                hosts, and is also known as
+                                probing.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                XSS
+                              </td>
+                              <td>
+                                2,834,435
+                              </td>
+                              <td>
+                                Cross-site Scripting is a type of
+                                injection in which an attacker uses
+                                web applications to send malicious
+                                scripts to end-users.
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </div>
+                    <div id="v3-nf-bot-iot-v3" class="low-tab-content">
+                      <h3>
+                        NF-BoT-IoT-v3
+                      </h3>
+                      <p>
+                        Please <a href="https://rdm.uq.edu.au/files/db0187cc-1f78-4215-8e34-303364498866" target="_blank">click here</a> to download
+                        the dataset.
+                      </p>
+                      <p>
+                        An IoT NetFlow-based dataset was generated
+                        by expanding the NF-BoT-IoT dataset. The
+                        features were extracted from the publicly
+                        available pcap files and the flows were
+                        labelled with their respective attack
+                        categories. The total number of data flows
+                        is 16,993,808 out of which 16,881,819
+                        (99.7%) are attack samples and 51,989
+                        (0.3%) are benign. There are four attack
+                        categories in the dataset, the table below
+                        represents the class distribution of all
+                        flows.
+                      </p>
+                      <div class="tg-wrap">
+                        <table>
+                          <thead>
+                            <tr>
+                              <th>
+                                Class
+                              </th>
+                              <th>
+                                Count
+                              </th>
+                              <th>
+                                Description
+                              </th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td>
+                                Benign
+                              </td>
+                              <td>
+                                51,989
+                              </td>
+                              <td>
+                                Normal unmalicious flows
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Reconnaissance
+                              </td>
+                              <td>
+                                1,695,132
+                              </td>
+                              <td>
+                                A technique for gathering
+                                information about a network host
+                                and is also known as a probe.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                DDoS
+                              </td>
+                              <td>
+                                7,150,882
+                              </td>
+                              <td>
+                                Distributed Denial of Service is an
+                                attempt similar to DoS but has
+                                multiple different distributed
+                                sources.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                DoS
+                              </td>
+                              <td>
+                                8,034,190
+                              </td>
+                              <td>
+                                An attempt to overload a computer
+                                system&#x27;s resources with the aim of
+                                preventing access to or
+                                availability of its data.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Theft
+                              </td>
+                              <td>
+                                1,651
+                              </td>
+                              <td>
+                                A group of attacks that aims to
+                                obtain sensitive data such as data
+                                theft and keylogging
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </div>
+                    <div id="v3-nf-cse-cic-ids2018-v3" class="low-tab-content">
+                      <h3>
+                        NF-CSE-CIC-IDS2018-v3
+                      </h3>
+                      <p>
+                        Please <a href="https://rdm.uq.edu.au/files/4ac221b1-6bd6-42b1-bdf7-03f4fc7efb22" target="_blank">click here</a> to download
+                        the dataset.
+                      </p>
+                      <p>
+                        The original pcap files of the
+                        CSE-CIC-IDS2018 dataset are utilised to
+                        generate a NetFlow-based dataset called
+                        NF-CSE-CIC-IDS2018. The total number of
+                        flows is 20,115,529 out of which 2,600,903
+                        (12.93%) are attack samples and 17,514,626
+                        (87.07%) are benign ones, the table below
+                        represents the dataset&#x27;s distribution.
+                      </p>
+                      <div class="tg-wrap">
+                        <table>
+                          <thead>
+                            <tr>
+                              <th>
+                                Class
+                              </th>
+                              <th>
+                                Count
+                              </th>
+                              <th>
+                                Description
+                              </th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td>
+                                Benign
+                              </td>
+                              <td>
+                                17,514,626
+                              </td>
+                              <td>
+                                Normal unmalicious flows
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                BruteForce
+                              </td>
+                              <td>
+                                575,194
+                              </td>
+                              <td>
+                                A technique that aims to obtain
+                                usernames and password credentials
+                                by accessing a list of predefined
+                                possibilities
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Bot
+                              </td>
+                              <td>
+                                207,703
+                              </td>
+                              <td>
+                                An attack that enables an attacker
+                                to remotely control several
+                                hijacked computers to perform
+                                malicious activities.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                DoS
+                              </td>
+                              <td>
+                                302,966
+                              </td>
+                              <td>
+                                An attempt to overload a computer
+                                system&#x27;s resources with the aim of
+                                preventing access to or
+                                availability of its data.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                DDoS
+                              </td>
+                              <td>
+                                1,324,350
+                              </td>
+                              <td>
+                                An attempt similar to DoS but has
+                                multiple different distributed
+                                sources.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Infiltration
+                              </td>
+                              <td>
+                                188,152
+                              </td>
+                              <td>
+                                An inside attack that sends a
+                                malicious file via an email to
+                                exploit an application and is
+                                followed by a backdoor that scans
+                                the network for other
+                                vulnerabilities
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Web Attacks
+                              </td>
+                              <td>
+                                2,538
+                              </td>
+                              <td>
+                                A group that includes SQL
+                                injections, command injections and
+                                unrestricted file uploads
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </div>
+                  </div>
+                  
+                  <div id="v2" class="high-tab-content">
+                    <h2>
+                      NetFlow V2 Datasets
+                    </h2>
+                    <p>
+                      Version 2 of the NetFlow datasets is made up
+                      of 43 extended NetFlow features. The details
+                      of the datasets are published in:
+                    </p>Mohanad Sarhan, Siamak Layeghy, and Marius
+                    Portmann, <i><a href="https://doi.org/10.1007/s11036-021-01843-0" target="_blank">Towards a Standard Feature Set
+                    for Network Intrusion Detection System
+                    Datasets</a></i>, Mobile Networks and
+                    Applications, 103, 108379, 2022.
+                    <p>
+                      Please use the following citation to
+                      reference these datasets:
+                    </p>
+                    <div class="bibtex-box">
+                      @article{sarhan2022towards,<br />
+                      title = {Towards a Standard Feature Set for
+                      Network Intrusion Detection System
+                      Datasets},<br />
+                      author = {Mohanad Sarhan and Siamak Layeghy
+                      and Marius Portmann}<br />
+                      year = {2022},<br />
+                      journal = {Mobile networks and
+                      applications},<br />
+                      pages = {1--14},<br />
+                      publisher = {Springer US},<br />
+                      url =
+                      {https://doi.org/10.1007/s11036-021-01843-0}<br />
+
+                      }
+                    </div>
+                    <div class="low-tabs" id="v2-low-tabs">
+                      <button class="low-tab-button active" onclick="openLowTab(&#x27;v2&#x27;, &#x27;nf-unsw-nb15-v2&#x27;)">
+                      NF-UNSW-NB15-v2</button> <button class="low-tab-button" onclick="openLowTab(&#x27;v2&#x27;, &#x27;nf-ton-iot-v2&#x27;)">NF-ToN-IoT-v2</button>
+                      <button class="low-tab-button" onclick="openLowTab(&#x27;v2&#x27;, &#x27;nf-bot-iot-v2&#x27;)">NF-BoT-IoT-v2</button>
+                      <button class="low-tab-button" onclick="openLowTab(&#x27;v2&#x27;, &#x27;nf-cse-cic-ids2018-v2&#x27;)">NF-CSE-CIC-IDS2018-v2</button>
+                      <button class="low-tab-button" onclick="openLowTab(&#x27;v2&#x27;, &#x27;nf-uq-nids-v2&#x27;)">NF-UQ-NIDS-v2</button>
+                    </div>
+                    <div id="v2-nf-unsw-nb15-v2" class="low-tab-content" style="display: block;">
+                      <h3>
+                        NF-UNSW-NB15-v2
+                      </h3>
+                      <p>
+                        Please <a href="https://rdm.uq.edu.au/files/8c6e2a00-ef9c-11ed-827d-e762de186848" target="_blank">click here</a> to download
+                        the dataset.
+                      </p>
+                      <p>
+                        The NetFlow-based format of the UNSW-NB15
+                        dataset, named NF-UNSW-NB15, has been
+                        expanded with additional NetFlow features
+                        and labelled with its respective attack
+                        categories. The total number of data flows
+                        is 2,390,275 out of which 95,053 (3.98%)
+                        are attack samples and 2,295,222 (96.02%)
+                        are benign. The attack samples are further
+                        classified into nine subcategories, the
+                        table below represents the NF-UNSW-NB15-v2
+                        dataset&#x27;s distribution of all flows.
+                      </p>
+                      <div class="tg-wrap">
+                        <table>
+                          <thead>
+                            <tr>
+                              <th>
+                                Class
+                              </th>
+                              <th>
+                                Count
+                              </th>
+                              <th>
+                                Description
+                              </th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td>
+                                Benign
+                              </td>
+                              <td>
+                                2295222
+                              </td>
+                              <td>
+                                Normal unmalicious flows
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Fuzzers
+                              </td>
+                              <td>
+                                22310
+                              </td>
+                              <td>
+                                An attack in which the attacker
+                                sends large amounts of random data
+                                which cause a system to crash and
+                                also aim to discover security
+                                vulnerabilities in a system.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Analysis
+                              </td>
+                              <td>
+                                2299
+                              </td>
+                              <td>
+                                A group that presents a variety of
+                                threats that target web
+                                applications through ports, emails
+                                and scripts.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Backdoor
+                              </td>
+                              <td>
+                                2169
+                              </td>
+                              <td>
+                                A technique that aims to bypass
+                                security mechanisms by replying to
+                                specific constructed client
+                                applications.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                DoS
+                              </td>
+                              <td>
+                                5794
+                              </td>
+                              <td>
+                                Denial of Service is an attempt to
+                                overload a computer system&#x27;s
+                                resources with the aim of
+                                preventing access to or
+                                availability of its data.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Exploits
+                              </td>
+                              <td>
+                                31551
+                              </td>
+                              <td>
+                                Are sequences of commands
+                                controlling the behaviour of a host
+                                through a known vulnerability
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Generic
+                              </td>
+                              <td>
+                                16560
+                              </td>
+                              <td>
+                                A method that targets cryptography
+                                and causes a collision with each
+                                block-cipher.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Reconnaissance
+                              </td>
+                              <td>
+                                12779
+                              </td>
+                              <td>
+                                A technique for gathering
+                                information about a network host
+                                and is also known as a probe.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Shellcode
+                              </td>
+                              <td>
+                                1427
+                              </td>
+                              <td>
+                                A malware that penetrates a code to
+                                control a victim&#x27;s host.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Worms
+                              </td>
+                              <td>
+                                164
+                              </td>
+                              <td>
+                                Attacks that replicate themselves
+                                and spread to other computers.
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </div>
+                    <div id="v2-nf-ton-iot-v2" class="low-tab-content">
+                      <h3>
+                        NF-ToN-IoT-v2
+                      </h3>
+                      <p>
+                        Please <a href="https://rdm.uq.edu.au/files/a4ad7080-ef9c-11ed-a964-b70596e96ad5" target="_blank">click here</a> to download
+                        the dataset.
+                      </p>
+                      <p>
+                        The publicly available pcaps of the ToN-IoT
+                        dataset are utilised to generate its
+                        NetFlow records, leading to a NetFlow-based
+                        IoT network dataset called NF-ToN-IoT. The
+                        total number of data flows is 16,940,496
+                        out of which 10,841,027 (63.99%) are attack
+                        samples and 6,099,469 (36.01%), the table
+                        below lists and defines the distribution of
+                        the NF-ToN-IoT-v2 dataset.
+                      </p>
+                      <div class="tg-wrap">
+                        <table>
+                          <thead>
+                            <tr>
+                              <th>
+                                Class
+                              </th>
+                              <th>
+                                Count
+                              </th>
+                              <th>
+                                Description
+                              </th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td>
+                                Benign
+                              </td>
+                              <td>
+                                6099469
+                              </td>
+                              <td>
+                                Normal unmalicious flows
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Backdoor
+                              </td>
+                              <td>
+                                16809
+                              </td>
+                              <td>
+                                A technique that aims to attack
+                                remote-access computers by replying
+                                to specific constructed client
+                                applications.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                DoS
+                              </td>
+                              <td>
+                                712609
+                              </td>
+                              <td>
+                                An attempt to overload a computer
+                                system&#x27;s resources with the aim of
+                                preventing access to or
+                                availability of its data.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                DDoS
+                              </td>
+                              <td>
+                                2026234
+                              </td>
+                              <td>
+                                An attempt similar to DoS but has
+                                multiple different distributed
+                                sources.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Injection
+                              </td>
+                              <td>
+                                684465
+                              </td>
+                              <td>
+                                A variety of attacks that supply
+                                untrusted inputs that aim to alter
+                                the course of execution, with SQL
+                                and Code injections two of the main
+                                ones.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                MITM
+                              </td>
+                              <td>
+                                7723
+                              </td>
+                              <td>
+                                Man In The Middle is a method that
+                                places an attacker between a victim
+                                and host with which the victim is
+                                trying to communicate, with the aim
+                                of intercepting traffic and
+                                communications.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Password
+                              </td>
+                              <td>
+                                1153323
+                              </td>
+                              <td>
+                                Covers a variety of attacks aimed
+                                at retrieving passwords by either
+                                brute force or sniffing.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Ransomware
+                              </td>
+                              <td>
+                                3425
+                              </td>
+                              <td>
+                                An attack that encrypts the files
+                                stored on a host and asks for
+                                compensation in exchange for the
+                                decryption technique/key.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Scanning
+                              </td>
+                              <td>
+                                3781419
+                              </td>
+                              <td>
+                                A group that consists of a variety
+                                of techniques that aim to discover
+                                information about networks and
+                                hosts, and is also known as
+                                probing.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                XSS
+                              </td>
+                              <td>
+                                2455020
+                              </td>
+                              <td>
+                                Cross-site Scripting is a type of
+                                injection in which an attacker uses
+                                web applications to send malicious
+                                scripts to end-users.
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </div>
+                    <div id="v2-nf-bot-iot-v2" class="low-tab-content">
+                      <h3>
+                        NF-BoT-IoT-v2
+                      </h3>
+                      <p>
+                        Please <a href="https://rdm.uq.edu.au/files/b97fa3c0-ef9c-11ed-8007-832d3bc76ba8" target="_blank">click here</a> to download
+                        the dataset.
+                      </p>
+                      <p>
+                        An IoT NetFlow-based dataset was generated
+                        by expanding the NF-BoT-IoT dataset. The
+                        features were extracted from the publicly
+                        available pcap files and the flows were
+                        labelled with their respective attack
+                        categories. The total number of data flows
+                        is 37,763,497 out of which 37,628,460
+                        (99.64%) are attack samples and 135,037
+                        (0.36%) are benign. There are four attack
+                        categories in the dataset, the table below
+                        represents the NF-BoT-IoT-v2 distribution
+                        of all flows.
+                      </p>
+                      <div class="tg-wrap">
+                        <table>
+                          <thead>
+                            <tr>
+                              <th>
+                                Class
+                              </th>
+                              <th>
+                                Count
+                              </th>
+                              <th>
+                                Description
+                              </th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td>
+                                Benign
+                              </td>
+                              <td>
+                                135037
+                              </td>
+                              <td>
+                                Normal unmalicious flows
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Reconnaissance
+                              </td>
+                              <td>
+                                2620999
+                              </td>
+                              <td>
+                                A technique for gathering
+                                information about a network host
+                                and is also known as a probe.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                DDoS
+                              </td>
+                              <td>
+                                18331847
+                              </td>
+                              <td>
+                                Distributed Denial of Service is an
+                                attempt similar to DoS but has
+                                multiple different distributed
+                                sources.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                DoS
+                              </td>
+                              <td>
+                                16673183
+                              </td>
+                              <td>
+                                An attempt to overload a computer
+                                system&#x27;s resources with the aim of
+                                preventing access to or
+                                availability of its data.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Theft
+                              </td>
+                              <td>
+                                2431
+                              </td>
+                              <td>
+                                A group of attacks that aims to
+                                obtain sensitive data such as data
+                                theft and keylogging
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </div>
+                    <div id="v2-nf-cse-cic-ids2018-v2" class="low-tab-content">
+                      <h3>
+                        NF-CSE-CIC-IDS2018-v2
+                      </h3>
+                      <p>
+                        Please <a href="https://rdm.uq.edu.au/files/ce5161d0-ef9c-11ed-827d-e762de186848" target="_blank">click here</a> to download
+                        the dataset.
+                      </p>
+                      <p>
+                        The original pcap files of the
+                        CSE-CIC-IDS2018 dataset are utilised to
+                        generate a NetFlow-based dataset called
+                        NF-CSE-CIC-IDS2018-v2. The total number of
+                        flows is 18,893,708 out of which 2,258,141
+                        (11.95%) are attack samples and 16,635,567
+                        (88.05%) are benign ones, the table below
+                        represents the dataset&#x27;s distribution.
+                      </p>
+                      <div class="tg-wrap">
+                        <table>
+                          <thead>
+                            <tr>
+                              <th>
+                                Class
+                              </th>
+                              <th>
+                                Count
+                              </th>
+                              <th>
+                                Description
+                              </th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td>
+                                Benign
+                              </td>
+                              <td>
+                                16635567
+                              </td>
+                              <td>
+                                Normal unmalicious flows
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                BruteForce
+                              </td>
+                              <td>
+                                120912
+                              </td>
+                              <td>
+                                A technique that aims to obtain
+                                usernames and password credentials
+                                by accessing a list of predefined
+                                possibilities
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Bot
+                              </td>
+                              <td>
+                                143097
+                              </td>
+                              <td>
+                                An attack that enables an attacker
+                                to remotely control several
+                                hijacked computers to perform
+                                malicious activities.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                DoS
+                              </td>
+                              <td>
+                                483999
+                              </td>
+                              <td>
+                                An attempt to overload a computer
+                                system&#x27;s resources with the aim of
+                                preventing access to or
+                                availability of its data.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                DDoS
+                              </td>
+                              <td>
+                                1390270
+                              </td>
+                              <td>
+                                An attempt similar to DoS but has
+                                multiple different distributed
+                                sources.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Infiltration
+                              </td>
+                              <td>
+                                116361
+                              </td>
+                              <td>
+                                An inside attack that sends a
+                                malicious file via an email to
+                                exploit an application and is
+                                followed by a backdoor that scans
+                                the network for other
+                                vulnerabilities
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Web Attacks
+                              </td>
+                              <td>
+                                3502
+                              </td>
+                              <td>
+                                A group that includes SQL
+                                injections, command injections and
+                                unrestricted file uploads
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </div>
+                    <div id="v2-nf-uq-nids-v2" class="low-tab-content">
+                      <h3>
+                        NF-UQ-NIDS-v2
+                      </h3>
+                      <p>
+                        Please <a href="https://rdm.uq.edu.au/files/e2412450-ef9c-11ed-827d-e762de186848" target="_blank">click here</a> to download
+                        the dataset.
+                      </p>
+                      <p>
+                        A comprehensive dataset, merging all the
+                        aforementioned datasets. The newly
+                        published dataset represents the benefits
+                        of the shared dataset feature sets, where
+                        the merging of multiple smaller datasets is
+                        possible. This will eventually lead to a
+                        bigger and a universal NIDS dataset
+                        containing flows from multiple network
+                        setups and different attack settings. It
+                        includes an additional label feature,
+                        identifying the original dataset of each
+                        flow. This can be used to compare the same
+                        attack scenarios conducted over two or more
+                        different testbed networks. The attack
+                        categories have been modified to combine
+                        all parent categories. Attacks named DoS
+                        attacks-Hulk, DoS attacks-SlowHTTPTest, DoS
+                        attacks-GoldenEye and DoS attacks-Slowloris
+                        have been renamed to the parent DoS
+                        category. Attacks named DDoS
+                        attack-LOIC-UDP, DDoS attack-HOIC and DDoS
+                        attacks-LOIC-HTTP have been renamed to
+                        DDoS. Attacks named FTP-BruteForce,
+                        SSH-Bruteforce, Brute Force -Web and Brute
+                        Force -XSS have been combined as a
+                        brute-force category. Finally, SQL
+                        Injection attacks have been included in the
+                        injection attacks category. The NF-UQ-NIDS
+                        dataset has a total of 75,987,976 records,
+                        out of which 25,165,295 (33.12%) are benign
+                        flows and 50,822,681 (66.88%) are attacks.
+                        The table below lists the distribution of
+                        the final attack categories.
+                      </p>
+                      <div class="tg-wrap">
+                        <table>
+                          <thead>
+                            <tr>
+                              <th>
+                                Class
+                              </th>
+                              <th>
+                                Count
+                              </th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td>
+                                Benign
+                              </td>
+                              <td>
+                                25165295
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                DDoS
+                              </td>
+                              <td>
+                                21748351
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Reconnaissance
+                              </td>
+                              <td>
+                                2633778
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Injection
+                              </td>
+                              <td>
+                                684897
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                DoS
+                              </td>
+                              <td>
+                                17875585
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Brute Force
+                              </td>
+                              <td>
+                                123982
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Password
+                              </td>
+                              <td>
+                                1153323
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                XSS
+                              </td>
+                              <td>
+                                2455020
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Infilteration
+                              </td>
+                              <td>
+                                116361
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Exploits
+                              </td>
+                              <td>
+                                31551
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Scanning
+                              </td>
+                              <td>
+                                3781419
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Fuzzers
+                              </td>
+                              <td>
+                                22310
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Backdoor
+                              </td>
+                              <td>
+                                18978
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Bot
+                              </td>
+                              <td>
+                                143097
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Generic
+                              </td>
+                              <td>
+                                16560
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Analysis
+                              </td>
+                              <td>
+                                2299
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Theft
+                              </td>
+                              <td>
+                                2431
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Shellcode
+                              </td>
+                              <td>
+                                1427
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                MITM
+                              </td>
+                              <td>
+                                7723
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Worms
+                              </td>
+                              <td>
+                                164
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Ransomware
+                              </td>
+                              <td>
+                                3425
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </div>
+                  </div>
+                  
+                  <div id="v1" class="high-tab-content">
+                    <h2>
+                      NetFlow V1 Datasets
+                    </h2>
+                    <p>
+                      Version 1 of the NetFlow datasets is made up
+                      of 12 extended NetFlow features. The details
+                      of the datasets are published in:
+                    </p>
+                    <p>
+                      Mohanad Sarhan, Siamak Layeghy, Nour Moustafa
+                      and Marius Portmann, <a href="https://doi.org/10.1007/978-3-030-72802-1_9" target="_blank">NetFlow Datasets for Machine
+                      Learning-Based Network Intrusion Detection
+                      Systems</a>. In: Big Data Technologies and
+                      Applications.(2021) BDTA 2020, WiCON 2020.
+                      Springer, Cham.
+                    </p>
+                    <p>
+                      Please use the following citation to
+                      reference these datasets:
+                    </p>
+                    <div class="bibtex-box">
+                      @inproceedings{sarhan2021netflow,<br />
+                      title = {{Netflow Datasets for Machine
+                      Learning-based Network Intrusion Detection
+                      Systems}},<br />
+                      author = {Mohanad Sarhan and Siamak Layeghy
+                      and Nour Moustafa and Marius Portmann}<br />
+                      year = {2021},<br />
+                      booktitle = {Big Data Technologies and
+                      Applications: 10th EAI International
+                      Conference, BDTA 2020, and 13th EAI
+                      International Conference on Wireless
+                      Internet, WiCON 2020, Virtual Event, December
+                      11, 2020, Proceedings 10},<br />
+                      pages = {117--135},<br />
+                      organization = {Springer International
+                      Publishing}<br />
+                      url =
+                      {https://doi.org/10.1007/978-3-030-72802-1_9}<br />
+
+                      }
+                    </div>
+                    <div class="low-tabs" id="v1-low-tabs">
+                      <button class="low-tab-button active" onclick="openLowTab(&#x27;v1&#x27;, &#x27;nf-unsw-nb15&#x27;)">NF-UNSW-NB15</button>
+                      <button class="low-tab-button" onclick="openLowTab(&#x27;v1&#x27;, &#x27;nf-ton-iot&#x27;)">NF-ToN-IoT</button>
+                      <button class="low-tab-button" onclick="openLowTab(&#x27;v1&#x27;, &#x27;nf-bot-iot&#x27;)">NF-BoT-IoT</button>
+                      <button class="low-tab-button" onclick="openLowTab(&#x27;v1&#x27;, &#x27;nf-cse-cic-ids2018&#x27;)">NF-CSE-CIC-IDS2018</button>
+                      <button class="low-tab-button" onclick="openLowTab(&#x27;v1&#x27;, &#x27;nf-uq-nids&#x27;)">NF-UQ-NIDS</button>
+                    </div>
+                    <div id="v1-nf-unsw-nb15" class="low-tab-content" style="display: block;">
+                      <h3>
+                        NF-UNSW-NB15
+                      </h3>
+                      <p>
+                        Please <a href="https://rdm.uq.edu.au/files/c31a9f50-ef99-11ed-ab7b-c7846b13c8a9" target="_blank">click here</a> to download
+                        the dataset.
+                      </p>
+                      <p>
+                        The NetFlow-based format of the UNSW-NB15
+                        dataset, named NF-UNSW-NB15, has been
+                        developed and labelled with its respective
+                        attack categories. The total number of data
+                        flows is 1,623,118 out of which 72,406
+                        (4.46%) are attack samples and 1,550,712
+                        (95.54%) are benign. The attack samples are
+                        further classified into nine subcategories,
+                        The table below represents the NF-UNSW-NB15
+                        dataset&#x27;s distribution of all flows.
+                      </p>
+                      <div class="tg-wrap">
+                        <table>
+                          <thead>
+                            <tr>
+                              <th>
+                                Class
+                              </th>
+                              <th>
+                                Count
+                              </th>
+                              <th>
+                                Description
+                              </th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td>
+                                Benign
+                              </td>
+                              <td>
+                                1550712
+                              </td>
+                              <td>
+                                Normal unmalicious flows
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Fuzzers
+                              </td>
+                              <td>
+                                19463
+                              </td>
+                              <td>
+                                An attack in which the attacker
+                                sends large amounts of random data
+                                which cause a system to crash and
+                                also aim to discover security
+                                vulnerabilities in a system.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Analysis
+                              </td>
+                              <td>
+                                1995
+                              </td>
+                              <td>
+                                A group that presents a variety of
+                                threats that target web
+                                applications through ports, emails
+                                and scripts.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Backdoor
+                              </td>
+                              <td>
+                                1782
+                              </td>
+                              <td>
+                                A technique that aims to bypass
+                                security mechanisms by replying to
+                                specific constructed client
+                                applications.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                DoS
+                              </td>
+                              <td>
+                                5051
+                              </td>
+                              <td>
+                                Denial of Service is an attempt to
+                                overload a computer system&#x27;s
+                                resources with the aim of
+                                preventing access to or
+                                availability of its data.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Exploits
+                              </td>
+                              <td>
+                                24736
+                              </td>
+                              <td>
+                                Are sequences of commands
+                                controlling the behaviour of a host
+                                through a known vulnerability
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Generic
+                              </td>
+                              <td>
+                                5570
+                              </td>
+                              <td>
+                                A method that targets cryptography
+                                and causes a collision with each
+                                block-cipher.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Reconnaissance
+                              </td>
+                              <td>
+                                12291
+                              </td>
+                              <td>
+                                A technique for gathering
+                                information about a network host
+                                and is also known as a probe.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Shellcode
+                              </td>
+                              <td>
+                                1365
+                              </td>
+                              <td>
+                                A malware that penetrates a code to
+                                control a victim&#x27;s host.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Worms
+                              </td>
+                              <td>
+                                153
+                              </td>
+                              <td>
+                                Attacks that replicate themselves
+                                and spread to other computers.
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </div>
+                    <div id="v1-nf-ton-iot" class="low-tab-content">
+                      <h3>
+                        NF-ToN-IoT
+                      </h3>
+                      <p>
+                        Please <a href="https://rdm.uq.edu.au/files/2ad93cd0-ef9c-11ed-827d-e762de186848" target="_blank">click here</a> to download
+                        the dataset.
+                      </p>
+                      <p>
+                        We utilised the publicly available pcaps of
+                        the ToN-IoT dataset to generate its NetFlow
+                        records, leading to a NetFlow-based IoT
+                        network dataset called NF-ToN-IoT. The
+                        total number of data flows is 1,379,274 out
+                        of which 1,108,995 (80.4%) are attack
+                        samples and 270,279 (19.6%) are benign
+                        ones, the table below lists and defines the
+                        distribution of the NF-ToN-IoT dataset.
+                      </p>
+                      <div class="tg-wrap">
+                        <table>
+                          <thead>
+                            <tr>
+                              <th>
+                                Class
+                              </th>
+                              <th>
+                                Count
+                              </th>
+                              <th>
+                                Description
+                              </th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td>
+                                Benign
+                              </td>
+                              <td>
+                                270279
+                              </td>
+                              <td>
+                                Normal unmalicious flows
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Backdoor
+                              </td>
+                              <td>
+                                17247
+                              </td>
+                              <td>
+                                A technique that aims to attack
+                                remote-access computers by replying
+                                to specific constructed client
+                                applications.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                DoS
+                              </td>
+                              <td>
+                                17717
+                              </td>
+                              <td>
+                                An attempt to overload a computer
+                                system&#x27;s resources with the aim of
+                                preventing access to or
+                                availability of its data.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                DDoS
+                              </td>
+                              <td>
+                                326345
+                              </td>
+                              <td>
+                                An attempt similar to DoS but has
+                                multiple different distributed
+                                sources.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Injection
+                              </td>
+                              <td>
+                                468539
+                              </td>
+                              <td>
+                                A variety of attacks that supply
+                                untrusted inputs that aim to alter
+                                the course of execution, with SQL
+                                and Code injections two of the main
+                                ones.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                MITM
+                              </td>
+                              <td>
+                                1295
+                              </td>
+                              <td>
+                                Man In The Middle is a method that
+                                places an attacker between a victim
+                                and host with which the victim is
+                                trying to communicate, with the aim
+                                of intercepting traffic and
+                                communications.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Password
+                              </td>
+                              <td>
+                                156299
+                              </td>
+                              <td>
+                                Covers a variety of attacks aimed
+                                at retrieving passwords by either
+                                brute force or sniffing.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Ransomware
+                              </td>
+                              <td>
+                                142
+                              </td>
+                              <td>
+                                An attack that encrypts the files
+                                stored on a host and asks for
+                                compensation in exchange for the
+                                decryption technique/key.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Scanning
+                              </td>
+                              <td>
+                                21467
+                              </td>
+                              <td>
+                                A group that consists of a variety
+                                of techniques that aim to discover
+                                information about networks and
+                                hosts, and is also known as
+                                probing.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                XSS
+                              </td>
+                              <td>
+                                99944
+                              </td>
+                              <td>
+                                Cross-site Scripting is a type of
+                                injection in which an attacker uses
+                                web applications to send malicious
+                                scripts to end-users.
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </div>
+                    <div id="v1-nf-bot-iot" class="low-tab-content">
+                      <h3>
+                        NF-BoT-IoT
+                      </h3>
+                      <p>
+                        Please <a href="https://rdm.uq.edu.au/files/48fa1900-ef9c-11ed-827d-e762de186848" target="_blank">click here</a> to download
+                        the dataset.
+                      </p>
+                      <p>
+                        An IoT NetFlow-based dataset was generated
+                        using the BoT-IoT dataset, named
+                        NF-BoT-IoT. The features were extracted
+                        from the publicly available pcap files and
+                        the flows were labelled with their
+                        respective attack categories. The total
+                        number of data flows is 600,100 out of
+                        which 586,241 (97.69%) are attack samples
+                        and 13,859 (2.31%) are benign. There are
+                        four attack categories in the dataset, the
+                        table below represents the NF-BoT-IoT
+                        distribution of all flows.
+                      </p>
+                      <div class="tg-wrap">
+                        <table>
+                          <thead>
+                            <tr>
+                              <th>
+                                Class
+                              </th>
+                              <th>
+                                Count
+                              </th>
+                              <th>
+                                Description
+                              </th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td>
+                                Benign
+                              </td>
+                              <td>
+                                13859
+                              </td>
+                              <td>
+                                Normal unmalicious flows
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Reconnaissance
+                              </td>
+                              <td>
+                                470655
+                              </td>
+                              <td>
+                                A technique for gathering
+                                information about a network host
+                                and is also known as a probe.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                DDoS
+                              </td>
+                              <td>
+                                56844
+                              </td>
+                              <td>
+                                Distributed Denial of Service is an
+                                attempt similar to DoS but has
+                                multiple different distributed
+                                sources.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                DoS
+                              </td>
+                              <td>
+                                56833
+                              </td>
+                              <td>
+                                An attempt to overload a computer
+                                system&#x27;s resources with the aim of
+                                preventing access to or
+                                availability of its data.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Theft
+                              </td>
+                              <td>
+                                1909
+                              </td>
+                              <td>
+                                A group of attacks that aims to
+                                obtain sensitive data such as data
+                                theft and keylogging
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </div>
+                    <div id="v1-nf-cse-cic-ids2018" class="low-tab-content">
+                      <h3>
+                        NF-CSE-CIC-IDS2018
+                      </h3>
+                      <p>
+                        Please <a href="https://rdm.uq.edu.au/files/650f1fa0-ef9c-11ed-b5f6-b1a04f482c13" target="_blank">click here</a> to download
+                        the dataset.
+                      </p>
+                      <p>
+                        We utilised the original pcap files of the
+                        CSE-CIC-IDS2018 dataset to generate a
+                        NetFlow-based dataset called
+                        NF-CSE-CIC-IDS2018. The total number of
+                        flows is 8,392,401 out of which 1,019,203
+                        (12.14%) are attack samples and 7,373,198
+                        (87.86%) are benign ones, the table below
+                        represents the dataset&#x27;s distribution.
+                      </p>
+                      <div class="tg-wrap">
+                        <table>
+                          <thead>
+                            <tr>
+                              <th>
+                                Class
+                              </th>
+                              <th>
+                                Count
+                              </th>
+                              <th>
+                                Description
+                              </th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td>
+                                Benign
+                              </td>
+                              <td>
+                                7373198
+                              </td>
+                              <td>
+                                Normal unmalicious flows
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                BruteForce
+                              </td>
+                              <td>
+                                287597
+                              </td>
+                              <td>
+                                A technique that aims to obtain
+                                usernames and password credentials
+                                by accessing a list of predefined
+                                possibilities
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Bot
+                              </td>
+                              <td>
+                                15683
+                              </td>
+                              <td>
+                                An attack that enables an attacker
+                                to remotely control several
+                                hijacked computers to perform
+                                malicious activities.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                DoS
+                              </td>
+                              <td>
+                                269361
+                              </td>
+                              <td>
+                                An attempt to overload a computer
+                                system&#x27;s resources with the aim of
+                                preventing access to or
+                                availability of its data.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                DDoS
+                              </td>
+                              <td>
+                                380096
+                              </td>
+                              <td>
+                                An attempt similar to DoS but has
+                                multiple different distributed
+                                sources.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Infiltration
+                              </td>
+                              <td>
+                                62072
+                              </td>
+                              <td>
+                                An inside attack that sends a
+                                malicious file via an email to
+                                exploit an application and is
+                                followed by a backdoor that scans
+                                the network for other
+                                vulnerabilities
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Web Attacks
+                              </td>
+                              <td>
+                                4394
+                              </td>
+                              <td>
+                                A group that includes SQL
+                                injections, command injections and
+                                unrestricted file uploads
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </div>
+                    <div id="v1-nf-uq-nids" class="low-tab-content">
+                      <h3>
+                        NF-UQ-NIDS
+                      </h3>
+                      <p>
+                        Please <a href="https://rdm.uq.edu.au/files/76b6edf0-ef9c-11ed-b5f6-b1a04f482c13" target="_blank">click here</a> to download
+                        the dataset.
+                      </p>
+                      <p>
+                        A comprehensive dataset, merging all the
+                        aforementioned datasets. The newly
+                        published dataset represents the benefits
+                        of shared dataset feature sets, where the
+                        merging of multiple smaller ones is
+                        possible. This will eventually lead to a
+                        bigger and more universal NIDS dataset
+                        containing flows from multiple network
+                        setups and different attack settings. An
+                        additional label feature identifies the
+                        original dataset of each flow. This can be
+                        used to compare the same attack scenarios
+                        conducted over two or more different
+                        test-bed networks. The attack categories
+                        have been modified to combine all parent
+                        categories. Attacks named DoS attacks-Hulk,
+                        DoS attacks-SlowHTTPTest, DoS
+                        attacks-GoldenEye and DoS attacks-Slowloris
+                        have been renamed to the parent DoS
+                        category. Attacks named DDOS
+                        attack-LOIC-UDP, DDOS attack-HOIC and DDoS
+                        attacks-LOIC-HTTP have been renamed to
+                        DDoS. Attacks named FTP-BruteForce,
+                        SSH-Bruteforce, Brute Force -Web and Brute
+                        Force -XSS have been combined as a
+                        brute-force category. Finally, SQL
+                        Injection attacks have been included in the
+                        injection attacks category. The NF-UQ-NIDS
+                        dataset has a total of 11,994,893 records,
+                        out of which 9,208,048 (76.77%) are benign
+                        flows and 2,786,845 (23.23%) attacks. The
+                        table below lists the distribution of the
+                        final attack categories.
+                      </p>
+                      <div class="tg-wrap">
+                        <table>
+                          <thead>
+                            <tr>
+                              <th>
+                                Class
+                              </th>
+                              <th>
+                                Count
+                              </th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td>
+                                Benign
+                              </td>
+                              <td>
+                                9208048
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                DDoS
+                              </td>
+                              <td>
+                                763285
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Reconnaissance
+                              </td>
+                              <td>
+                                482946
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Injection
+                              </td>
+                              <td>
+                                468575
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                DoS
+                              </td>
+                              <td>
+                                348962
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Brute Force
+                              </td>
+                              <td>
+                                291955
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Password
+                              </td>
+                              <td>
+                                156299
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                XSS
+                              </td>
+                              <td>
+                                99944
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Infilteration
+                              </td>
+                              <td>
+                                62072
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Exploits
+                              </td>
+                              <td>
+                                24736
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Scanning
+                              </td>
+                              <td>
+                                21467
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Fuzzers
+                              </td>
+                              <td>
+                                19463
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Backdoor
+                              </td>
+                              <td>
+                                17247
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Bot
+                              </td>
+                              <td>
+                                15683
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Generic
+                              </td>
+                              <td>
+                                5570
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Analysis
+                              </td>
+                              <td>
+                                1995
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Theft
+                              </td>
+                              <td>
+                                1909
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Shellcode
+                              </td>
+                              <td>
+                                1365
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                MITM
+                              </td>
+                              <td>
+                                1295
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Worms
+                              </td>
+                              <td>
+                                153
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Ransomware
+                              </td>
+                              <td>
+                                142
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </div>
+                  </div>
+                  
+                  <div id="cic" class="high-tab-content">
+                    <h2>
+                      CICFlowMeter Datasets
+                    </h2>
+                    <p>
+                      CICFlowMeter datasets is made up of 80
+                      features. The details of the datasets are
+                      published in:
+                    </p>
+                    <p>
+                      Mohanad Sarhan, Siamak Layeghy, Nour
+                      Moustafa, and Marius Portmann, <a href="https://doi.org/10.1016/j.bdr.2022.100359" target="_blank"><i>Evaluating Standard
+                      Feature Sets Towards Increased
+                      Generalisability and Explainability of
+                      ML-based Network Intrusion Detection</i></a>,
+                      Big Data Research. 2022 Nov 28;30:100359.
+                      2022.
+                    </p>
+                    <p>
+                      Please use the following citation to
+                      reference these datasets:
+                    </p>
+                    <div class="bibtex-box">
+                      @article{sarhan2022evaluating,<br />
+                      title = {{Evaluating Standard Feature Sets
+                      Towards Increased Generalisability and
+                      Explainability of ML-based Network Intrusion
+                      Detection}},<br />
+                      author = {Mohanad Sarhan and Siamak Layeghy
+                      and Marius Portmann}<br />
+                      year = {2022},<br />
+                      journal = {Big Data Research},<br />
+                      volume = {30},<br />
+                      pages = {100359},<br />
+                      publisher = {Elsevier}<br />
+                      url =
+                      {https://doi.org/10.1016/j.bdr.2022.100359}<br />
+
+                      }
+                    </div>
+                    <div class="low-tabs" id="cic-low-tabs">
+                      
+                      <button class="low-tab-button" onclick="openLowTab(&#x27;cic&#x27;, &#x27;cic-ton-iot&#x27;)">CIC-ToN-IoT</button>
+                      <button class="low-tab-button" onclick="openLowTab(&#x27;cic&#x27;, &#x27;cic-bot-iot&#x27;)">CIC-BoT-IoT</button>
+                      
+                       
+                      
+                    </div>
+                    <div id="cic-cic-unsw-nb15" class="low-tab-content" style="display: block;">
+                      <h3>
+                        CIC-UNSW-NB15
+                      </h3>
+                      <p>
+                        Please <a href="https://rdm.uq.edu.au/files/885698f0-ef9c-11ed-b5f6-b1a04f482c13" target="_blank">click here</a> to download
+                        the dataset.
+                      </p>
+                      <p>
+                        The CICFlowMeter-based format of the
+                        UNSW-NB15 dataset, named CIC-UNSW-NB15, has
+                        been developed and labelled with its
+                        respective attack categories. The total
+                        number of data flows is 2,540,044 out of
+                        which 321,283 (12.65%) are attack samples
+                        and 2,218,761 (87.35%) are benign. The
+                        attack samples are further classified into
+                        nine subcategories. The table below
+                        represents the CIC-UNSW-NB15 dataset&#x27;s
+                        distribution of all flows.
+                      </p>
+                      <div class="tg-wrap">
+                        <table>
+                          <thead>
+                            <tr>
+                              <th>
+                                Class
+                              </th>
+                              <th>
+                                Count
+                              </th>
+                              <th>
+                                Description
+                              </th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td>
+                                Benign
+                              </td>
+                              <td>
+                                2218761
+                              </td>
+                              <td>
+                                Normal unmalicious flows
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Fuzzers
+                              </td>
+                              <td>
+                                24246
+                              </td>
+                              <td>
+                                An attack in which the attacker
+                                sends large amounts of random data
+                                which cause a system to crash and
+                                also aim to discover security
+                                vulnerabilities in a system.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Analysis
+                              </td>
+                              <td>
+                                2677
+                              </td>
+                              <td>
+                                A group that presents a variety of
+                                threats that target web
+                                applications through ports, emails
+                                and scripts.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Backdoor
+                              </td>
+                              <td>
+                                2329
+                              </td>
+                              <td>
+                                A technique that aims to bypass
+                                security mechanisms by replying to
+                                specific constructed client
+                                applications.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                DoS
+                              </td>
+                              <td>
+                                16353
+                              </td>
+                              <td>
+                                Denial of Service is an attempt to
+                                overload a computer system&#x27;s
+                                resources with the aim of
+                                preventing access to or
+                                availability of its data.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Exploits
+                              </td>
+                              <td>
+                                44525
+                              </td>
+                              <td>
+                                Are sequences of commands
+                                controlling the behaviour of a host
+                                through a known vulnerability
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Generic
+                              </td>
+                              <td>
+                                215481
+                              </td>
+                              <td>
+                                A method that targets cryptography
+                                and causes a collision with each
+                                block-cipher.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Reconnaissance
+                              </td>
+                              <td>
+                                13987
+                              </td>
+                              <td>
+                                A technique for gathering
+                                information about a network host
+                                and is also known as a probe.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Shellcode
+                              </td>
+                              <td>
+                                1511
+                              </td>
+                              <td>
+                                A malware that penetrates a code to
+                                control a victim&#x27;s host.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Worms
+                              </td>
+                              <td>
+                                174
+                              </td>
+                              <td>
+                                Attacks that replicate themselves
+                                and spread to other computers.
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </div>
+                    <div id="cic-cic-ton-iot" class="low-tab-content">
+                      <h3>
+                        CIC-ToN-IoT
+                      </h3>
+                      <p>
+                        Please <a href="https://rdm.uq.edu.au/files/127784c0-ef9d-11ed-a964-b70596e96ad5" target="_blank">click here</a> to download
+                        the dataset.
+                      </p>
+                      <p>
+                        We utilised the publicly available pcaps of
+                        the ToN-IoT dataset to generate its
+                        CICFlowMeter records, leading to a
+                        CICFlowMeter-based IoT network dataset
+                        called CIC-ToN-IoT. The total number of
+                        data flows is 1,846,373 out of which
+                        461,934 (25.02%) are attack samples and
+                        1,384,439 (74.98%) are benign ones, the
+                        table below lists and defines the
+                        distribution of the CIC-ToN-IoT dataset.
+                      </p>
+                      <div class="tg-wrap">
+                        <table>
+                          <thead>
+                            <tr>
+                              <th>
+                                Class
+                              </th>
+                              <th>
+                                Count
+                              </th>
+                              <th>
+                                Description
+                              </th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td>
+                                Benign
+                              </td>
+                              <td>
+                                1384439
+                              </td>
+                              <td>
+                                Normal unmalicious flows
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Backdoor
+                              </td>
+                              <td>
+                                19126
+                              </td>
+                              <td>
+                                A technique that aims to attack
+                                remote-access computers by replying
+                                to specific constructed client
+                                applications.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                DoS
+                              </td>
+                              <td>
+                                19243
+                              </td>
+                              <td>
+                                An attempt to overload a computer
+                                system&#x27;s resources with the aim of
+                                preventing access to or
+                                availability of its data.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                DDoS
+                              </td>
+                              <td>
+                                193252
+                              </td>
+                              <td>
+                                An attempt similar to DoS but has
+                                multiple different distributed
+                                sources.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Injection
+                              </td>
+                              <td>
+                                72534
+                              </td>
+                              <td>
+                                A variety of attacks that supply
+                                untrusted inputs that aim to alter
+                                the course of execution, with SQL
+                                and Code injections two of the main
+                                ones.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                MITM
+                              </td>
+                              <td>
+                                1348
+                              </td>
+                              <td>
+                                Man In The Middle is a method that
+                                places an attacker between a victim
+                                and host with which the victim is
+                                trying to communicate, with the aim
+                                of intercepting traffic and
+                                communications.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Password
+                              </td>
+                              <td>
+                                15277
+                              </td>
+                              <td>
+                                Covers a variety of attacks aimed
+                                at retrieving passwords by either
+                                brute force or sniffing.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Ransomware
+                              </td>
+                              <td>
+                                149
+                              </td>
+                              <td>
+                                An attack that encrypts the files
+                                stored on a host and asks for
+                                compensation in exchange for the
+                                decryption technique/key.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Scanning
+                              </td>
+                              <td>
+                                105699
+                              </td>
+                              <td>
+                                A group that consists of a variety
+                                of techniques that aim to discover
+                                information about networks and
+                                hosts, and is also known as
+                                probing.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                XSS
+                              </td>
+                              <td>
+                                25306
+                              </td>
+                              <td>
+                                Cross-site Scripting is a type of
+                                injection in which an attacker uses
+                                web applications to send malicious
+                                scripts to end-users.
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </div>
+                    <div id="cic-cic-bot-iot" class="low-tab-content">
+                      <h3>
+                        CIC-BoT-IoT
+                      </h3>
+                      <p>
+                        Please <a href="https://rdm.uq.edu.au/files/f80dbd20-ef9c-11ed-8007-832d3bc76ba8" target="_blank">click here</a> to download
+                        the dataset.
+                      </p>
+                      <p>
+                        An IoT CICFlowMeter-based dataset was
+                        generated using the BoT-IoT dataset, named
+                        CIC-BoT-IoT. The features were extracted
+                        from the publicly available pcap files and
+                        the flows were labelled with their
+                        respective attack categories. The total
+                        number of data flows is 3,668,045 out of
+                        which 3,661,535 (99.82%) are attack samples
+                        and 6,510 (0.18%) are benign. There are
+                        four attack categories in the dataset, the
+                        table below represents the CIC-BoT-IoT
+                        distribution of all flows.
+                      </p>
+                      <div class="tg-wrap">
+                        <table>
+                          <thead>
+                            <tr>
+                              <th>
+                                Class
+                              </th>
+                              <th>
+                                Count
+                              </th>
+                              <th>
+                                Description
+                              </th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td>
+                                Benign
+                              </td>
+                              <td>
+                                6510
+                              </td>
+                              <td>
+                                Normal unmalicious flows
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Reconnaissance
+                              </td>
+                              <td>
+                                733197
+                              </td>
+                              <td>
+                                A technique for gathering
+                                information about a network host
+                                and is also known as a probe.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                DDoS
+                              </td>
+                              <td>
+                                1465678
+                              </td>
+                              <td>
+                                Distributed Denial of Service is an
+                                attempt similar to DoS but has
+                                multiple different distributed
+                                sources.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                DoS
+                              </td>
+                              <td>
+                                1462659
+                              </td>
+                              <td>
+                                An attempt to overload a computer
+                                system&#x27;s resources with the aim of
+                                preventing access to or
+                                availability of its data.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Theft
+                              </td>
+                              <td>
+                                1
+                              </td>
+                              <td>
+                                A group of attacks that aims to
+                                obtain sensitive data such as data
+                                theft and keylogging
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </div>
+                    <div id="cic-cic-cse-cic-ids2018" class="low-tab-content">
+                      <h3>
+                        CIC-CSE-CIC-IDS2018
+                      </h3>
+                      <p>
+                        Please <a href="https://rdm.uq.edu.au/files/be8cfae0-ef9c-11ed-b5f6-b1a04f482c13" target="_blank">click here</a> to download
+                        the dataset.
+                      </p>
+                      <p>
+                        We utilised the original pcap files of the
+                        CSE-CIC-IDS2018 dataset to generate a
+                        CICFlowMeter-based dataset called
+                        CIC-CSE-CIC-IDS2018. The total number of
+                        flows is 19,177,873 out of which 2,708,742
+                        (14.13%) are attack samples and 16,469,131
+                        (85.87%) are benign ones, the table below
+                        represents the dataset&#x27;s distribution.
+                      </p>
+                      <div class="tg-wrap">
+                        <table>
+                          <thead>
+                            <tr>
+                              <th>
+                                Class
+                              </th>
+                              <th>
+                                Count
+                              </th>
+                              <th>
+                                Description
+                              </th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td>
+                                Benign
+                              </td>
+                              <td>
+                                16469131
+                              </td>
+                              <td>
+                                Normal unmalicious flows
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                BruteForce
+                              </td>
+                              <td>
+                                380374
+                              </td>
+                              <td>
+                                A technique that aims to obtain
+                                usernames and password credentials
+                                by accessing a list of predefined
+                                possibilities
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Bot
+                              </td>
+                              <td>
+                                286191
+                              </td>
+                              <td>
+                                An attack that enables an attacker
+                                to remotely control several
+                                hijacked computers to perform
+                                malicious activities.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                DoS
+                              </td>
+                              <td>
+                                653077
+                              </td>
+                              <td>
+                                An attempt to overload a computer
+                                system&#x27;s resources with the aim of
+                                preventing access to or
+                                availability of its data.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                DDoS
+                              </td>
+                              <td>
+                                1387098
+                              </td>
+                              <td>
+                                An attempt similar to DoS but has
+                                multiple different distributed
+                                sources.
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Infiltration
+                              </td>
+                              <td>
+                                161
+                              </td>
+                              <td>
+                                An inside attack that sends a
+                                malicious file via an email to
+                                exploit an application and is
+                                followed by a backdoor that scans
+                                the network for other
+                                vulnerabilities
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Web Attacks
+                              </td>
+                              <td>
+                                1841
+                              </td>
+                              <td>
+                                A group that includes SQL
+                                injections, command injections and
+                                unrestricted file uploads
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </div>
+                    <div id="cic-cic-uq-nids" class="low-tab-content">
+                      <h3>
+                        CIC-UQ-NIDS
+                      </h3>
+                      <p>
+                        Please <a href="https://rdm.uq.edu.au/files/d0cfecd0-ef9c-11ed-b5f6-b1a04f482c13" target="_blank">click here</a> to download
+                        the dataset.
+                      </p>
+                      <p>
+                        A comprehensive dataset, merging all the
+                        aforementioned datasets. The newly
+                        published dataset represents the benefits
+                        of shared dataset feature sets, where the
+                        merging of multiple smaller ones is
+                        possible. This will eventually lead to a
+                        bigger and more universal NIDS dataset
+                        containing flows from multiple network
+                        setups and different attack settings. An
+                        additional label feature identifies the
+                        original dataset of each flow. This can be
+                        used to compare the same attack scenarios
+                        conducted over two or more different
+                        test-bed networks. The attack categories
+                        have been modified to combine all parent
+                        categories. Attacks named DoS attacks-Hulk,
+                        DoS attacks-SlowHTTPTest, DoS
+                        attacks-GoldenEye and DoS attacks-Slowloris
+                        have been renamed to the parent DoS
+                        category. Attacks named DDOS
+                        attack-LOIC-UDP, DDOS attack-HOIC and DDoS
+                        attacks-LOIC-HTTP have been renamed to
+                        DDoS. Attacks named FTP-BruteForce,
+                        SSH-Bruteforce, Brute Force -Web and Brute
+                        Force -XSS have been combined as a
+                        brute-force category. Finally, SQL
+                        Injection attacks have been included in the
+                        injection attacks category. The CIC-UQ-NIDS
+                        dataset has a total of 27,232,335 records,
+                        out of which 19,040,124 (69.92%) are benign
+                        flows and 8,192,211 (30.08%) attacks. The
+                        table below lists the distribution of the
+                        final attack categories.
+                      </p>
+                      <div class="tg-wrap">
+                        <table>
+                          <thead>
+                            <tr>
+                              <th>
+                                Class
+                              </th>
+                              <th>
+                                Count
+                              </th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td>
+                                Benign
+                              </td>
+                              <td>
+                                19040124
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                DDoS
+                              </td>
+                              <td>
+                                3046028
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Reconnaissance
+                              </td>
+                              <td>
+                                747184
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Injection
+                              </td>
+                              <td>
+                                72534
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                DoS
+                              </td>
+                              <td>
+                                2131032
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Brute Force
+                              </td>
+                              <td>
+                                382215
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Password
+                              </td>
+                              <td>
+                                15277
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                XSS
+                              </td>
+                              <td>
+                                25306
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Infilteration
+                              </td>
+                              <td>
+                                161
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Exploits
+                              </td>
+                              <td>
+                                44525
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Scanning
+                              </td>
+                              <td>
+                                105699
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Fuzzers
+                              </td>
+                              <td>
+                                24246
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Backdoor
+                              </td>
+                              <td>
+                                19126
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Bot
+                              </td>
+                              <td>
+                                286191
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Generic
+                              </td>
+                              <td>
+                                215481
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Analysis
+                              </td>
+                              <td>
+                                2677
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Theft
+                              </td>
+                              <td>
+                                1
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Shellcode
+                              </td>
+                              <td>
+                                1511
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                MITM
+                              </td>
+                              <td>
+                                1348
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Worms
+                              </td>
+                              <td>
+                                174
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Ransomware
+                              </td>
+                              <td>
+                                149
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>
+                                Web Attacks
+                              </td>
+                              <td>
+                                1841
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>
+/* <![CDATA[ */
+
+    /*  */
+    function openHighTab(tabName) {
+    var i, tabcontent, tablinks;
+    tabcontent = document.getElementsByClassName("high-tab-content");
+    for (i = 0; i < tabcontent.length; i++) {
+    tabcontent[i].style.display = "none";
+    }
+    tablinks = document.getElementsByClassName("high-tab-button");
+    for (i = 0; i < tablinks.length; i++) {
+    tablinks[i].className = tablinks[i].className.replace(" active", "");
+    }
+    document.getElementById(tabName).style.display = "block";
+    event.currentTarget.className += " active";
+
+    // Reset low-level tabs for the newly opened high-level tab
+    var lowTabContainer = document.getElementById(tabName + "-low-tabs");
+    if (lowTabContainer) {
+    var lowTabButtons = lowTabContainer.getElementsByClassName("low-tab-button");
+    var lowTabContents = document.getElementsByClassName("low-tab-content");
+    for (i = 0; i < lowTabContents.length; i++) {
+    if (lowTabContents[i].id.startsWith(tabName + "-")) {
+    lowTabContents[i].style.display = "none";
+    }
+    }
+    for (i = 0; i < lowTabButtons.length; i++) {
+    lowTabButtons[i].className = lowTabButtons[i].className.replace(" active", "");
+    }
+    lowTabButtons[0].className += " active";
+    document.getElementById(tabName + "-" + lowTabButtons[0].getAttribute("onclick").split("'")[3]).style.display = "block";
+    }
+    }
+
+    function openLowTab(highTabName, lowTabName) {
+    var i, tabcontent, tablinks;
+    tabcontent = document.getElementsByClassName("low-tab-content");
+    for (i = 0; i < tabcontent.length; i++) {
+    if (tabcontent[i].id.startsWith(highTabName + "-")) {
+    tabcontent[i].style.display = "none";
+    }
+    }
+    tablinks = document.getElementById(highTabName + "-low-tabs").getElementsByClassName("low-tab-button");
+    for (i = 0; i < tablinks.length; i++) {
+    tablinks[i].className = tablinks[i].className.replace(" active", "");
+    }
+    document.getElementById(highTabName + "-" + lowTabName).style.display = "block";
+    event.currentTarget.className += " active";
+    }
+    /*  */
+    
+/* ]] */
+</script>
+  
+
+					</div>
+					
+				</div>
+			</div>
+		</div>
+	</div>
+	<div id="uq-footer">
+		<div class="row">
+			<div id="footer-address" class="vcard large-3 small-6 columns">
+				<a href="http://www.uq.edu.au/" class="uq-logo">The University of Queensland, Australia</a>
+				<address id="uq-address" class="adr">
+					<span class="street-address">Brisbane</span> <span class="locality">St Lucia</span>, <span class="region">QLD</span> <span class="postal-code">4072</span>
+				</address>
+				<p class="tel"><a href="tel:+61733651111">+61 7 3365 1111</a></p>
+				<p class="campus">Other Campuses: <a href="http://www.uq.edu.au/ipswich/">UQ Ipswich</a>, <br />
+					<a href="http://www.uq.edu.au/gatton/">UQ Gatton</a>, <a href="http://www.uq.edu.au/about/herston-campus">UQ Herston</a></p>
+				<p class="directions"><a href="http://www.uq.edu.au/maps/">Maps and Directions</a></p>
+				<p id="copyright">&copy; 2013 The University of Queensland</p>
+			</div>
+
+			<div id="footer-mandatory" class="large-3 small-6 columns">
+				<h3>A Member of</h3>
+				<p class="member-logos">
+					<a href="http://www.universitas21.com/" class="no-border"><img src="//eait.uqstatic.net/xweb/2014/images/logo-universitas.gif" width="25" height="25" alt="Universitas 21" /></a>
+					<a href="http://www.go8.edu.au/" class="no-border"><img src="//eait.uqstatic.net/xweb/2014/images/logo-go8.gif" width="123" height="18" alt="Group of 8" /></a>
+				</p>
+				<p>
+					<a rel="external" href="http://www.uq.edu.au/terms-of-use/">Terms of use</a> | <a rel="external" href="http://www.uq.edu.au/feedback">Feedback</a>
+				</p>
+				<p>
+					<abbr title="Australian Business Number">ABN</abbr>: 63 942 912 684<br />
+					CRICOS Provider No: <a class="footerlinks" href="http://www.uq.edu.au/about/cricos-link">00025B</a>
+				</p>
+			</div>
+
+			<div id="footer-links" class="large-3 columns hide-for-small">
+				<h3>Quick Links</h3>
+				<ul>
+					<li><a href="http://www.uq.edu.au/news/">For Media</a></li>
+					<li><a href="http://www.uq.edu.au/contacts/">Emergency Contact</a></li>
+				</ul>
+
+				<h3>Social Media</h3>
+				<ul>
+					<li><a href="http://www.facebook.com/uniofqld">Facebook</a></li>
+					<li><a href="http://www.instagram.com/uniofqld">Instagram</a></li>
+					<li><a href="http://twitter.com/uq_new">Twitter</a></li>
+					<li><a href="http://www.youtube.com/universityqueensland">YouTube Channel</a></li>
+				</ul>
+			</div>
+
+			<div id="footer-explore" class="large-3 columns hide-for-small">
+				<h3>Explore</h3>
+				<ul>
+					<li><a href="http://www.alumni.uq.edu.au/giving">Giving to UQ</a></li>
+					<li><a href="http://www.uq.edu.au/departments/">Faculties &amp; Divisions</a></li>
+					<li><a href="http://www.uq.edu.au/uqjobs/">UQ Jobs</a></li>
+					<li><a href="http://www.uq.edu.au/contacts/">Contact UQ</a></li>
+					<li><a href="http://www.uq.edu.au/services/">Services &amp; Facilities</a></li>
+				</ul>
+			</div>
+		</div>
+	</div>
+
+	<script src="//eait.uqstatic.net/lib/jquery/jquery-2.0.3.min.js" type="text/javascript"></script>
+	<script src="//eait.uqstatic.net/templates/2014/content/js/uq.menu.js" type="text/javascript"></script>
+	<script src="//eait.uqstatic.net/templates/2014/content/js/uq.layout.js" type="text/javascript"></script>
+	<script src="//eait.uqstatic.net/lib/foundation/5.0.2/foundation.min.js" type="text/javascript"></script>
+
+	<script type="text/javascript">
+		$(document).foundation();
+	</script>
+</body>
+
+</html>

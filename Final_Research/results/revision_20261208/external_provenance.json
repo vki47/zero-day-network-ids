@@ -1,0 +1,83 @@
+{
+  "datasets": [
+    {
+      "dataset": "NF-ToN-IoT",
+      "version": "NetFlow V1",
+      "official_record": "https://rdm.uq.edu.au/files/2ad93cd0-ef9c-11ed-827d-e762de186848",
+      "archive_sha256": "8f580f3ab7e6d6d6b6b297a8d30f4da15c0b96e15e647da8554574e56a2330be",
+      "archive_bytes": 8676145,
+      "csv_member": "7ca78ae35fa4961a_MOHANAD_A4706/data/NF-ToN-IoT.csv",
+      "full_rows": 1379274,
+      "binary_counts": {
+        "1": 1108995,
+        "0": 270279
+      },
+      "sampled_rows": 68876,
+      "sample": "SplitMix64(row_id + seed 20261208) modulo 100 < 5; no labels",
+      "common_features": [
+        "L4_DST_PORT",
+        "PROTOCOL",
+        "L7_PROTO",
+        "IN_BYTES",
+        "IN_PKTS",
+        "OUT_BYTES",
+        "OUT_PKTS",
+        "TCP_FLAGS",
+        "FLOW_DURATION_MILLISECONDS"
+      ],
+      "retained_target_calibration_rows": 8983,
+      "retained_target_test_rows": 35643,
+      "target_test_attacks": 26951,
+      "duplicates_and_source_overlaps_removed": 24250,
+      "split": "row_id modulo 5 == 0 for target oracle calibration; others for target test; after feature deduplication"
+    },
+    {
+      "dataset": "NF-CSE-CIC-IDS2018",
+      "version": "NetFlow V1",
+      "official_record": "https://rdm.uq.edu.au/files/650f1fa0-ef9c-11ed-b5f6-b1a04f482c13",
+      "archive_sha256": "e228273211a6eb1cf9e850974104931972b3cc7d4295e079abe11e7f96209079",
+      "archive_bytes": 72413856,
+      "csv_member": "88a47ba2ab64258e_MOHANAD_A4706/data/NF-CSE-CIC-IDS2018.csv",
+      "full_rows": 8392401,
+      "binary_counts": {
+        "0": 7373198,
+        "1": 1019203
+      },
+      "sampled_rows": 419317,
+      "sample": "SplitMix64(row_id + seed 20261208) modulo 100 < 5; no labels",
+      "common_features": [
+        "L4_DST_PORT",
+        "PROTOCOL",
+        "L7_PROTO",
+        "IN_BYTES",
+        "IN_PKTS",
+        "OUT_BYTES",
+        "OUT_PKTS",
+        "TCP_FLAGS",
+        "FLOW_DURATION_MILLISECONDS"
+      ],
+      "retained_target_calibration_rows": 41061,
+      "retained_target_test_rows": 163232,
+      "target_test_attacks": 6152,
+      "duplicates_and_source_overlaps_removed": 215024,
+      "split": "row_id modulo 5 == 0 for target oracle calibration; others for target test; after feature deduplication"
+    }
+  ],
+  "common_features": [
+    "L4_DST_PORT",
+    "PROTOCOL",
+    "L7_PROTO",
+    "IN_BYTES",
+    "IN_PKTS",
+    "OUT_BYTES",
+    "OUT_PKTS",
+    "TCP_FLAGS",
+    "FLOW_DURATION_MILLISECONDS"
+  ],
+  "limitations": [
+    "V1 target data have no temporal V3 features; RF and IF transfer only",
+    "Five percent row sample; not chronological or campaign-disjoint",
+    "Source attacks are supervised binary labels; no family equivalence is assumed across datasets",
+    "Oracle target calibration has verified benign labels unavailable in an unlabeled deployment"
+  ]
+}
