@@ -2,7 +2,8 @@
 
 | Version | Use |
 | --- | --- |
-| [Combined study v1.0.0](Combined/Combined_Study.pdf) | Current 15-page draft with all three detectors, TTL retraining, and frozen transfer across three V3 captures. [Editable source](Combined/Combined_Study.tex) and [guide](Combined/Defense_Guide.pdf). |
+| [Temporal supplement v1.1.0](Time/Time_Study.pdf) | Later recording, source separation, equal-minute metrics, paired window comparisons and [verification](../TIME.md). |
+| [Combined study v1.0.0](Combined/Combined_Study.pdf) | Original 15-page draft with all three detectors, TTL retraining, and frozen transfer across three V3 captures. [Editable source](Combined/Combined_Study.tex) and [guide](Combined/Defense_Guide.pdf). |
 | [Earlier follow-up](Followup/NetFlow_Audit.pdf) | Historical three-page audit with a single BoT-IoT sample and two checkpoints. |
 | [Earlier full study](Revision_20261208/Revised_IEEE_Paper.pdf) | Historical 12-page source study, V1 comparisons and frozen manifest. |
 

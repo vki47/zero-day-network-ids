@@ -1,5 +1,13 @@
 # Machine Learning for Unseen Network Intrusions
 
+## Time and window sensitivity · v1.1.0
+
+[Read the supplement](paper/Time/Time_Study.pdf) | [Check the numbers](TIME.md) | [Download the release](https://github.com/vki47/zero-day-network-ids/releases/tag/v1.1.0)
+
+The later UNSW sample includes 8,842 attacks in the four supported families. Mean held-out recall was 100% for E-GraphSAGE, 100% for the autoencoder and 5.56% for Isolation Forest. Corresponding false-positive rates were 2.52%, 0.78% and 1.07%. The supplement also tests source address separation, longer windows and the influence of busy minutes.
+
+## Original experiment · v1.0.0
+
 **Research snapshot v1.0.0** · [15-page manuscript](paper/Combined/Combined_Study.pdf) · [Five-page explanation](paper/Combined/Defense_Guide.pdf) · [Reproduction guide](paper/Combined/README.md)
 
 Run `python -B verify_release.py` in this folder with Python 3.10 or later. The default check uses only the Python standard library. It reads the release manifest and aggregate evidence. It never downloads data, loads checkpoints or overwrites study results.

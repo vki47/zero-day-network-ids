@@ -1,0 +1,5 @@
+dataset,width,role,selected,selected_attacks,cross,duplicates,purge,rows,attacks,minutes,bins
+unsw,1,train,80064,3204,711,250,0,79103,3126,50,10
+unsw,1,development,24586,0,195,0,7909,16482,0,15,3
+unsw,1,calibration,23618,0,239,3,8230,15146,0,15,3
+unsw,1,test,139761,12350,1416,1152,46639,90554,10048,80,16

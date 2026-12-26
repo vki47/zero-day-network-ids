@@ -1,0 +1,20 @@
+\subsection{Coverage and decisions}
+At one minute the later test contains 10,048 attacks and 80,506 benign flows. The four supported families account for 8,842 attacks. Other attacks can be graph neighbors but do not enter the family denominators. Table~\ref{tab:supporttime} shows the increase in time coverage. Each family still originates from just four source addresses in the later sample.
+
+\begin{table}[!t]
+\centering\small
+\caption{Supported attacks per original positive minute and in the later test. The original minute indices are 23737113, 23737114 and 23737186, in order. The last column counts later positive minutes out of 80.}
+\label{tab:supporttime}
+\begin{tabular}{lrrrrr}\toprule
+&\multicolumn{3}{c}{Original}&\multicolumn{2}{c}{Later}\\
+Family & 1 & 2 & 3 & Flows & Min.\\\midrule
+Exploits &42&16&39&3,818&79\\
+Fuzzers &31&57&86&2,958&61\\
+Generic &8&17&8&857&78\\
+Reconnaissance &8&23&11&1,209&79\\\bottomrule
+\end{tabular}
+\end{table}
+
+Both neural models detected every supported attack at both widths (Table~\ref{tab:temporal}). At one minute, the graph's mean FPR rose above the nominal 1\% to 2.52\%. The autoencoder reached 0.78\%. Grouping the 16 test bins chronologically into sets of six, five and five gave graph FPRs of 3.21\%, 1.72\% and 2.55\%. Isolation Forest recall varied from 1.22\% to 0.87\% and then 11.49\%. These differences arise within the same later recording.
+
+Under source separation the graph missed one Reconnaissance flow and its FPR reached 3.84\%. The autoencoder retained complete recall. Changing from one to five minutes raised graph FPR even on the common flows. This comparison changes the fitted model, its cutoff and its neighbors together. We next use frozen models to distinguish the effect of changing graph context from changes in which rows can be scored.

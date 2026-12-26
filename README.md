@@ -1,5 +1,13 @@
 # Machine Learning for Unseen Network Intrusions
 
+## Time and window sensitivity · v1.1.0
+
+[Read the supplement](Final_Research/paper/Time/Time_Study.pdf) | [Check the numbers](Final_Research/TIME.md) | [Download the release](https://github.com/vki47/zero-day-network-ids/releases/tag/v1.1.0)
+
+The later UNSW sample includes 8,842 attacks in the four supported families. Mean held-out recall was 100% for E-GraphSAGE, 100% for the autoencoder and 5.56% for Isolation Forest. Corresponding false-positive rates were 2.52%, 0.78% and 1.07%. The supplement also tests source address separation, longer windows and the influence of busy minutes.
+
+## Original experiment · v1.0.0
+
 **Benchmark shortcuts and cross-dataset generalization**
 
 Vignesh Suresh and Rithish Kumaran J · Research draft · [v1.0.0 release](https://github.com/vki47/zero-day-network-ids/releases/tag/v1.0.0)

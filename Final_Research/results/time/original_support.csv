@@ -1,0 +1,9 @@
+Attack,23737113,23737114,23737186
+Backdoor,1,0,0
+DoS,4,5,2
+Exploits,42,16,39
+Fuzzers,31,57,86
+Generic,8,17,8
+Reconnaissance,8,23,11
+Shellcode,1,1,1
+Worms,0,1,0

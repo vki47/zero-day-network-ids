@@ -1,0 +1,33 @@
+\documentclass[conference]{IEEEtran}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,graphicx,booktabs,tabularx,array,seqsplit,xurl,dblfloatfix}
+\usepackage[hidelinks]{hyperref}
+\usepackage{placeins}
+\pagestyle{plain}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\setlength{\emergencystretch}{1em}
+\title{Unseen Intrusions Across Time Windows\\[3pt]\large Temporal sensitivity of three NetFlow detectors, supplement v1.1.0}
+\author{\IEEEauthorblockN{Vignesh Suresh and Rithish Kumaran J}}
+\begin{document}
+\maketitle\raggedbottom
+\begin{abstract}
+We repeat a held-out attack family comparison in a later UNSW recording and examine how flow volume affects measured recall on three external datasets. E-GraphSAGE and a deep autoencoder retain 100\% mean recall across four families in the later sample, with false-positive rates of 2.52\% and 0.78\%. Isolation Forest detects 5.56\%. On a separate BoT-IoT sample the same algorithm trained in the original experiment detects 93.65\% of attacks by flow count yet averages only 19.75\% across attack minutes. One large burst drives much of the difference. We report boundary effects, common-row comparisons and the limits of inference from a small number of occupied intervals.
+\end{abstract}
+
+\section{Question and scope}
+An attack category excluded from training is one reproducible proxy for an unfamiliar intrusion. Can a detector recognize that family in a later recording while keeping the false alarm rate low? When the network changes, does counting each flow equally describe what happens in a typical minute with attacks?
+
+We extend the v1.0.0 study~\cite{base} using the same four University of Queensland NetFlow V3 datasets~\cite{uq}. E-GraphSAGE uses labeled benign and known attack flows and represents a flow as an edge between hosts. The deep autoencoder learns to reconstruct benign flows. Isolation Forest learns which benign feature vectors are unusually easy to isolate. All three use transformations learned from benign training data. For each model we sort $n$ benign calibration scores and flag a score strictly above the value at rank $\lceil0.99(n+1)\rceil$, indexing from one. This targets 1\% FPR under stable, exchangeable conditions. The experiments test how realized error rates differ from that target.
+
+We keep the original algorithm settings and document the changes below. Source recall is averaged across withheld categories. External recall includes all retained attack labels. These answer separate questions. The protocol and sampling amendment are included in the release. Earlier results informed the analysis. There was no independent registration.
+\input{design}
+
+\section{Interpretation}
+In the same laboratory, the original high neural recall survived a later period and source separation. That makes a single fortunate test minute a less persuasive explanation. Other shared laboratory cues remain possible. The graph's false alarms increased even while recall stayed near its ceiling. In other captures, traffic volume and the boundary filter both changed the interpretation of frozen scores. A reader who needs to estimate the fraction of malicious traffic flagged should use pooled counts. A reader interested in performance across occupied minutes should also see how many observations each minute contains. Neither answers how many distinct incidents an analyst would detect.
+
+The companion archive provides minute counts, split diagnostics, code and deterministic arithmetic checks. The full refit requires separately obtained datasets. This research draft used AI assistance for code, analysis and writing. Independent replication remains pending.
+\begin{thebibliography}{2}
+\bibitem{base}V. Suresh and R. Kumaran J. Machine Learning for Unseen Network Intrusions. Research draft v1.0.0. \url{https://github.com/vki47/zero-day-network-ids/releases/tag/v1.0.0}
+\bibitem{uq}University of Queensland. ML-Based NIDS Datasets. \url{https://staff.itee.uq.edu.au/marius/NIDS_datasets/}
+\end{thebibliography}
+\end{document}

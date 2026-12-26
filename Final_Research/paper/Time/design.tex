@@ -1,0 +1,84 @@
+\section{Time-separated family evaluation}
+\label{sec:time}
+\subsection{Two recording periods}
+The original primary test placed all 362 attacks in the same three minutes, two adjacent. The family names therefore suggested greater diversity than the time coverage warranted. We identified two NF-UNSW-NB15-v3 recording periods separated by about 27 days. We excluded every five-minute UTC bin touching any of the 77 minutes in the original source experiment. Within each period we sorted the remaining occupied bins and selected 16 at the midpoints of equally spaced index strata. These are new observations from the same laboratory. Earlier exploratory work on the full capture may have included some of these minutes.
+
+In the first period we assigned the first ten bins to training, the next three to development and the final three to calibration. All 16 bins of the second period served as the test. We selected bins without reference to attack counts. For each window width we excluded flows ending at or after the next boundary, removed exact duplicate records, and removed repeated raw model inputs across roles in chronological priority order. This yielded 79,103 training, 16,482 development, 15,146 calibration and 90,554 test flows at one minute, before family exclusion. At five minutes the corresponding counts were 79,669, 16,629, 15,314 and 91,515. Every model was refitted and recalibrated for each width.
+
+We excluded one of Exploits, Fuzzers, Generic and Reconnaissance from the first three roles at a time. Each had at least 20 test examples. These are the four families used in the earlier comparison. We report their equally weighted mean recall, and mean false-positive rate (FPR) on the common benign traffic. The graph learns from the remaining labeled attacks. The two anomaly detectors learn from the same benign traffic across omissions, so we fit each once per seed and width. Seeds 7, 19 and 43 vary model randomness on the same flows. The new development set had no attacks. Rather than selecting a graph epoch on the test set, we fixed epoch 30 for single-class development sets before fitting. This changes the selection rule relative to the original study.
+
+\subsection{Separating source addresses}
+For a second stress test we used seed 7 and one-minute windows. We assigned each source address to one of three groups using the first eight bytes of its SHA-256 digest, interpreted as a big-endian integer modulo three. We removed one group from training, development and calibration. At test time we scored only that group's flows, rotating until every test row had one prediction per family. We pooled the counts across groups before computing rates. This changes graph context, normal training support and available attack examples. A held-out address can still appear as a destination. The experiment tests separation in the source role and cannot establish independence of attack campaigns.
+
+\begin{table*}[!t]
+\centering\small
+\caption{Time-separated UNSW results. Each cell gives held-out recall / FPR, in percent. Common rows belong to both boundary rules. Source groups use one seed. The other rows average three seeds.}
+\label{tab:temporal}
+\begin{tabular}{llrrr}\toprule
+Design & Detector & All flows & Equal minutes & Common flows\\\midrule
+\input temporal.tex
+\bottomrule\end{tabular}
+\end{table*}
+\input{time_findings}
+
+\begin{table*}[!t]
+\centering\small
+\caption{External decisions at the original one-minute cutoffs. Flow and minute denote $R_F$ and $R_M$. Top five is the percentage of the class carried by its five busiest minutes. All values are percentages.}
+\label{tab:weights}
+\begin{tabular}{lllrrrrrr}\toprule
+&&&\multicolumn{3}{c}{Original sample}&\multicolumn{3}{c}{New sample}\\
+\cmidrule(lr){4-6}\cmidrule(lr){7-9}
+Capture & Detector & Measure & Flow & Minute & Top five & Flow & Minute & Top five\\\midrule
+\input weights.tex
+\bottomrule\end{tabular}
+\end{table*}
+
+\begin{figure*}[!t]
+\centering\includegraphics[width=.89\textwidth]{weight_gap.pdf}
+\caption{Flow rate minus equal-minute rate. Bars denote the 2.5th and 97.5th percentiles from paired five-minute resampling. Positive recall gaps indicate higher detection during attack-heavy minutes. Positive FPR gaps indicate more false alarms per benign flow in busy benign minutes.}
+\label{fig:gap}
+\end{figure*}
+
+\section{What changes when each minute counts equally?}
+\subsection{Two estimands}
+Let $n_t$ be the number of eligible attacks in minute $t$ and $x_t$ the number flagged. For false positives use benign flows and their false alarms instead. Let $T$ include only minutes with $n_t>0$. For each detector we compare
+\begin{equation}
+R_F=\frac{\sum_{t\in T} x_t}{\sum_{t\in T} n_t},\quad
+R_M=\frac{1}{|T|}\sum_{t\in T}\frac{x_t}{n_t}.
+\end{equation}
+$R_F$ describes a randomly chosen flow. $R_M$ describes a uniformly chosen eligible minute followed by a randomly chosen flow of the relevant class within it. A minute with one attack has the same weight in $R_M$ as a minute with thousands. Neither measure estimates the probability of recognizing a distinct campaign. The minute FPR is also different from the probability of at least one false alarm.
+
+The difference $R_F-R_M$ equals the population covariance of $n_t$ and $x_t/n_t$ across eligible minutes divided by their mean $n_t$. Its sign therefore depends on whether success increases with traffic volume. We use this identity for interpretation, without assuming that volume causes the change.
+
+We first average the counts across seeds on shared minutes, equivalent to averaging the rates because denominators are fixed. We resample occupied five-minute bins containing the relevant class with replacement 2,000 times (seed 7), preserving all their eligible minutes and pairing the two estimands in each draw. We report percentile ranges for the gap and separately remove each eligible bin once. Both are descriptive sensitivity checks. Temporal correlation can extend beyond a bin. The intervals cannot quantify uncertainty across new networks.
+
+\begin{table*}[!t]
+\centering\small
+\caption{External window sensitivity. Entries are pooled attack recall / FPR in percent. The graph sees other retained flows in the new context even when we evaluate only the common rows.}
+\label{tab:contexts}
+\begin{tabular}{llrrrr}\toprule
+&&\multicolumn{2}{c}{All eligible flows}&\multicolumn{2}{c}{Common rows}\\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+Capture & Detector & 60 seconds & 300 seconds & 60 seconds & 300 seconds\\\midrule
+\input contexts.tex
+\bottomrule\end{tabular}
+\end{table*}
+\subsection{Fresh temporal samples for external evaluation}
+Our original transfer comparison used 2,958,712 retained flows across three external V3 captures. The first comparison of weighting schemes was prompted by seeing those results. We therefore evaluated new, disjoint samples. All external tests use binary attack labels. We do not map attack families across captures.
+
+We excluded an entire five-minute bin if any of its minutes qualified under the prior 6\% selection rule. We hashed the remaining UTC bin indices with SplitMix64 and offset 20261226. Remainders modulo 100 below three selected ToN-IoT and CSE-CIC-IDS2018 (CIC-2018) bins. On BoT-IoT this gave only three occupied bins. A timestamp-only feasibility amendment increased the limit in steps of three until at least 12 bins qualified. A limit of six produced 14 bins. ToN-IoT contributed 23 and CIC-2018 contributed 36. These choices preceded model scoring.
+
+Chronological cumulative splits at the floors of 25\%, 35\% and 55\% of occupied bins reserved separate local training, development and calibration samples. The remaining bins form the final evaluation. The same boundary and deduplication rules apply as above. We also exclude matches to the original UNSW sample and higher-priority target roles on either the full input fields or those remaining after packet TTL removal. Filters apply separately by width. To isolate changes on identical flows we additionally compare the intersection of test row identifiers.
+
+We carried over the three original UNSW Exploits-omitted graph checkpoints and the corresponding three benign fits of each anomaly detector. We kept the original source transformer and cutoffs. At one minute, the retained test populations were 123,880 attacks and 716 benign flows on BoT-IoT, 24,945 and 5,062 on ToN-IoT, and 1,937 and 107,214 on CIC-2018. Changes relative to the earlier study involve different samples, chronological selection and a stricter overlap filter.
+
+\subsection{A repeated gap and two counterexamples}
+The original BoT-IoT Isolation Forest recall fell from 85.88\% per flow to 16.61\% per eligible minute (Table~\ref{tab:weights}). On new bins the corresponding values were 93.65\% and 19.75\%. This large descriptive gap persisted, but only six new five-minute bins contained attacks. Removing one bin at a time left pooled recall between 0.84\% and 95.76\%. The bootstrap gap interval includes zero (Fig.~\ref{fig:gap}). We cannot treat the observed difference as a stable effect size.
+
+For E-GraphSAGE on CIC-2018, flow recall exceeded minute recall in the original sample (75.15\% versus 30.52\%), but the order reversed in new bins (11.05\% versus 21.23\%). On ToN-IoT the graph FPR also changed direction, from 3.73\% versus 30.50\% to 53.63\% versus 42.33\%. Volume weighting can change an interpretation in either direction. An always-positive detector has a zero gap even though its FPR is 100\%. Agreement of the two rates therefore carries no guarantee of useful decisions.
+
+\subsection{Changing the time boundary}
+The original one-minute filter excluded 46.72\% of selected BoT-IoT attacks and 26.27\% of benign flows. On CIC-2018 the respective losses were 4.10\% and 13.57\%. In the new BoT-IoT test, extending windows from one to five minutes reduced boundary exclusions from 196,477 to 83 before duplicate and overlap removal. Five-minute evaluation retained 320,975 flows compared with 124,596 at one minute.
+
+
+The fixed tabular models score each row separately. On common rows their decisions remained stable. The graph aggregates neighbors within a completed window. On BoT-IoT common rows the graph flagged 20, 16 and 22 benign flows at one minute versus 6, 8 and 9 at five minutes. Yet on all eligible rows the mean FPR rose from 2.70\% to 4.30\%. The changed population and changed graph context can point in opposite directions (Table~\ref{tab:contexts}).
