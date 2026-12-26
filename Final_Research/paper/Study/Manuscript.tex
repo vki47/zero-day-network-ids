@@ -1,0 +1,327 @@
+\documentclass[10pt,twocolumn,a4paper]{article}
+\usepackage[margin=18mm,top=21mm,bottom=21mm,headheight=14pt]{geometry}
+\usepackage{amsmath,graphicx,booktabs,array,xurl,dblfloatfix,fancyhdr,xcolor}
+\usepackage[hidelinks]{hyperref}
+\definecolor{ink}{HTML}{154C56}
+\usepackage{titlesec}
+\titleformat{\section}{\large\bfseries\color{ink}}{\thesection}{.55em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{.5em}{}
+\setlength{\columnsep}{6mm}
+\setlength{\emergencystretch}{1em}
+\setlength{\tabcolsep}{4pt}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Detecting Unseen Network Intrusions}
+\fancyhead[R]{\small V. Suresh and R. Kumaran J}
+\fancyfoot[L]{\small Research manuscript \quad v2.0.0}
+\fancyfoot[R]{\small\thepage}
+\hypersetup{pdftitle={Detecting Unseen Network Intrusions Across Time and Networks},pdfauthor={Vignesh Suresh and Rithish Kumaran J}}
+\begin{document}
+\twocolumn[{\centering
+{\small\sffamily\color{ink} RESEARCH MANUSCRIPT \quad / \quad VERSION 2.0.0\par}\vspace{10pt}
+{\LARGE\bfseries Detecting Unseen Network Intrusions\\[3pt] Across Time and Networks\par}
+\vspace{9pt}{\large Vignesh Suresh and Rithish Kumaran J\par}\vspace{14pt}
+\begin{minipage}{.95\textwidth}
+\textbf{\color{ink}Abstract}\quad Can a detector recognize an attack family excluded from training while keeping false alarms low? We compare E-GraphSAGE, a deep autoencoder and Isolation Forest on NetFlow V3. In a later UNSW recording, mean recall across four withheld families reaches 100\%, 100\% and 5.56\%, respectively, with false-positive rates of 2.52\%, 0.78\% and 1.07\%. We then examine binary transfer to three other captures. On fresh BoT-IoT intervals, Isolation Forest detects 93.65\% of attacks by flow count but averages 19.75\% across attack minutes. One five-minute interval dominates the estimate. A graph trained on ToN-IoT detects no UNSW attacks at its original cutoff despite a mean area under the receiver operating characteristic curve (AUROC) of 0.903. Recalibration on earlier benign UNSW traffic raises recall to 83.99\%, with substantial seed variation. Strong within-capture recall alone cannot establish reliable performance on another network.
+
+\medskip\small\textbf{Keywords}\quad Network intrusion detection, NetFlow, E-GraphSAGE, autoencoder, Isolation Forest, threshold calibration
+\end{minipage}\par\vspace{12pt}\hrule\vspace{8pt}}]
+\thispagestyle{plain}\raggedbottom
+\section{Introduction}
+A defender deciding whether to reuse a detector faces three questions. Does the model recognize unfamiliar attack categories? Does it still rank attacks above benign traffic elsewhere? Does its chosen alarm threshold remain useful? For example, a model can rank attacks above normal traffic but assign both groups scores below its alarm cutoff. Even the fraction detected depends on whether a busy minute dominates the evaluation.
+
+Figure~\ref{fig:study} outlines our comparison of three learning strategies for unseen intrusions. An unseen family here means a dataset category excluded from training, development and calibration. No experiment establishes discovery of previously unknown vulnerabilities. Once we change networks we ask a separate binary question because category definitions differ.
+
+\begin{figure}[!t]\centering\small
+\fbox{\parbox{.91\columnwidth}{\textbf{UNSW family exclusion}\\Four omissions, three detectors, original grouped split\\
+$\downarrow$ Refit on earlier bins and test later\\
+\textbf{Time and source checks}\\Change window width and hold out source groups\\
+\medskip\hrule\medskip
+\textbf{External binary transfer}\\Original UNSW fits $\rightarrow$ BoT-IoT, ToN-IoT, CIC-2018\\
+Compare frozen cutoffs, local calibration and local fits\\
+Reverse check: ToN-IoT $\rightarrow$ later UNSW}}
+\caption{Study design. External tests start from the original fits. The later UNSW comparison has its own training period.}\label{fig:study}
+\end{figure}
+
+\section{Related work and contribution}
+Sommer and Paxson~\cite{ref4} discuss the difficulty of transferring intrusion classifiers into operational settings. D'hooge et al.~\cite{dhooge} and Flood et al.~\cite{flood} examine misleading signals in benchmark datasets. Apruzzese et al.~\cite{xenids} and Cantone et al.~\cite{cantone} study cross-dataset evaluation. These results motivate testing simple shortcuts and separating local learning from source transfer.
+
+Tatbul et al.~\cite{ranges} distinguish point and range evaluation. Our minutes are fixed intervals, without event annotations. We estimate the sensitivity of decisions on the same flows to weighting, to the other flows in a graph and to the population used to set the cutoff. We repeat the exploratory weighting comparison on disjoint intervals and report reversals as well as repeated effects. The design separates the family test from binary transfer. No comparison assumes that an attack in one dataset represents a new family in another. Our paired tests address a practical ambiguity. A change in detection rate after lengthening a window may reflect the newly eligible traffic, a different set of graph neighbors, or both. We report decisions for the entire sample and for the intersection of eligible flows. The two tabular models serve as controls because their predictions on a fixed row should be independent of its neighbors.
+
+\section{Original comparison}
+We use University of Queensland V3 releases~\cite{ref13,ref12,unsw,bot,ton,cic}. Of 2,365,424 NF-UNSW-NB15-v3 flows, the original study sampled roughly 5\% of start minutes by deterministic hash. After deduplication, excluding flows reaching the next minute and purging repeated raw inputs across partitions, 93,703 rows remained. We reserved the last 16 of 77 minutes for a later check and shuffled earlier minutes with seed 20260930 into 33 training, nine development, nine calibration and ten test minutes. The experimental unit for family recall is the flow, with each supported family receiving equal weight. Of nine candidate families, four met the minimum of 20 primary test examples. We average recall over these families and seeds 7, 19 and 43. Benign errors use all 10,543 primary test benign flows.
+
+\subsection{Inputs and models}
+We exclude labels, timestamps, identifiers, addresses, source port and DNS transaction ID from the feature vector. Addresses define graph nodes. The 47 fields include protocol, application protocol and destination port encoded with a minimum frequency of 20. Unseen categories use the rare group where available and an all-zero block otherwise. We replace nonfinite numeric values with missing values, impute medians, apply signed $\log(1+|x|)$ and standardize. All preprocessing uses benign training rows, dropping constants. The original representation has 117 dimensions.
+
+E-GraphSAGE~\cite{ref3,ref8} uses one graph per completed window, initially constant host vectors, bidirectional edge messages and two width-32 mean aggregation layers. A linear head scores ordered endpoint embeddings. We retain parallel flows. Training uses weighted binary cross-entropy on benign and known attacks, one graph per update. We select by development average precision. A prediction can depend on later arrivals in its window.
+
+The deep autoencoder uses hidden widths 64, 32, 8, 32 and 64 with ReLU activations and linear output. It minimizes benign reconstruction mean squared error in batches of 512 and selects by benign development error. Both networks use 30 epochs of Adam with learning rate 0.001 and weight decay 0.0001. Isolation Forest~\cite{ref1} uses 200 trees with at most 256 samples each and negated score samples. Both anomaly detectors train on benign rows alone. The comparison includes differences in supervision.
+
+For $n$ benign calibration scores the cutoff is the ascending value at one-based rank $\lceil0.99(n+1)\rceil$. Scores strictly above it trigger alarms. The nominal 1\% target relies on stable score distributions~\cite{ref14}. Graph calibration uses benign scores in mixed windows after the relevant omission. Test windows retain all families.
+
+\subsection{Can a single field explain success?}
+Packet time-to-live (TTL) is a counter reduced by routers during forwarding~\cite{ttl}. It can reveal path or sender differences. Every original test attack had minimum TTL above 61 and every benign row had a value at most 61. This sample-specific separation is a warning against treating perfect recall as evidence of attack understanding.
+
+\begin{table}[!t]\centering\small
+\caption{Primary family recall / false-positive rate (FPR) in percent. Retraining removes minimum and maximum packet TTL while retaining DNS record lifetime.}\label{tab:primary}
+\begin{tabular}{lrr}\toprule
+Detector & Full & Without packet TTL\\\midrule
+E-GraphSAGE &100 / 0.14&100 / 0.15\\
+Autoencoder &100 / 2.77&94.59 / 2.40\\
+Isolation Forest &2.14 / 1.01&2.35 / 1.05\\\bottomrule
+\end{tabular}\end{table}
+Table~\ref{tab:primary} shows that the graph retained complete recall after removing TTL. A separate graph retrained with destinations permuted within each window also reached 100\% recall with full features. Other laboratory regularities could suffice. In the original 16 later minutes graph FPR reached 11.04\% despite complete recall. The release includes the original controls, costs and subsequent analyses~\cite{artifact}.
+\section{Time-separated family evaluation}
+
+\subsection{Two recording periods}
+All 362 attacks in the original primary test occurred in three minutes, two of them adjacent. The family names therefore suggested greater diversity than the time coverage warranted. We identified two NF-UNSW-NB15-v3 recording periods separated by about 27 days. We excluded every five-minute UTC bin touching any of the 77 minutes in the original source experiment. Within each period we sorted the remaining occupied bins and selected 16 at the midpoints of equally spaced index strata. These are new observations from the same laboratory. The bins were disjoint from the original benchmark sample. Some may have appeared in earlier exploratory analysis of the full capture.
+
+In the first period we assigned the first ten bins to training, the next three to development and the final three to calibration. All 16 bins of the second period served as the test. We selected bins without reference to attack counts. For each window width we excluded flows ending at or after the next boundary, removed exact duplicate records, and removed repeated raw model inputs across roles in chronological priority order. This yielded 79,103 training, 16,482 development, 15,146 calibration and 90,554 test flows at one minute, before family exclusion. At five minutes the corresponding counts were 79,669, 16,629, 15,314 and 91,515. Every model was refitted and recalibrated for each width.
+
+For a direct comparison with the original test, we fixed the same four families before fitting. We excluded one of Exploits, Fuzzers, Generic and Reconnaissance from the first three roles at a time. Each had at least 20 test examples. We report their equally weighted mean recall, and mean false-positive rate (FPR) on the common benign traffic. The graph learns from the remaining labeled attacks. The two anomaly detectors learn from the same benign traffic across omissions, so we fit each once per seed and width. Seeds 7, 19 and 43 vary model randomness on the same flows. The new development set had no attacks. We fixed epoch 30 for single-class development sets before fitting. This changes the selection rule relative to the original study.
+
+\subsection{Separating source addresses}
+For a second stress test we used seed 7 and one-minute windows. We assigned each source address to one of three groups using the first eight bytes of its SHA-256 digest, interpreted as a big-endian integer modulo three. We removed one group from training, development and calibration. At test time we scored only that group's flows, rotating until every test row had one prediction per family. We pooled the counts across groups before computing rates. This changes graph context, normal training support and available attack examples. A held-out address can still appear as a destination. The experiment tests separation in the source role and cannot establish independence of attack campaigns.
+
+\begin{table*}[!t]
+\centering\small
+\caption{Time-separated UNSW results. Each cell gives held-out recall / FPR, in percent. Common rows belong to both boundary rules. Source groups use one seed. The other rows average three seeds.}
+\label{tab:temporal}
+\begin{tabular}{llrrr}\toprule
+Design & Detector & All flows & Equal minutes & Common flows\\\midrule
+One minute & E-GraphSAGE & 100.00 / 2.52 & 100.00 / 3.42 & 100.00 / 2.52 \\
+One minute & Autoencoder & 100.00 / 0.78 & 100.00 / 1.00 & 100.00 / 0.78 \\
+One minute & Isolation Forest & 5.56 / 1.07 & 2.11 / 1.07 & 5.56 / 1.07 \\
+Five minutes & E-GraphSAGE & 100.00 / 3.92 & 100.00 / 3.88 & 100.00 / 3.93 \\
+Five minutes & Autoencoder & 100.00 / 0.92 & 100.00 / 1.14 & 100.00 / 0.91 \\
+Five minutes & Isolation Forest & 7.10 / 1.04 & 3.30 / 1.04 & 6.04 / 1.03 \\
+Source groups & E-GraphSAGE & 99.98 / 3.84 & 99.97 / 4.53 & 99.98 / 3.84 \\
+Source groups & Autoencoder & 100.00 / 0.69 & 100.00 / 0.93 & 100.00 / 0.69 \\
+Source groups & Isolation Forest & 5.97 / 0.97 & 2.47 / 0.98 & 5.97 / 0.97 \\
+\bottomrule\end{tabular}
+\end{table*}
+\subsection{Coverage and decisions}
+At one minute the later test contains 10,048 attacks and 80,506 benign flows. The four supported families account for 8,842 attacks. Other attacks can be graph neighbors but do not enter the family denominators. Table~\ref{tab:supporttime} shows the increase in time coverage. Each family originates from just four source addresses in the later sample.
+
+\begin{table}[!t]
+\centering\small
+\caption{Supported attacks per original positive minute and in the later test. The original minute indices are 23737113, 23737114 and 23737186, in order. The last column counts later positive minutes out of 80.}
+\label{tab:supporttime}
+\begin{tabular}{lrrrrr}\toprule
+&\multicolumn{3}{c}{Original}&\multicolumn{2}{c}{Later}\\
+Family & 1 & 2 & 3 & Flows & Min.\\\midrule
+Exploits &42&16&39&3,818&79\\
+Fuzzers &31&57&86&2,958&61\\
+Generic &8&17&8&857&78\\
+Reconnaissance &8&23&11&1,209&79\\\bottomrule
+\end{tabular}
+\end{table}
+
+Both neural models detected every supported attack at both widths (Table~\ref{tab:temporal}). At one minute, the graph's mean FPR rose above the nominal 1\% to 2.52\%. The autoencoder reached 0.78\%. Grouping the 16 test bins chronologically into sets of six, five and five gave graph FPRs of 3.21\%, 1.72\% and 2.55\%. Isolation Forest recall varied from 1.22\% to 0.87\% and then 11.49\%. These differences arise within the same later recording.
+
+Under source separation the graph missed one Reconnaissance flow and its FPR reached 3.84\%. The autoencoder retained complete recall. Changing from one to five minutes raised graph FPR even on the common flows. This comparison changes the fitted model, its cutoff and its neighbors together. We next use frozen models to distinguish the effect of changing graph context from changes in which rows can be scored.
+
+
+\begin{table*}[!t]
+\centering\small
+\caption{External decisions at the original one-minute cutoffs. Flow and minute denote $R_F$ and $R_M$. Top five is the percentage of the class carried by its five busiest minutes. All values are percentages.}
+\label{tab:weights}
+\begin{tabular}{lllrrrrrr}\toprule
+&&&\multicolumn{3}{c}{Original sample}&\multicolumn{3}{c}{New sample}\\
+\cmidrule(lr){4-6}\cmidrule(lr){7-9}
+Capture & Detector & Measure & Flow & Minute & Top five & Flow & Minute & Top five\\\midrule
+BoT-IoT & E-GraphSAGE & Recall & 0.00 & 0.00 & 77.65 & 0.05 & 13.00 & 94.83 \\
+BoT-IoT & E-GraphSAGE & FPR & 0.82 & 3.25 & 57.17 & 2.70 & 11.94 & 66.76 \\
+BoT-IoT & Autoencoder & Recall & 100.00 & 100.00 & 77.65 & 100.00 & 100.00 & 94.83 \\
+BoT-IoT & Autoencoder & FPR & 100.00 & 100.00 & 57.17 & 100.00 & 100.00 & 66.76 \\
+BoT-IoT & Isolation Forest & Recall & 85.88 & 16.61 & 77.65 & 93.65 & 19.75 & 94.83 \\
+BoT-IoT & Isolation Forest & FPR & 23.45 & 34.31 & 57.17 & 22.53 & 33.34 & 66.76 \\
+ToN-IoT & E-GraphSAGE & Recall & 13.55 & 17.23 & 9.18 & 55.00 & 21.42 & 88.06 \\
+ToN-IoT & E-GraphSAGE & FPR & 3.73 & 30.50 & 32.11 & 53.63 & 42.33 & 32.60 \\
+ToN-IoT & Autoencoder & Recall & 100.00 & 100.00 & 9.18 & 100.00 & 100.00 & 88.06 \\
+ToN-IoT & Autoencoder & FPR & 100.00 & 100.00 & 32.11 & 100.00 & 100.00 & 32.60 \\
+ToN-IoT & Isolation Forest & Recall & 1.50 & 2.12 & 9.18 & 0.02 & 0.30 & 88.06 \\
+ToN-IoT & Isolation Forest & FPR & 17.04 & 14.86 & 32.11 & 14.88 & 15.28 & 32.60 \\
+CIC-2018 & E-GraphSAGE & Recall & 75.15 & 30.52 & 68.51 & 11.05 & 21.23 & 75.48 \\
+CIC-2018 & E-GraphSAGE & FPR & 14.02 & 15.72 & 3.01 & 19.45 & 21.15 & 13.94 \\
+CIC-2018 & Autoencoder & Recall & 100.00 & 100.00 & 68.51 & 100.00 & 100.00 & 75.48 \\
+CIC-2018 & Autoencoder & FPR & 100.00 & 100.00 & 3.01 & 100.00 & 100.00 & 13.94 \\
+CIC-2018 & Isolation Forest & Recall & 0.24 & 1.30 & 68.51 & 2.15 & 1.92 & 75.48 \\
+CIC-2018 & Isolation Forest & FPR & 3.73 & 4.37 & 3.01 & 3.21 & 3.15 & 13.94 \\
+\bottomrule\end{tabular}
+\end{table*}
+
+\begin{figure*}[!t]
+\centering\includegraphics[width=.89\textwidth]{weight_gap.pdf}
+\caption{Flow rate minus equal-minute rate. Bars denote the 2.5th and 97.5th percentiles from paired five-minute resampling. Positive recall gaps indicate higher detection during attack-heavy minutes. Positive FPR gaps indicate more false alarms per benign flow in busy benign minutes.}
+\label{fig:gap}
+\end{figure*}
+
+\section{What changes when each minute counts equally?}
+\subsection{Two estimands}
+Let $n_t$ be the number of eligible attacks in minute $t$ and $x_t$ the number flagged. For false positives use benign flows and their false alarms instead. Let $T$ include only minutes with $n_t>0$. For each detector we compare
+\begin{equation}
+R_F=\frac{\sum_{t\in T} x_t}{\sum_{t\in T} n_t},\quad
+R_M=\frac{1}{|T|}\sum_{t\in T}\frac{x_t}{n_t}.
+\end{equation}
+$R_F$ describes a randomly chosen flow. $R_M$ describes a uniformly chosen eligible minute followed by a randomly chosen flow of the relevant class within it. A minute with one attack has the same weight in $R_M$ as a minute with thousands. Neither measure estimates the probability of recognizing a distinct campaign. The minute FPR is also different from the probability of at least one false alarm.
+
+The difference $R_F-R_M$ equals the population covariance of $n_t$ and $x_t/n_t$ across eligible minutes divided by their mean $n_t$. Its sign therefore depends on whether success increases with traffic volume. We use this identity for interpretation, without assuming that volume causes the change.
+
+We first average the counts across seeds on shared minutes, equivalent to averaging the rates because denominators are fixed. We resample occupied five-minute bins containing the relevant class with replacement 2,000 times (seed 7), preserving all their eligible minutes and pairing the two estimands in each draw. We report percentile ranges for the gap and separately remove each eligible bin once. Both are descriptive sensitivity checks. Temporal correlation can extend beyond a bin. The intervals cannot quantify uncertainty across new networks.
+
+\begin{table*}[!t]
+\centering\small
+\caption{External window sensitivity. Entries are pooled attack recall / FPR in percent. The graph sees other retained flows in the new context even when we evaluate only the common rows.}
+\label{tab:contexts}
+\begin{tabular}{llrrrr}\toprule
+&&\multicolumn{2}{c}{All eligible flows}&\multicolumn{2}{c}{Common rows}\\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+Capture & Detector & 60 seconds & 300 seconds & 60 seconds & 300 seconds\\\midrule
+BoT-IoT & E-GraphSAGE & 0.05 / 2.70 & 0.00 / 4.30 & 0.05 / 2.70 & 0.00 / 1.07 \\
+BoT-IoT & Autoencoder & 100.00 / 100.00 & 100.00 / 100.00 & 100.00 / 100.00 & 100.00 / 100.00 \\
+BoT-IoT & Isolation Forest & 93.65 / 22.53 & 97.52 / 31.94 & 93.65 / 22.53 & 93.65 / 22.53 \\
+ToN-IoT & E-GraphSAGE & 55.00 / 53.63 & 57.57 / 52.96 & 55.00 / 53.63 & 57.50 / 53.01 \\
+ToN-IoT & Autoencoder & 100.00 / 100.00 & 100.00 / 100.00 & 100.00 / 100.00 & 100.00 / 100.00 \\
+ToN-IoT & Isolation Forest & 0.02 / 14.88 & 0.02 / 14.79 & 0.02 / 14.88 & 0.02 / 14.88 \\
+CIC-2018 & E-GraphSAGE & 11.05 / 19.45 & 10.07 / 18.15 & 11.05 / 19.45 & 9.59 / 15.51 \\
+CIC-2018 & Autoencoder & 100.00 / 100.00 & 100.00 / 100.00 & 100.00 / 100.00 & 100.00 / 100.00 \\
+CIC-2018 & Isolation Forest & 2.15 / 3.21 & 2.34 / 5.14 & 2.15 / 3.21 & 2.15 / 3.21 \\
+\bottomrule\end{tabular}
+\end{table*}
+\subsection{Fresh temporal samples for external evaluation}
+Our original transfer comparison used 2,958,712 retained flows across three external V3 captures. The first comparison of weighting schemes was prompted by seeing those results. We therefore evaluated new, disjoint samples. All external tests use binary attack labels. We do not map attack families across captures.
+
+We excluded an entire five-minute bin if any of its minutes qualified under the prior 6\% selection rule. We hashed the remaining UTC bin indices with SplitMix64 and offset 20261226. Remainders modulo 100 below three selected ToN-IoT and CSE-CIC-IDS2018 (CIC-2018) bins. On BoT-IoT this gave only three occupied bins. A timestamp-only feasibility amendment increased the limit in steps of three until at least 12 bins qualified. A limit of six produced 14 bins. ToN-IoT contributed 23 and CIC-2018 contributed 36. These choices preceded model scoring.
+
+Chronological cumulative splits at the floors of 25\%, 35\% and 55\% of occupied bins reserved separate local training, development and calibration samples. The remaining bins form the final evaluation. The same boundary and deduplication rules apply as above. We also exclude matches to the original UNSW sample and higher-priority target roles on either the full input fields or those remaining after packet TTL removal. Filters apply separately by width. To isolate changes on identical flows we additionally compare the intersection of test row identifiers.
+
+We carried over the three original UNSW Exploits-omitted graph checkpoints and the corresponding three benign fits of each anomaly detector. We kept the original source transformer and cutoffs. At one minute, the retained test populations were 123,880 attacks and 716 benign flows on BoT-IoT, 24,945 and 5,062 on ToN-IoT, and 1,937 and 107,214 on CIC-2018. Changes relative to the earlier study involve different samples, chronological selection and a stricter overlap filter.
+
+\subsection{A repeated gap and two counterexamples}
+The original BoT-IoT Isolation Forest recall fell from 85.88\% per flow to 16.61\% per eligible minute (Table~\ref{tab:weights}). On new bins the corresponding values were 93.65\% and 19.75\%. This large descriptive gap persisted, but only six new five-minute bins contained attacks. Removing one bin at a time left pooled recall between 0.84\% and 95.76\%. The bootstrap gap interval includes zero (Fig.~\ref{fig:gap}). We cannot treat the observed difference as a stable effect size.
+
+For E-GraphSAGE on CIC-2018, flow recall exceeded minute recall in the original sample (75.15\% versus 30.52\%), but the order reversed in new bins (11.05\% versus 21.23\%). On ToN-IoT the graph FPR also changed direction, from 3.73\% versus 30.50\% to 53.63\% versus 42.33\%. Volume weighting can change an interpretation in either direction. An always-positive detector has a zero gap even though its FPR is 100\%. Agreement of the two rates therefore carries no guarantee of useful decisions.
+
+\subsection{Changing the time boundary}
+The original one-minute filter excluded 46.72\% of selected BoT-IoT attacks and 26.27\% of benign flows. On CIC-2018 the respective losses were 4.10\% and 13.57\%. In the new BoT-IoT test, extending windows from one to five minutes reduced boundary exclusions from 196,477 to 83 before duplicate and overlap removal. Five-minute evaluation retained 320,975 flows compared with 124,596 at one minute.
+
+
+The fixed tabular models score each row separately. On common rows their decisions remained stable. The graph aggregates neighbors within a completed window. On BoT-IoT common rows the graph flagged 20, 16 and 22 benign flows at one minute versus 6, 8 and 9 at five minutes. Yet on all eligible rows the mean FPR rose from 2.70\% to 4.30\%. The changed population and changed graph context can point in opposite directions (Table~\ref{tab:contexts}).
+
+\section{Can local calibration restore detection?}
+We keep the new one-minute test rows fixed. Unless otherwise stated, the original UNSW fits omit Exploits. We use the frozen model weights and preprocessing from the original grouped experiment for each external target. We compare the original cutoff with the same rank rule applied to earlier target benign scores. The graph sees all calibration neighbors, including attacks. Only known benign scores determine the cutoff. This requires trustworthy benign labels. BoT-IoT, ToN-IoT and CIC-2018 supply 737, 3,183 and 63,090 benign calibration flows respectively.
+
+\begin{table*}[!t]\centering\small
+\caption{Binary transfer on new intervals. AUC measures ranking. $R_1$ is empirical recall at at most 1\% test FPR. The next two columns give recall / FPR at operational cutoffs. P is recalibrated precision. Local gives recall / FPR after local training. Rates are percentages averaged across three seeds. UNSW uses ToN-IoT as source.}\label{tab:pol}
+\setlength{\tabcolsep}{2.6pt}\begin{tabular}{llrrrrrr}\toprule
+Target & Detector & AUC & $R_1$ & Source cutoff & Recalibrated & P & Local\\\midrule
+BoT-IoT & E-GraphSAGE & 0.041 & 0.00 & 0.05 / 2.70 & 0.70 / 13.55 & 89.95 & 0.30 / 0.65 \\
+BoT-IoT & Autoencoder & 0.919 & 0.16 & 100.00 / 100.00 & 93.88 / 11.27 & 99.93 & 0.00 / 1.96 \\
+BoT-IoT & Isolation Forest & 0.946 & 77.94 & 93.65 / 22.53 & 93.62 / 12.90 & 99.92 & 0.63 / 3.21 \\
+ToN-IoT & E-GraphSAGE & 0.528 & 0.00 & 55.00 / 53.63 & 7.83 / 10.42 & 75.35 & 0.00 / 0.56 \\
+ToN-IoT & Autoencoder & 0.284 & 1.43 & 100.00 / 100.00 & 1.75 / 1.73 & 82.96 & 0.03 / 0.01 \\
+ToN-IoT & Isolation Forest & 0.339 & 0.00 & 0.02 / 14.88 & 0.00 / 0.61 & 0.00 & 0.33 / 2.37 \\
+CIC-2018 & E-GraphSAGE & 0.343 & 7.71 & 11.05 / 19.45 & 7.73 / 1.15 & 11.58 & 60.40 / 0.52 \\
+CIC-2018 & Autoencoder & 0.468 & 0.95 & 100.00 / 100.00 & 1.08 / 1.27 & 1.52 & 3.58 / 0.74 \\
+CIC-2018 & Isolation Forest & 0.537 & 1.63 & 2.15 / 3.21 & 1.17 / 0.54 & 3.91 & 1.17 / 1.15 \\
+UNSW & E-GraphSAGE & 0.903 & 84.74 & 0.00 / 0.03 & 83.99 / 1.77 & 86.65 & -- \\
+UNSW & Autoencoder & 0.174 & 0.86 & 31.81 / 82.87 & 0.85 / 1.06 & 8.01 & -- \\
+UNSW & Isolation Forest & 0.385 & 0.19 & 13.53 / 19.05 & 0.27 / 1.22 & 2.66 & -- \\
+\bottomrule\end{tabular}\end{table*}
+
+AUROC estimates the probability that an attack outranks a benign flow, giving half credit to ties. For a separate descriptive ROC calculation we allow at most $\lfloor n_b/100\rfloor$ false positives among $n_b$ test benign rows without splitting tied scores. This uses test labels only to describe attainable ranking performance. It supplies no deployable cutoff. Precision is the fraction of alerts that are attacks and is undefined without alerts.
+
+\subsection{Local controls}
+We also refit each method using target training data and its own benign preprocessing. The graph uses all available training families. We spread complete minutes over the training and development periods, aiming for at most 45,000 and 15,000 rows while retaining both classes where available. ToN-IoT has 44,828 training flows including 12,903 attacks. CIC-2018 has 43,922 including 4,523 attacks and no development attacks, so we use graph epoch 30.
+
+BoT-IoT has only four benign examples among 7,425 training flows. We report this failure of support explicitly. In a post hoc check we merged training and development, obtaining 106 benign examples, fixed neural epoch 30 and kept calibration and test unchanged. Recall reached 0.57\%, 0\% and 1.25\% for the graph, autoencoder and forest. These weak controls cannot establish a source training advantage.
+
+On CIC-2018 local graph training reached 60.40\% recall at 0.52\% FPR against 7.73\% at 1.15\% after threshold adjustment alone (Table~\ref{tab:pol}). These rates correspond to about 436 and 960 false positives per 60 occupied sampled minutes. Discontinuous sampling precludes a wall-clock alert forecast. On ToN-IoT the local graph detected no attacks. Local training changes label access, inputs and sample size together.
+
+\subsection{A reverse test}
+We applied the ToN-IoT fits to the later UNSW period, excluding raw matches to ToN-IoT fitting, development and calibration inputs. We used 15,146 earlier UNSW benign scores for recalibration. All 10,048 later attacks enter this binary evaluation. The original graph cutoff missed all attacks despite mean AUROC 0.903. Recalibrated recall reached 98.86\%, 54.45\% and 98.68\% across seeds, with mean FPR 1.77\%. The autoencoder and forest each fell below 1\% recall after recalibration. The directions differ in training labels and time coverage, so this example cannot isolate a causal direction effect.
+
+\section{Why do the scores change?}
+\begin{table*}[!t]\centering\small
+\caption{UNSW fits retrained without packet TTL. Entries give external recall / FPR in percent.}\label{tab:removed}
+\begin{tabular}{llrr}\toprule
+Target & Detector & Source cutoff & Recalibrated\\\midrule
+BoT-IoT & E-GraphSAGE & 5.46 / 86.13 & 0.00 / 0.00 \\
+BoT-IoT & Autoencoder & 100.00 / 100.00 & 31.37 / 7.36 \\
+BoT-IoT & Isolation Forest & 93.69 / 10.66 & 88.77 / 7.26 \\
+ToN-IoT & E-GraphSAGE & 49.09 / 48.22 & 12.57 / 9.84 \\
+ToN-IoT & Autoencoder & 98.54 / 99.98 & 1.69 / 1.63 \\
+ToN-IoT & Isolation Forest & 0.00 / 6.29 & 0.00 / 0.13 \\
+CIC-2018 & E-GraphSAGE & 63.09 / 12.25 & 0.00 / 1.34 \\
+CIC-2018 & Autoencoder & 98.74 / 98.72 & 1.07 / 1.28 \\
+CIC-2018 & Isolation Forest & 1.62 / 0.58 & 1.77 / 0.80 \\
+\bottomrule\end{tabular}\end{table*}
+\subsection{Reconstruction error}
+The four archives have byte-identical feature dictionaries. On benign source calibration and target test flows, recorded durations agree with timestamp differences within one millisecond. This rules out a gross duration scale discrepancy on these rows. Other fields differ sharply. Both directional byte-rate fields are missing or nonfinite on 55.31\% of benign BoT-IoT rows. Both packet TTL fields are zero on 82.26\%, compared with 0.01\% on source calibration. Zero may reflect recording conventions. On CIC-2018, 69.94\% of benign application protocol values are absent from benign source training.
+
+The original autoencoder cutoffs span 0.0328 to 0.0515. Even the smallest observed external benign error across seeds exceeds 0.126. We grouped squared residuals by original field, divided by each row's total error and averaged over benign flows and seeds. Packet TTL accounts for 44.25\%, 35.66\% and 29.62\% on BoT-IoT, ToN-IoT and CIC-2018. These are descriptive shares. After removing both fields and retraining all three methods (Table~\ref{tab:removed}), the autoencoder still flags at least 98\% of benign flows on each target at its source cutoff. TTL alone cannot explain the failure.
+
+\subsection{Source family sensitivity}
+We repeated graph transfer with Fuzzers, Generic and Reconnaissance excluded separately. On BoT-IoT mean recall with the original cutoffs was 0.05\%, 62.78\% and 0.02\%, respectively. Generic omission gave 94.02\%, 93.75\% and 0.58\% across seeds. By comparison, the original Exploits omission gave 0.05\% mean recall on these same rows. A single checkpoint could therefore support very different conclusions. Benign fits are shared across omissions.
+
+\section{Discussion and limitations}
+The most consequential distinction is between weak ordering and a misplaced cutoff. On reverse transfer a new cutoff recovered substantial graph recall. On BoT-IoT the transferred autoencoder ranked attacks above benign flows with mean AUROC 0.920 yet detected only about 0.16\% at the empirical 1\% false-positive budget. With just 716 benign flows this budget permits seven mistakes. A high overall ranking statistic says little about that tail. High precision on attack-dominated samples is also possible for a detector that flags everything.
+
+The new time bins improve coverage within the same laboratories. Source grouping leaves possible destination overlap and shared traffic generators. Purging duplicate inputs can remove legitimate recurring traffic. The original exploratory results motivated the extension, and the plan was recorded locally. Three seeds do not represent independent networks. Missing incident identifiers prevent campaign-level recall estimates. Completed graphs require waiting for the window to close. Stronger evidence would require a separately collected network, independently marked incidents and prospective measurement of analyst workload.
+
+\subsection{How much does one interval matter?}
+Table~\ref{tab:influence} quantifies three comparisons that motivated the fresh samples. Each interval contributes once to the omission analysis. The original BoT-IoT sample had 71 occupied attack bins. Deleting any one left the forest's pooled recall above 80\%. The fresh sample had only six. Its pooled estimate could fall below 1\% even though the estimated weighting gap was larger. The near-zero lower bound on that gap is important when judging whether the original effect has been reproduced.
+
+\begin{table}[!ht]
+\centering\footnotesize
+\caption{Influence of five-minute bins. Gap is flow minus minute in percentage points with a paired 95\% bootstrap range. Omit gives the range of pooled percentages after removing one bin. BoT uses forest recall, ToN graph FPR and CIC graph recall.}
+\label{tab:influence}
+\setlength{\tabcolsep}{2.8pt}
+\begin{tabular}{lrrlr}\toprule
+Sample & Bins & Gap & Range & Omit\\\midrule
+BoT original &71&69.28&[52.19, 76.88]&80.42--87.11\\
+BoT new &6&73.89&[$-0.02$, 76.98]&0.84--95.76\\
+ToN original &286&$-26.77$&[$-30.14$, $-23.32$]&3.27--4.50\\
+ToN new &11&11.31&[1.58, 16.60]&44.32--56.20\\
+CIC original &106&44.63&[20.29, 57.22]&70.92--77.26\\
+CIC new &9&$-10.18$&[$-21.58$, 24.54]&3.64--35.29\\
+\bottomrule\end{tabular}
+\end{table}
+
+The graph FPR gap on ToN-IoT changed sign, with both descriptive ranges excluding zero. By contrast, the new CIC-2018 recall gap spans both signs under resampling. A reversal in point estimates alone is weak evidence for a consistent reversal in other traffic.
+
+\subsection{Interpreting an alarm budget}
+Consider a reviewer who sees only the 83.99\% reverse-transfer recall. At seed 7 the source cutoff produced no alarms at all. After recalibration, 9,933 of 10,048 attacks and 1,986 of 80,506 benign flows triggered alarms. At seed 19 the same procedure caught 5,471 attacks with 467 false alarms. The difference would matter to an analyst even if both models were described by the same mean recall. These counts measure flagged flows. Several flows may belong to one investigation.
+
+\section{Conclusion}
+The two neural models recognized withheld families on later UNSW traffic. None of the three detectors maintained useful recall at a consistent low false-alarm rate across all transfer settings. Reporting both the eligible-minute and flow rates, the low-FPR ranking and a cutoff fixed before testing makes those failures visible.
+
+
+\section*{Data availability statement}
+The four NetFlow V3 datasets are available from the University of Queensland under the terms of the respective records~\cite{unsw,bot,ton,cic}. The versioned verification package~\cite{artifact} contains the protocol, scripts, data identifiers, aggregate confusion counts and score-rank summaries. The package and earlier releases are publicly available from the project repository. Raw traffic, individual predictions and model binaries are excluded. A full refit requires obtaining the original archives separately. Checks of the released aggregates were performed in the authors' environment. Independent replication remains pending.
+
+\section*{Use of AI-assisted tools}
+OpenAI Codex assisted with research design, literature searches, code, experimental execution, analysis, figures, drafting and editing. The authors are responsible for checking the sources, methods and conclusions.
+
+\clearpage\begin{thebibliography}{99}
+\bibitem{ref4}R. Sommer and V. Paxson. Outside the Closed World: On Using Machine Learning for Network Intrusion Detection. IEEE Symposium on Security and Privacy, pp. 305-316, 2010. \url{https://doi.org/10.1109/SP.2010.25}
+\bibitem{dhooge}L. D'hooge, M. Verkerken, T. Wauters, B. Volckaert and F. De Turck. Discovering Non-Metadata Contaminant Features in Intrusion Detection Datasets. IEEE PST, 2022. \url{https://doi.org/10.1109/PST55820.2022.9851974}
+\bibitem{flood}R. Flood, G. Engelen, D. Aspinall and L. Desmet. Bad Design Smells in Benchmark NIDS Datasets. IEEE European Symposium on Security and Privacy, 2024. \url{https://doi.org/10.1109/EuroSP60621.2024.00042}
+\bibitem{xenids}G. Apruzzese, L. Pajola and M. Conti. The Cross-evaluation of Machine Learning-based Network Intrusion Detection Systems. IEEE Transactions on Network and Service Management 19, pp. 5152--5169, 2022. \url{https://doi.org/10.1109/TNSM.2022.3157344}
+\bibitem{cantone}M. Cantone, C. Marrocco and A. Bria. Machine Learning in Network Intrusion Detection: A Cross-Dataset Generalization Study. IEEE Access 12, pp. 144489--144508, 2024. \url{https://doi.org/10.1109/ACCESS.2024.3472907}
+\bibitem{ranges}N. Tatbul, T. J. Lee, S. Zdonik, M. Alam and J. Gottschlich. Precision and Recall for Time Series. 2018. \url{https://doi.org/10.48550/arXiv.1803.03639}
+\bibitem{ref13}University of Queensland. ML-Based NIDS Datasets. \url{https://staff.itee.uq.edu.au/marius/NIDS_datasets/}
+\bibitem{ref12}M. Luay, S. Layeghy, N. Noorbin, M. Sarhan, G. Kulatilleke, N. Moustafa and M. Portmann. Time Matters: Temporal NetFlow Features for ML-Based Network Intrusion Detection. IEEE Access 14, pp. 66899-66913, 2026. \url{https://doi.org/10.1109/ACCESS.2026.3688204}
+\bibitem{unsw}University of Queensland. NF-UNSW-NB15-v3. Dataset. \url{https://rdm.uq.edu.au/files/abd2f5d8-e268-4ff0-84fb-f2f7b3ca3e8f}
+\bibitem{bot}University of Queensland. NF-BoT-IoT-v3. Dataset. \url{https://rdm.uq.edu.au/files/db0187cc-1f78-4215-8e34-303364498866}
+\bibitem{ton}University of Queensland. NF-ToN-IoT-v3. Dataset. \url{https://rdm.uq.edu.au/files/343e2e8c-6e6e-4a0c-813d-a46acea1b7f4}
+\bibitem{cic}University of Queensland. NF-CSE-CIC-IDS2018-v3. Dataset. \url{https://rdm.uq.edu.au/files/4ac221b1-6bd6-42b1-bdf7-03f4fc7efb22}
+\bibitem{ref3}W. W. Lo, S. Layeghy, M. Sarhan, M. Gallagher and M. Portmann. E-GraphSAGE: A Graph Neural Network based Intrusion Detection System for IoT. IEEE/IFIP NOMS, 2022. \url{https://doi.org/10.1109/NOMS54207.2022.9789878}
+\bibitem{ref8}W. W. Lo. E-GraphSAGE reference implementation. Public GitHub repository, Apache-2.0 license. Accessed 30 September 2026. \url{https://github.com/waimorris/E-GraphSAGE}
+\bibitem{ref1}F. T. Liu, K. M. Ting and Z.-H. Zhou. Isolation Forest. IEEE ICDM, pp. 413-422, 2008. \url{https://doi.org/10.1109/ICDM.2008.17}
+\bibitem{ref14}A. N. Angelopoulos and S. Bates. A Gentle Introduction to Conformal Prediction and Distribution-Free Uncertainty Quantification. arXiv 2107.07511, version 6, 2022. \url{https://doi.org/10.48550/arXiv.2107.07511}
+\bibitem{ttl}F. Baker, ed. Requirements for IP Version 4 Routers. RFC 1812, Sec. 5.3.1, 1995. \url{https://doi.org/10.17487/RFC1812}
+\bibitem{artifact}V. Suresh and R. Kumaran J. Detecting Unseen Network Intrusions Across Time and Networks. Code, protocol and verification package, v2.0.0. \url{https://github.com/vki47/zero-day-network-ids/releases/tag/v2.0.0}
+\end{thebibliography}
+\end{document}

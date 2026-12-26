@@ -1,32 +1,36 @@
-# Machine Learning for Unseen Network Intrusions
+# Detecting Unseen Network Intrusions Across Time and Networks
 
-## Current manuscript v1.2.0
+**Vignesh Suresh and Rithish Kumaran J** · Research manuscript · [v2.0.0](VERSION2.md)
 
-[Read the combined study](paper/Extended/Extended_Study.pdf) | [Defense guide](paper/Extended/Defense_Guide.md) | [Verification](TRANSFER.md) | [Release](https://github.com/vki47/zero-day-network-ids/releases/tag/v1.2.0)
+[Read the paper](paper/Study/Manuscript.pdf) · [Plain-language guide](paper/Study/Defense_Guide.md) · [Verify the evidence](VERSION2.md) · [LaTeX source](paper/Study/Manuscript.tex)
 
-The new study compares all three methods on withheld families and separates score ranking from alarm decisions on other networks. It includes both earlier studies below. Independent replication is pending.
+Can a detector recognize attack families it never saw in training? Can it reuse its alarm threshold on another network? We compare three detectors using University of Queensland NetFlow V3 data. A held-out category is a proxy for an unfamiliar attack. These tests do not establish discovery of unknown vulnerabilities.
 
-## Time and window sensitivity · v1.1.0
+## Results from a later UNSW recording
 
-[Read the supplement](paper/Time/Time_Study.pdf) | [Check the numbers](TIME.md) | [Download the release](https://github.com/vki47/zero-day-network-ids/releases/tag/v1.1.0)
+Across four supported categories, 8,842 attack flows and 80,506 benign flows entered the one-minute comparison. Recall is averaged equally over the four withheld families and three seeds. Each family came from only four source addresses.
 
-The later UNSW sample includes 8,842 attacks in the four supported families. Mean held-out recall was 100% for E-GraphSAGE, 100% for the autoencoder and 5.56% for Isolation Forest. Corresponding false-positive rates were 2.52%, 0.78% and 1.07%. The supplement also tests source address separation, longer windows and the influence of busy minutes.
+| Detector | Held-out recall | False-positive rate |
+| --- | ---: | ---: |
+| E-GraphSAGE | 100% | 2.52% |
+| Deep autoencoder | 100% | 0.78% |
+| Isolation Forest | 5.56% | 1.07% |
 
-## Original experiment · v1.0.0
+## Why the test design matters
 
-**Research snapshot v1.0.0** · [15-page manuscript](paper/Combined/Combined_Study.pdf) · [Five-page explanation](paper/Combined/Defense_Guide.pdf) · [Reproduction guide](paper/Combined/README.md)
+On a fresh BoT-IoT sample, Isolation Forest caught 93.65% of attack flows but averaged only 19.75% across minutes containing attacks. Just six five-minute intervals contained attacks. Omitting one interval at a time left pooled recall between 0.84% and 95.76%.
 
-Run `python -B verify_release.py` in this folder with Python 3.10 or later. The default check uses only the Python standard library. It reads the release manifest and aggregate evidence. It never downloads data, loads checkpoints or overwrites study results.
+A graph trained on ToN-IoT detected no attacks on the later UNSW binary test with its original cutoff. A cutoff set on separate earlier benign UNSW flows raised mean recall to 83.99% with 1.77% false positives. The individual seeds varied substantially.
 
-## What the release checks
+## Reproduction
 
-- [Source counts](results/combined/source_counts.csv) cover three detectors, four families, three seeds, two periods and two feature sets.
-- [External results](results/combined/external_means.csv) expose average recall, false positives, seed ranges and minute-bootstrap intervals. [Individual results](results/combined/external_by_seed.csv) include all 81 sample evaluations and 27 pooled rows.
-- [Selection by class](results/combined/selection_by_class.csv) records which flows were excluded at minute boundaries. [Rank sums](results/combined/rank_sums.csv) support recomputing [AUROC](results/combined/ranking.csv) without exposing individual scores.
-- [Protocol](configs/combined_protocol.md) and [checks](results/combined/checks.json) document the scope. The ranking analysis and class-specific audit are exploratory.
+Use Python 3.14 from the Final_Research directory of this checkout or the extracted root of the matching verification ZIP. [Download the verification ZIP](https://github.com/vki47/zero-day-network-ids/releases/download/v2.0.0/NetFlow-verification-v2.0.0.zip) or [check the release files](https://github.com/vki47/zero-day-network-ids/releases/tag/v2.0.0).
 
-This is a research draft. The 15-page paper precedes the v1.0.0 packaging audit. Its references to retained raw data and fitted models describe the authors' local archive. Those files are excluded from distribution. The release includes code and aggregate evidence, subject to the repository's access settings. A successful check does not establish independent replication or validate claims about unseen vulnerabilities.
+```sh
+python -m pip install -r requirements-review.txt
+python -B verify_v2.py
+```
 
-## Earlier experiments
+The archive contains aggregate evidence, code and supporting studies. Raw traffic, per-flow predictions and model binaries are excluded. Independent replication remains pending. The [UQ catalog](https://staff.itee.uq.edu.au/marius/NIDS_datasets/) gives dataset access and terms.
 
-Use [the version guide](paper/README.md) for the earlier studies. Historical instructions, including Word exports and visual comparisons with old drafts, apply to the pre-cleanup commit `09aa80b` in a separate checkout. The old study manifest continues to check 365 artifacts when the companion files are installed. Its original folder guide is preserved as `docs/README_20261208.md`.
+This edition reuses the frozen v1.2.0 experiments. See [earlier versions](paper/README.md), [analysis plan](configs/extension_plan.md) and [full replay instructions](TRANSFER.md). No journal has been selected or submission made.
