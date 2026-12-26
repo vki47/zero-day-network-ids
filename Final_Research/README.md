@@ -1,5 +1,11 @@
 # Machine Learning for Unseen Network Intrusions
 
+## Current manuscript v1.2.0
+
+[Read the combined study](paper/Extended/Extended_Study.pdf) | [Defense guide](paper/Extended/Defense_Guide.md) | [Verification](TRANSFER.md) | [Release](https://github.com/vki47/zero-day-network-ids/releases/tag/v1.2.0)
+
+The new study compares all three methods on withheld families and separates score ranking from alarm decisions on other networks. It includes both earlier studies below. Independent replication is pending.
+
 ## Time and window sensitivity · v1.1.0
 
 [Read the supplement](paper/Time/Time_Study.pdf) | [Check the numbers](TIME.md) | [Download the release](https://github.com/vki47/zero-day-network-ids/releases/tag/v1.1.0)

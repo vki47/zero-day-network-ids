@@ -1,0 +1,10 @@
+dataset,model,seed,epoch,train_n,train_attacks,dev_n,dev_attacks,cal_benign,dim,encoded
+bot,EGraphSAGE,7,2,7425,7421,12971,12869,737,26,26
+bot,EGraphSAGE,19,3,7425,7421,12971,12869,737,26,26
+bot,EGraphSAGE,43,8,7425,7421,12971,12869,737,26,26
+bot,Autoencoder,7,30,7425,7421,12971,12869,737,26,26
+bot,Autoencoder,19,30,7425,7421,12971,12869,737,26,26
+bot,Autoencoder,43,30,7425,7421,12971,12869,737,26,26
+bot,IsolationForest,7,0,7425,7421,12971,12869,737,26,26
+bot,IsolationForest,19,0,7425,7421,12971,12869,737,26,26
+bot,IsolationForest,43,0,7425,7421,12971,12869,737,26,26

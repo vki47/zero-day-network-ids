@@ -1,0 +1,47 @@
+\section{Can local calibration restore detection?}
+We keep the new one-minute test rows fixed. The original UNSW fits omit Exploits. We compare the original cutoff with the same rank rule applied to earlier target benign scores. The graph sees all calibration neighbors, including attacks. Only known benign scores determine the cutoff. This requires trustworthy benign labels. BoT-IoT, ToN-IoT and CIC-2018 supply 737, 3,183 and 63,090 benign calibration flows respectively.
+
+\begin{table*}[!t]\centering\small
+\caption{Binary transfer on new intervals. AUC measures ranking. $R_1$ is empirical recall at at most 1\% test FPR. The next two columns give recall / FPR at operational cutoffs. P is recalibrated precision. Local gives recall / FPR after local training. Rates are percentages averaged across three seeds. UNSW uses ToN-IoT as source.}
+\begin{tabular}{llrrrrrr}\toprule
+Target & Detector & AUC & $R_1$ & Source cutoff & Recalibrated & P & Local\\\midrule
+\input decisions.tex
+\bottomrule\end{tabular}\label{tab:pol}\end{table*}
+
+AUROC estimates the probability that an attack outranks a benign flow, giving half credit to ties. For a separate descriptive ROC calculation we allow at most $\lfloor n_b/100\rfloor$ false positives among $n_b$ test benign rows without splitting tied scores. This uses test labels only to describe attainable ranking performance. It supplies no deployable cutoff. Precision is the fraction of alerts that are attacks and is undefined without alerts.
+
+\subsection{Local controls}
+We also refit each method using target training data and its own benign preprocessing. The graph uses all available training families. We spread complete minutes over the training and development periods, aiming for at most 45,000 and 15,000 rows while retaining both classes where available. ToN-IoT has 44,828 training flows including 12,903 attacks. CIC-2018 has 43,922 including 4,523 attacks and no development attacks, so we use graph epoch 30.
+
+BoT-IoT has only four benign examples among 7,425 training flows. We report this failure of support explicitly. In a post hoc check we merged training and development, obtaining 106 benign examples, fixed neural epoch 30 and kept calibration and test unchanged. Recall reached 0.57\%, 0\% and 1.25\% for the graph, autoencoder and forest. These weak controls cannot establish a source training advantage.
+
+On CIC-2018 local graph training reached 60.40\% recall at 0.52\% FPR against 7.73\% at 1.15\% after threshold adjustment alone (Table~\ref{tab:pol}). These rates correspond to about 436 and 960 false positives per 60 occupied sampled minutes. Discontinuous sampling precludes a wall-clock alert forecast. On ToN-IoT the local graph detected no attacks. Local training changes label access, inputs and sample size together.
+
+\subsection{A reverse test}
+We applied the ToN-IoT fits to the later UNSW period, excluding raw matches to ToN-IoT fitting, development and calibration inputs. We used 15,146 earlier UNSW benign scores for recalibration. All 10,048 later attacks enter this binary evaluation. The original graph cutoff missed all attacks despite mean AUROC 0.903. Recalibrated recall reached 98.86\%, 54.45\% and 98.68\% across seeds, with mean FPR 1.77\%. The autoencoder and forest each fell below 1\% recall after recalibration. The directions differ in training labels and time coverage, so this example cannot isolate a causal direction effect.
+
+\section{Why do the scores change?}
+\begin{table*}[!t]\centering\small
+\caption{UNSW fits retrained without packet TTL. Entries give external recall / FPR in percent.}
+\begin{tabular}{llrr}\toprule
+Target & Detector & Source cutoff & Recalibrated\\\midrule
+\input removed.tex
+\bottomrule\end{tabular}\end{table*}
+\subsection{Reconstruction error}
+The four archives have byte-identical feature dictionaries. On benign source calibration and target test flows, recorded durations agree with timestamp differences within one millisecond. This rules out a gross duration scale discrepancy on these rows. Other fields differ sharply. Both directional byte-rate fields are missing or nonfinite on 55.31\% of benign BoT-IoT rows. Both packet TTL fields are zero on 82.26\%, compared with 0.01\% on source calibration. Zero may reflect recording conventions. On CIC-2018, 69.94\% of benign application protocol values are absent from benign source training.
+
+The original autoencoder cutoffs span 0.0328 to 0.0515. Even the smallest observed external benign error across seeds exceeds 0.126. We grouped squared residuals by original field, divided by each row's total error and averaged over benign flows and seeds. Packet TTL accounts for 44.25\%, 35.66\% and 29.62\% on BoT-IoT, ToN-IoT and CIC-2018. These are descriptive shares. After removing both fields and retraining all three methods, the autoencoder still flags at least 98\% of benign flows on each target at its source cutoff. TTL alone cannot explain the failure.
+
+\subsection{Source family sensitivity}
+We repeated graph transfer with Fuzzers, Generic and Reconnaissance excluded separately. On BoT-IoT mean recall with the original cutoffs was 0.05\%, 62.78\% and 0.02\%, respectively. Generic omission gave 94.02\%, 93.75\% and 0.58\% across seeds. A single checkpoint could therefore support very different conclusions. Benign fits are shared across omissions.
+
+\section{Discussion and limitations}
+The most consequential distinction is between weak ordering and a misplaced cutoff. On reverse transfer a new cutoff recovered substantial graph recall. On BoT-IoT the transferred autoencoder ranked attacks above benign flows with mean AUROC 0.920 yet detected only about 0.16\% at the empirical 1\% false-positive budget. With just 716 benign flows this budget permits seven mistakes. A high overall ranking statistic says little about that tail. High precision on attack-dominated samples is also possible for a detector that flags everything.
+
+The new time bins improve coverage within the same laboratories. Source grouping leaves possible destination overlap and shared traffic generators. Purging duplicate inputs can remove legitimate recurring traffic. The original exploratory results motivated the extension, and the plan was recorded locally. Three seeds do not represent independent networks. Missing incident identifiers prevent campaign-level recall estimates. Completed graphs require waiting for the window to close. Stronger evidence would require a separately collected network, independently marked incidents and prospective measurement of analyst workload.
+
+\section{Conclusion}
+The two neural models recognized withheld families on later UNSW traffic. None of the three detectors maintained useful recall at a consistent low false-alarm rate across all transfer settings. Reporting both the eligible-minute and flow rates, the low-FPR ranking and a cutoff fixed before testing makes those failures visible.
+
+\section{Availability and disclosure}
+Research draft v1.2.0 includes the earlier supplements, scripts, minute counts and rank summaries at \url{https://github.com/vki47/zero-day-network-ids/releases/tag/v1.2.0}. Access follows repository permissions. Full training requires separate UQ archives. Checks were performed in the same environment. Independent replication remains pending. OpenAI Codex assisted with design, implementation, analysis, figures and writing. Human authors remain responsible for verifying the manuscript and disclosures.
