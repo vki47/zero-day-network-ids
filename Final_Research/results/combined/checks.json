@@ -1,0 +1,9 @@
+{
+  "protocol_sha256": "eee592a34bb09896381b71f2a5a7a904a124d1f04f8b5f0fc965a9eb8deb4319",
+  "ttl_rows": 72,
+  "ttl_prior_matches": 16,
+  "external_block_rows": 81,
+  "external_prior_count_matches": 2,
+  "pooled_seed_rows": 27,
+  "passed": true
+}

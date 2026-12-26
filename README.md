@@ -1,26 +1,41 @@
-# NetFlow benchmark shortcuts and threshold transfer
+# Machine Learning for Unseen Network Intrusions
 
-A single split on minimum packet time-to-live (TTL) caught every held-out attack in four supported families with zero false alarms among 10,543 benign flows. Each family appeared in only three test minutes. After retraining without either packet TTL field, the graph model and random forest still achieved perfect recall on those families.
+**Benchmark shortcuts and cross-dataset generalization**
 
-The frozen thresholds failed on a separate BoT-IoT capture. The graph detector missed all 96,406 retained attacks. The autoencoder flagged every flow, including all 595 benign flows. The within-capture results alone cannot establish zero-day detection in a new network.
+Vignesh Suresh and Rithish Kumaran J · Research draft · [v1.0.0 release](https://github.com/vki47/zero-day-network-ids/releases/tag/v1.0.0)
 
-## Read the papers
+[Read the paper](Final_Research/paper/Combined/Combined_Study.pdf) · [Plain-language guide](Final_Research/paper/Combined/Defense_Guide.pdf) · [Verify the results](Final_Research/paper/Combined/README.md) · [LaTeX source](Final_Research/paper/Combined/Combined_Study.tex)
 
-| Draft | What it covers |
-| --- | --- |
-| **[Current NetFlow audit](Final_Research/paper/Followup/NetFlow_Audit.pdf)** · 3 pages | TTL removal, host holdouts, target-trained controls and frozen transfer |
-| [Earlier full study](Final_Research/paper/Revision_20261208/Revised_IEEE_Paper.pdf) · 12 pages | Methods, model comparisons and sensitivity analyses |
+We tested whether detectors recognize attack families withheld during training and whether their alarm cutoffs still work on other traffic. A family is a dataset category. This experiment makes no claim about discovering new software vulnerabilities.
 
-[Paper sources and version guide](Final_Research/paper/README.md) · [Research presentation](Presentations/Research_20261027/SRM_Research_Presentation.pptx)
+## Main findings
 
-## Check the evidence
+On the UNSW primary test, E-GraphSAGE and the autoencoder detected every withheld attack in the four supported families. Each family occurred in only three test minutes. A one-feature rule on minimum packet time-to-live matched that recall with no observed false alarms. After removing both packet TTL fields and retraining, E-GraphSAGE retained perfect recall.
 
-- Read the [frozen protocol](Final_Research/configs/followup_protocol.md) and [aggregate results](Final_Research/results/followup/).
-- Inspect the [score checks](Final_Research/results/followup/score_verification.json) and [same-machine replay record](Final_Research/qa/followup_replay.json). Independent replication remains pending.
-- Follow the [reproduction guide](Final_Research/docs/FOLLOWUP_REPLAY.md) for archive requirements and the raw-data workflow.
+The same source-calibrated decision rules behaved differently on other captures. Each cell below shows **attack recall / benign false-positive rate**, in percent. Higher recall and lower false-positive rates are desirable.
 
-The repository includes the follow-up code, manuscript and tables. The two local review archives contain per-flow scores and historical artifacts needed for exact replay. They are excluded from Git. The availability statement in the frozen manuscript predates this repository update.
+| V3 target | E-GraphSAGE | Deep autoencoder | Isolation Forest |
+| --- | ---: | ---: | ---: |
+| BoT-IoT | 0.00 / 0.82 | 100 / 100 | 85.88 / 23.45 |
+| ToN-IoT | 13.55 / 3.73 | 100 / 100 | 1.50 / 17.04 |
+| CSE-CIC-IDS2018 | 75.15 / 14.02 | 100 / 100 | 0.24 / 3.73 |
 
-## Earlier work
+These are means across three seeds after pooling three disjoint samples per capture. The external task measures all retained attacks. It differs from within-source held-out-family recall. The analysis covers 2,958,712 retained flows across 817 minutes. [Counts, uncertainty and sample exclusions](Final_Research/results/combined/)
 
-The [revision notes](Final_Research/docs/REVISION_20261208.md) and [cleanup record](Final_Research/docs/CLEANUP_20261208.md) describe the earlier snapshot. Historical paths remain intact for scripts and manifests.
+## Check the release
+
+With Python 3.10 or later, from the repository root run
+
+```sh
+python -B Final_Research/verify_release.py
+```
+
+The [standalone verification ZIP](https://github.com/vki47/zero-day-network-ids/releases/download/v1.0.0/NetFlow-verification-v1.0.0.zip) has the same checker at its root. No packages or network access are required for the default check. The [reproduction guide](Final_Research/paper/Combined/README.md) covers bootstrap recalculation, rebuilding the PDFs and regenerating experimental results.
+
+## Research record
+
+- [Analysis plan](Final_Research/configs/combined_protocol.md) and [version history](Final_Research/paper/README.md)
+- [Source code](Final_Research/src/) and [dependencies](Final_Research/requirements.txt)
+- [Release notes and limitations](Final_Research/RELEASE.md)
+
+Raw traffic, per-flow predictions, model binaries and private review packages are excluded. The [University of Queensland catalog](https://staff.itee.uq.edu.au/marius/NIDS_datasets/) supplies the original datasets and applicable terms. Independent replication remains pending.

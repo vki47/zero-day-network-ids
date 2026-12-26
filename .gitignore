@@ -40,3 +40,8 @@ Thumbs.db
 # Local review packages and per-flow exports
 /Release_Packages/
 /Final_Research/results/followup/*.csv.gz
+/Final_Research/results/combined/*.csv.gz
+
+# Generated resumable fit caches. Consolidated metrics and costs remain versioned.
+/Final_Research/results/*_cost.json
+/Final_Research/results/*_metrics.json

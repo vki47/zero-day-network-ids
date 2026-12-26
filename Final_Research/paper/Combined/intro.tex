@@ -1,0 +1,21 @@
+\title{Machine Learning for Unseen Network Intrusions\\[3pt]\large Benchmark Shortcuts and Cross-Dataset Generalization}
+\author{\IEEEauthorblockN{Vignesh Suresh and Rithish Kumaran J}}
+\begin{document}
+\maketitle
+\begin{abstract}
+Can an intrusion detector recognize attacks from a family excluded during training, and does the same alarm rule remain useful elsewhere? We compare E-GraphSAGE, a deep autoencoder and Isolation Forest on 93,703 retained NF-UNSW-NB15-v3 flows. At a nominal 1\% false-positive target, mean recall across four supported held-out families reaches 100\%, 100\% and 2.14\%, respectively. Each family occurs in only three primary-test minutes. A single split on minimum packet time-to-live detects every supported attack without a false alarm. After removing both packet time-to-live fields and retraining, graph recall remains 100\% and autoencoder recall falls to 94.59\%. We then apply nine frozen source checkpoints to 2,958,712 retained flows across three other NetFlow V3 captures. E-GraphSAGE recall varies from 0\% on BoT-IoT to 75.15\% on CSE-CIC-IDS2018. The autoencoder flags every flow. Isolation Forest reaches 85.88\% recall on BoT-IoT but only 0.24\% on CSE-CIC-IDS2018. Score ordering and alarm rates can deteriorate separately. Within-capture family exclusion alone provides limited evidence for deploying a detector with its original threshold.
+\end{abstract}
+\begin{IEEEkeywords}
+network intrusion detection, held-out attack families, E-GraphSAGE, autoencoder, Isolation Forest, NetFlow, threshold transfer
+\end{IEEEkeywords}
+
+\section{Introduction}
+A network defender must recognize attacks that were absent from training while keeping the number of false alarms manageable. A test can make an attack unfamiliar in several ways. It can withhold the attack's family, move forward in time or change the network on which traffic was collected. Success in one setting need not predict success in the others.
+
+Our original objective is to compare three approaches to detecting unseen families. Isolation Forest isolates unusual observations through random partitions \cite{ref1}. A deep autoencoder measures how well a model of benign traffic can reconstruct a flow \cite{ref2}. E-GraphSAGE combines flow attributes and endpoint neighborhoods and learns from labeled examples of known attacks \cite{ref3}. We use the same test flows and nominal false-positive target while making this difference in supervision explicit.
+
+Here, an unseen family is a dataset label excluded from training, checkpoint selection and calibration. Other attacks can still share hosts, traffic patterns and infrastructure with the omitted family. This experiment gives no direct evidence about exploits of previously unknown vulnerabilities.
+
+Two detectors achieved perfect recall on the four best-supported families. To interpret that result, we ask three questions. (1) How many benign flows trigger alarms when we change the evaluation period? (2) Can a single feature reproduce the result, and what remains after retraining without it? (3) Do the trained detectors preserve attack ranking and useful alarm rates on other networks?
+
+We connect the original family comparison to three tests of its interpretation. We examine how much traffic actually supports the result, compare paired fits with and without packet time-to-live (TTL), and transfer the original decision rules without target fitting. Reporting the same three detectors across these settings reveals a change in their relative performance that a within-capture ranking alone would miss.

@@ -1,6 +1,9 @@
-# Papers in reading order
+# Manuscripts and versions
 
-1. **[When One TTL Split Matches a Graph Detector](Followup/NetFlow_Audit.pdf)** (3 pages). Start here for the current conclusions, packet TTL ablation, source-host holdouts and frozen checkpoint tests. [LaTeX source](Followup/NetFlow_Audit.tex)
-2. **[An Audit of Unseen-Family Detection and Threshold Transfer in NetFlow Traffic](Revision_20261208/Revised_IEEE_Paper.pdf)** (12 pages). Use this earlier study for the experimental design, baseline comparisons and sensitivity analyses. [LaTeX source](Revision_20261208/Revised_IEEE_Paper.tex)
+| Version | Use |
+| --- | --- |
+| [Combined study v1.0.0](Combined/Combined_Study.pdf) | Current 15-page draft with all three detectors, TTL retraining, and frozen transfer across three V3 captures. [Editable source](Combined/Combined_Study.tex) and [guide](Combined/Defense_Guide.pdf). |
+| [Earlier follow-up](Followup/NetFlow_Audit.pdf) | Historical three-page audit with a single BoT-IoT sample and two checkpoints. |
+| [Earlier full study](Revision_20261208/Revised_IEEE_Paper.pdf) | Historical 12-page source study, V1 comparisons and frozen manifest. |
 
-These drafts describe overlapping experiments. The shorter audit extends the longer study. The files named Final_Draft, IEEE_Formatted_Paper and Publication_Review_Ready are historical versions retained for reproducibility.
+These reports overlap. Cite the version actually analyzed. For the original course draft, Word exports and earlier layout checks, use the [pre-cleanup snapshot](https://github.com/vki47/zero-day-network-ids/tree/09aa80b9312283a5d690308bce87786e1e7ee991).

@@ -1,0 +1,4 @@
+dataset,block,selected,crossing,duplicates,overlap,retained,minutes,attacks
+NF-ToN-IoT-v3,0,383913,1166,4554,0,378193,91,160811
+NF-ToN-IoT-v3,1,475280,1202,3373,0,470705,113,210295
+NF-ToN-IoT-v3,2,474498,1312,3943,0,469243,122,210184

@@ -8,6 +8,9 @@ manifest = json.loads((root / "paper/Revision_20261208/Revision_Manifest.json").
 failed = []
 for record in manifest["records"]:
     p = root / record["path"]
+    # Only the historical folder guide moved. Verify its original bytes.
+    if record['path']=='README.md' and (root/'docs/README_20261208.md').exists():
+        p=root/'docs/README_20261208.md'
     if not p.is_file() or p.stat().st_size != record["bytes"]:
         failed.append(record["path"])
         continue

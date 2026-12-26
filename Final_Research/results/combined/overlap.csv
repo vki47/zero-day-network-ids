@@ -1,0 +1,11 @@
+view,partition,n,overlap,attacks
+full,train,44820,0,0
+full,development,9716,0,0
+full,calibration,10142,0,0
+full,test,10905,0,0
+full,later,18120,0,0
+reduced,train,44820,0,0
+reduced,development,9716,0,0
+reduced,calibration,10142,0,0
+reduced,test,10905,0,0
+reduced,later,18120,0,0

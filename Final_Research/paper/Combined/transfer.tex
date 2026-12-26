@@ -1,0 +1,48 @@
+\subsection{Can a model trained on the target recognize these rows?}
+Poor source transfer could reflect weak signal in the target features. We tested that explanation on the same V1 test row IDs. A separate seed-7 forest used 200 trees with balanced weights and minimum leaf size 10. We assigned retained IDs divisible by ten to supervised target training (4,460 ToN-IoT and 20,610 CIC-2018 flows). Remaining calibration IDs ending in five supplied 1,073 and 19,247 benign observations, respectively. The target transformer used only normal training flows. These controls use labels from the target and therefore have a different information budget.
+
+On ToN-IoT the seed-7 source forest had 99.37\% recall and 95.58\% FPR. The local forest achieved 95.35\% recall with 0.55\% FPR. On CIC-2018, the corresponding values were 99.02\% and 98.96\% for the source forest, compared with 84.04\% and 0.90\% locally. Target-only training improved average precision from 0.599 to 0.999 and from 0.030 to 0.882. The shared fields thus contain useful information under a within-target split. This comparison does not estimate the benefit of adding source data to a target-trained model.
+
+\section{Transfer of the three original detectors}
+\subsection{Frozen checkpoints and sampling rules}
+The reduced V1 schema cannot evaluate the original graph and reconstruction models. We therefore use the V3 releases of BoT-IoT, ToN-IoT and CSE-CIC-IDS2018 from UQ \cite{ref13,ref12}. The latter archive names its CSV NF-CICIDS2018-v3. We use the same 47 input fields and 117-dimensional source transformer. No target observation fits a model or changes its threshold. The target task is binary detection across all attack labels. It is distinct from the source task of recognizing one excluded family. A V1 and V3 export from the same collection do not count as separate networks.
+
+We selected the Exploits-omitted checkpoint series to extend the earlier seed-7 test. For E-GraphSAGE this fixes the omitted family. For the two benign-only methods it selects the corresponding files from equivalent family copies. We use seeds 7, 19 and 43, each with its original 1\% source calibration cutoff. An initial BoT-IoT result for the graph and autoencoder was known before this extension. The expanded analysis plan was recorded locally before scoring the added samples. It was neither externally registered nor blind to earlier results.
+
+For each capture, we hash each start minute (Unix milliseconds divided by 60,000 and rounded down) using SplitMix64 with offset 20261211. Remainders modulo 100 of 0--1, 2--3 and 4--5 define three disjoint sets of minutes. These are samples spread over time, not chronological periods. We exclude flows that reach the next minute, exact duplicate records and raw modeled-feature matches to the retained UNSW sample. We construct one graph per retained minute. Thus no graph is split between samples. The protocol conditions evaluation on short flows and can exclude a substantial portion of the selected traffic.
+
+\begin{table*}[!t]
+\centering\small
+\caption{V3 transfer populations. The first four counts after the dataset name refer to flows. The last three columns count retained minutes with any traffic, attacks and benign traffic. A minute can contain both.}
+\label{tab:population}
+\begin{tabular}{lrrrrrrr}
+\toprule
+Capture & Selected & Cross boundary & Duplicates & Retained & All & Attack & Benign\\\midrule
+\input support_rows.tex
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\subsection{Aggregation and uncertainty}
+For each seed we pool true positives and attack flows over the three blocks before division, and do the same for false positives and benign flows. We average these rates across seeds. For descriptive intervals we sum minute-level counts averaged across seeds, resampling whole minutes with replacement 1,000 times per capture. The same draws apply to each detector. We report the 2.5th and 97.5th percentiles over draws with the relevant class present. These intervals describe sampling variation within the retained minutes. They omit training uncertainty, campaign dependence and variation across sites. All 1,000 pooled draws per capture contained both classes. The separate seed ranges describe sensitivity to fitting randomness on fixed data.
+
+\begin{table*}[!t]
+\centering\small
+\caption{Frozen V3 detectors. Each rate is the mean over three seeds in percent. Brackets give descriptive minute-bootstrap intervals. The two range columns give the minimum and maximum individual seed rates.}
+\label{tab:transfer}
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{llrrrr}
+\toprule
+Capture & Detector & Recall [interval] & Seed range & FPR [interval] & Seed range\\\midrule
+\input transfer_rows.tex
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{figure*}[!t]
+\centering\includegraphics[width=.97\textwidth]{external.pdf}
+\caption{Attack recall and benign false-positive rates across the three disjoint samples per V3 capture. Small marks represent three-seed means for individual samples. Diamonds pool flows before averaging across seeds. Marks can coincide. High recall and low false-positive rates are desirable.}
+\label{fig:external}
+\end{figure*}
+
+\input{interpretation}

@@ -1,0 +1,27 @@
+\subsection{Can the original detectors recover without packet TTL?}
+The time-to-live (TTL) field in an IPv4 packet limits how far the packet can travel. Routers decrement it during forwarding \cite{ttl}. A flow's minimum and maximum packet TTL can therefore reflect the starting value chosen by the sender and the path to the observation point. On the primary test, all 10,543 benign flows had a minimum of at most 61 and all 362 attack flows exceeded 61. Of those attacks, 346 belonged to the four supported families. A rule that works in this sample has no general interpretation as a malicious TTL value.
+
+We removed both packet TTL fields from the 47 raw model inputs. DNS answer TTL describes the lifetime of a cached record and stayed in the model. We refitted the benign-only transformer, retrained the three detectors with the original settings, selected checkpoints on development data and recalibrated on the same benign calibration rows. We ran three seeds and four held-out families. The two benign-only methods each require three fits and the supervised method requires twelve. We compare 18 new fits with the corresponding full-feature results, keeping the original partitions and exclusions fixed.
+
+\begin{table*}[!t]
+\centering
+\caption{Paired retraining after removing both packet TTL fields. Entries are percentages averaged over the same four families and three seeds. Recall refers to the omitted family.}
+\label{tab:ablate}
+\small
+\begin{tabular}{llrrrr}
+\toprule
+&&\multicolumn{2}{c}{Primary test}&\multicolumn{2}{c}{Later traffic}\\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+Detector & Packet TTL & Recall & False positives & Recall & False positives\\
+\midrule
+\input ttl_rows.tex
+\bottomrule
+\end{tabular}
+\end{table*}
+
+Table~\ref{tab:ablate} reports the paired results. E-GraphSAGE retained perfect recall in both periods without packet TTL. Its later FPR increased from 11.04\% to 11.53\%. The autoencoder lost 5.41 percentage points of primary recall and 3.01 points later. Isolation Forest remained below 3\% in both periods. These changes describe what retraining can recover. Other inputs may substitute for the removed fields. We cannot infer which features produced any original prediction. In a separate seed-7 control, the fixed random forest also retained 100\% primary recall without packet TTL.
+
+\subsection{How much independent attack traffic supports the result?}
+We assigned each source IPv4 address to one of five groups by taking the first eight bytes of its SHA-256 digest as a big-endian integer modulo five. For each family and group, a seed-7 random forest with the full feature set excluded the family and the source group from training. Calibration excluded that source group. Each primary flow was evaluated by a forest trained without its source group. The pooled predictions within each family gave a four-family mean recall of 100\% and mean FPR of 1.37\%.
+
+Of 24 primary source addresses, only four contributed Exploits, three Fuzzers, four Generic and four Reconnaissance. Each family occurred in just three minutes. A source could still occur as a destination, and destination hosts could recur. These restrictions explain why hundreds of successful detections yield limited evidence about a new campaign. The source-address test applies only to the forest.

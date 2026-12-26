@@ -1,0 +1,4 @@
+dataset,block,selected,crossing,duplicates,overlap,retained,minutes,attacks
+NF-BoT-IoT-v3,0,177538,80537,0,0,97001,33,96406
+NF-BoT-IoT-v3,1,390026,248951,0,0,141075,32,140390
+NF-BoT-IoT-v3,2,502259,169885,0,0,332374,26,332183

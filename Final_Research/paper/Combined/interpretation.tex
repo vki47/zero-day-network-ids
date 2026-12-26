@@ -1,0 +1,25 @@
+\subsection{Which results persisted across captures?}
+Across the nine samples, 2,958,712 flows remained in 817 minutes (Table~\ref{tab:population}). The overlap check found no exact modeled-feature matches to the retained source. On BoT-IoT 499,373 of 1,069,823 selected flows crossed a minute boundary, compared with 3,680 of 1,333,691 on ToN-IoT. The retained populations therefore differ both in traffic composition and in how strongly the time rule filters them.
+
+\textit{E-GraphSAGE.} Each of the three graph checkpoints missed all 568,979 retained BoT-IoT attacks. They flagged 8, 14 and 14 of 1,471 benign flows. This reproduces the initial seed-7 observation of zero detections among 96,406 attacks in the first sample and extends it to two other samples. On ToN-IoT, mean recall rose to 13.55\% among 581,290 attacks with 3.73\% FPR among 736,851 benign flows. On CIC-2018 the model detected 75.15\% of 145,351 attacks at a cost of 14.02\% FPR among 924,770 benign flows (Table~\ref{tab:transfer}). The mean over seeds for individual CIC-2018 samples ranged from 64.36\% to 80.43\% recall. The BoT-IoT result alone would obscure this variation.
+
+\textit{Deep autoencoder.} Every external score exceeded its corresponding source cutoff, for all three seeds. All 1,663,092 benign flows therefore generated alarms at each seed. For example, the seed-7 cutoff was 0.0515, below even the smallest score on BoT-IoT (0.3124), ToN-IoT (0.1860) or CIC-2018 (0.1099). Perfect recall here carries no selective information. On BoT-IoT alone a detector flagging every flow would have 99.74\% precision because so few retained flows are benign.
+
+\textit{Isolation Forest.} This detector had the lowest primary recall on UNSW, yet it detected 85.88\% of BoT-IoT attacks with 23.45\% FPR. Its sample-level mean FPR varied from 15.13\% to 60.21\% (Fig.~\ref{fig:external}). On ToN-IoT seed variation was substantial even on the same flows. The three forests raised 5,973, 318,869 and 51,905 false alarms. The mean FPR of 17.04\% conceals a range of 0.81\% to 43.27\%. On CIC-2018 recall fell to 0.24\%.
+
+\subsection{Did scores retain useful ordering?}
+After observing the extreme alarm rates, we calculated the area under the receiver operating characteristic curve (AUROC) from the same pooled scores. This exploratory check estimates the fraction of attack--benign pairs for which the attack scores higher, counting ties as half. We kept the source score direction and checked the values against the rank-sum formula. Table~\ref{tab:rank} averages three seed values per cell.
+
+\begin{table}[!t]
+\centering\small
+\caption{Exploratory mean AUROC for V3 transfer. A value of 0.5 represents chance ordering.}
+\label{tab:rank}
+\begin{tabular}{lrrr}
+\toprule
+Detector & BoT-IoT & ToN-IoT & CIC-2018\\\midrule
+\input ranking_rows.tex
+\bottomrule
+\end{tabular}
+\end{table}
+
+The autoencoder ranked attacks above benign flows in about 83\% of pairs on BoT-IoT despite flagging everything. The same cutoff failure on ToN-IoT and CIC-2018 coexisted with worse-than-chance ordering. Changing a cutoff preserves the order of scores. A high AUROC alone also gives no guarantee of adequate recall at 1\% FPR. These contrasts motivate reporting both the actual alarm decisions and a ranking measure before considering adaptation.
