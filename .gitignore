@@ -36,3 +36,7 @@ Thumbs.db
 
 # Historical temporary download URLs are not needed to reproduce acquisition
 /Final_Research/references/dataset_metadata.json
+
+# Local review packages and per-flow exports
+/Release_Packages/
+/Final_Research/results/followup/*.csv.gz

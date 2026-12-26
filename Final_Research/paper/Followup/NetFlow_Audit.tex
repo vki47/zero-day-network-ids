@@ -1,0 +1,95 @@
+\documentclass[conference]{IEEEtran}
+\usepackage[T1]{fontenc}
+\usepackage{booktabs,xurl}
+\usepackage[hidelinks]{hyperref}
+\input{measurements}
+\title{When One TTL Split Matches a Graph Detector\\
+A NetFlow Audit of Held-Out Families and Threshold Transfer}
+\author{\IEEEauthorblockN{Vignesh Suresh and Rithish Kumaran J}}
+\begin{document}
+\maketitle
+\begin{abstract}
+A decision stump on minimum packet time-to-live (TTL) detects every held-out flow from four supported attack families in the primary NF-UNSW-NB15-v3 test, with zero alarms among 10,543 benign flows. Each family occurs in just three test minutes. We ask whether other models need these fields and whether their calibrated thresholds survive a change of capture. After both packet TTL fields are removed and models are retrained, the graph classifier and random forest retain perfect primary family recall, while autoencoder recall falls to 94.59\%. A source-address holdout also retains perfect forest recall. On a separate BoT-IoT capture, the frozen source graph checkpoint detects \GraphRecall\% of retained attack flows at \GraphFpr\% benign false positives. The autoencoder detects \AutoRecall\% at \AutoFpr\%. On two further captures, target-trained tabular controls substantially improve on source-trained forests on identical test rows. These results quantify how easily detectors can saturate a within-capture comparison and how their operating points change elsewhere.
+\end{abstract}
+
+\section{Research question}
+How much evidence does perfect recall provide when a single routing-related field produces the same result? D'hooge et al.\ identified strong across-class separation from source TTL, destination TTL and a TTL-derived state count in the original UNSW-NB15 representation~\cite{dhooge}. We extend that observation to a different flow export and ask three questions. Does a decision stump match the graph detector? Can the same detectors recover their performance without those fields? What happens to their source-calibrated thresholds on other captures? A withheld family is a dataset label. Its flows may share infrastructure, endpoints and generation procedures with training attacks.
+
+A recent preprint by Rayamajhi compares target-only training with few-shot adaptation on twelve directed NetFlow V3 dataset pairs~\cite{transfer}. Our target-trained controls address the narrower question of whether the retained V1 test rows carry learnable signal. The full-schema test asks a different question: how do the original graph and reconstruction checkpoints behave in complete target minutes when the source thresholds remain fixed?
+
+\section{Source experiment}
+The University of Queensland distributes the NetFlow exports~\cite{uq,luay}. The UNSW source archive has 2,365,424 flows. A label-independent hash selects approximately 5\% of start-time minutes. After exact duplicate removal, exclusion of flows crossing the minute boundary and removal of 24,604 cross-partition modeled-feature duplicates, 93,703 flows remain. Of 77 retained minutes, the latest 16 form the temporal stress test. The earlier minutes form disjoint training, development, calibration and primary-test sets of 33, 9, 9 and 10 minutes. The primary test has 10,905 flows, including 362 attacks. Results describe this filtered population.
+
+Each supervised fold excludes one attack family from training, development and calibration graph context. Four families have at least 20 primary-test flows: Exploits (97), Fuzzers (174), Generic (33) and Reconnaissance (42). DoS has 11, Shellcode three, Backdoor and Worms one each, and Analysis zero. We average held-out recall over the four supported families, with equal weight per family. Benign test flows recur across folds. Model seeds share the same data.
+
+A transformer fitted to benign training traffic encodes service categories and scales signed-log numeric features. Addresses define graph connectivity. The 47 modeled fields exclude addresses, absolute timestamps, labels and source port. E-GraphSAGE~\cite{lo} aggregates flow attributes over neighbors in each completed minute and scores ordered pairs of final node embeddings. Parallel flows in a directed pair receive the same score. All 1,099 primary-test pair-minute groups contain a single binary label. This compatibility limits what the graph result tells us about mixed traffic between the same endpoints.
+
+The graph and edge-only multilayer perceptron (MLP) use known attack labels. The autoencoder fits benign flows and scores reconstruction error. Neural checkpoints are selected over 30 epochs using known-attack development average precision (AP) for classifiers and benign reconstruction error for the autoencoder. With $n$ benign calibration scores, the model flags scores strictly above the order statistic at rank $\lceil0.99(n+1)\rceil$. This targets a nominal 1\% false-positive rate (FPR). Observed FPR counts the fraction of benign test flows flagged.
+
+\section{Does the model need packet TTL?}
+A balanced decision stump was fitted to each raw numeric field on training data. Known-attack development AP selected the field within each fold. All four selected \texttt{MIN\_TTL} at 61. The calibrated stump detected all 346 supported held-out flows with zero primary false positives. Later, mean held-out recall was 99.26\%, with four false positives among 16,419 benign flows. TTL can encode route or endpoint properties. These observations do not identify which physical factor produced the separation.
+
+Full-feature graph and autoencoder models achieved 100\% primary and later macro recall across three seeds. Mean graph FPR rose from 0.14\% to 11.04\%. The later autoencoder FPR was 1.10\%. A separately trained degree-preserving rewired graph also saturated primary recall. Removing all labeled attack context from the frozen graph changed later FPR from 11.04\% to 11.03\%. A rolling threshold with oracle access to preceding benign labels yielded 11.71\%. Attack-edge presence alone accounts for little of the observed shift.
+
+\begin{table}[t]
+\caption{Paired packet-TTL ablation, seed 7. Recall (R) and FPR (F) are four-family macro percentages.}
+\centering\small\begin{tabular}{llrrrr}\toprule
+& & \multicolumn{2}{c}{Primary} & \multicolumn{2}{c}{Later}\\
+Model & View & R & F & R & F\\\midrule
+\AblationRows
+\bottomrule\end{tabular}\end{table}
+We removed both \texttt{MIN\_TTL} and \texttt{MAX\_TTL}, refitted preprocessing, retrained and recalibrated under the same fold rules. DNS answer TTL measures a DNS record's lifetime and stays in both views. The fixed forest had 100 trees, balanced class weights and minimum leaf size 10. Table~I pairs each reduced-feature result with its matching full-feature fit. The graph and forest still detect every supported held-out flow. The autoencoder loses recall in both periods. Retraining allows substitution among correlated features. The ablation tests what the remaining representation supports. It leaves attribution of individual predictions in the original checkpoints open.
+
+\section{Source addresses and effective support}
+We hashed each source IPv4 address into one of five groups. For each group and family we trained a full-feature forest on training flows outside the group and family. Benign calibration used sources outside the group. Each original test flow was scored once per family by a forest that excluded its source group. Pooled primary recall averaged \HostRecall\% and FPR \HostFpr\%. The 24 test source addresses included only four, three, four and four sources for the respective held-out families. Each family appeared in three minutes. Destination addresses could recur and a held-out source could appear as a destination. This tests source-role separation within one network.
+
+The capture has no reliable event or campaign identifiers. Resampling minutes with perfect observed recall can yield 100--100\% because every resampled outcome is a success. Repeating fits or folds on the same minutes does not increase the number of observed campaigns.
+
+\section{What transfers across captures?}
+\subsection{Target-trained controls on two V1 exports}
+NF-ToN-IoT and NF-CSE-CIC-IDS2018 share nine modeled fields with the source in their V1 exports. Source forests use 200 trees, balanced weights and minimum leaf size 10. A label-independent 5\% row sample, feature deduplication and source-overlap exclusion precede the target split. IDs divisible by five form a calibration pool. All others form the test. The local control uses IDs divisible by ten from the pool for labeled training and the remaining benign pool rows for its threshold. Its transformer fits only benign target training flows. All entries for each target in Table~II use seed 7 and identical test IDs. Oracle recalibration changes only the threshold, preserving ranking.
+
+\begin{table}[t]
+\caption{V1 transfer. Recall and FPR are percentages. Local fitting uses target labels.}
+\centering\small\begin{tabular}{llrrr}\toprule
+Target & Fit/threshold & Recall & FPR & AP\\\midrule
+\TransferRows
+\bottomrule\end{tabular}\end{table}
+ToN-IoT has 26,951 attacks in 35,643 test flows (75.61\%). CIC-2018 has 6,152 in 163,232 (3.77\%), compared with 12.14\% before sampling and exclusions. Source AP falls below each target's attack prevalence. Local training raises AP to 0.999 and 0.882. Both retained targets therefore contain learnable signal under this row-based split. The control changes the training population and uses target labels. It cannot establish performance on new target campaigns.
+
+Among benign rows, 74.98\% of ToN-IoT and 74.76\% of CIC-2018 destination ports were absent from benign source training, counting flows. Median inbound bytes shifted from 1,684 at source to 60 and 964, respectively. The supplement gives per-feature quartiles and categorical coverage. Their individual contributions to misclassification remain unresolved.
+
+\subsection{Frozen neural checkpoints on a third capture}
+V1 schemas lack the temporal fields needed for the original models. We fixed a separate full-schema test on NF-BoT-IoT-v3~\cite{bot}. Before scoring this capture, we recorded the dataset, source family fold, seed, thresholds, exclusions, sampling rule and metrics in a local protocol. It followed inspection of earlier experiments and has no independent registration. We used the original Exploits-fold seed-7 checkpoints and source transformer without target fitting or adaptation.
+
+We counted \RawRows{} raw flows in the downloaded archive. A SplitMix64 hash of start minute with seed 20261211 selected \SelectedRows{} flows (hash modulo 100 below two). We removed \CrossRemoved{} crossing a minute boundary, \DupRemoved{} exact duplicate records and \OverlapRemoved{} matching a source feature vector. The remaining \ExtRows{} flows formed \ExtWindows{} minute graphs, with \ExtAttacks{} attacks in \AttackWindows{} minutes and \ExtBenign{} benign flows in \BenignWindows{} minutes. Binary attack recall uses BoT-IoT labels without mapping families across datasets.
+
+\begin{table}[t]
+\caption{Full-schema BoT-IoT transfer at fixed source thresholds. TP and FP count flows. Recall and FPR are percentages.}
+\centering\small\begin{tabular}{lrrrrr}\toprule
+Model & TP & FP & Recall & FPR & AP\\\midrule
+\ExternalRows
+\bottomrule\end{tabular}\end{table}
+Attack prevalence is \Prevalence\%, the reference level for AP. For the graph, descriptive 95\% window-bootstrap ranges are \GraphRecallRange\% for recall and \GraphFprRange\% for FPR. For the autoencoder they are \AutoRecallRange\% and \AutoFprRange\%. We resampled whole minutes 1,000 times using the same draws for both models, pooled counts and omitted draws without the relevant class. The ranges describe heterogeneity in one laboratory capture, conditional on a single source fit.
+
+The graph flagged one benign flow and missed all 96,406 attacks. The autoencoder flagged every retained flow, including all 595 benign flows. High AP on this attack-heavy sample can coexist with either extreme at the source cutoff. Excluding 80,537 of 177,538 selected flows because they crossed a minute boundary also changes the evaluated population. Conclusions about longer flows require a different windowing design.
+
+\section{Conclusion}
+One packet TTL split reproduces saturated primary recall, yet the graph and forest recover it after both TTL fields are removed. Source-address separation leaves the forest result intact in a test with little independent attack support. Taken together, the controls indicate what another evaluation should measure: find a simple sufficient rule, retrain without its inputs, count the sources and minutes carrying the result, and carry the actual operating point to another capture. Performance on newly discovered vulnerabilities or across operational sites remains an open question.
+
+\section*{Data and code availability}
+The base code, earlier manuscript, result tables and manifest are in the Git repository at commit \texttt{3950a94}~\cite{repo}. Its manifest covers 79 tracked files and 286 additional artifacts. A companion archive prepared for collaborator review restores those 286 files, including checkpoints, scores and the two V1 archives. Its checksum and replay instructions accompany this draft. Public deposit of the companion archive and follow-up is pending. The follow-up supplies per-flow scores and a verifier for the new tables. UQ supplies the official data and reuse terms~\cite{uq,bot}. The UNSW-V3 record specifies a commercial-use restriction. The base package attributes the Apache-2.0 graph reference implementation. The authors have not declared a project-wide code license.
+
+\section*{Acknowledgments}
+OpenAI Codex assisted with drafting and editing the abstract, introduction, methods, results, conclusion and availability text. It generated follow-up experiment and verification code, ran the analyses, and used the outputs to populate the tables. The authors are responsible for checking the interpretation, attribution and disclosures before submission. A clean-checkout replay on the same computer checks software reproducibility. Independent human replication remains outstanding.
+
+\begin{thebibliography}{9}
+\bibitem{dhooge} L. D'hooge, M. Verkerken, T. Wauters, B. Volckaert, and F. De Turck, \emph{Discovering Non-Metadata Contaminant Features in Intrusion Detection Datasets}, IEEE PST, 2022. \url{https://doi.org/10.1109/PST55820.2022.9851974}
+\bibitem{uq} University of Queensland, \emph{Machine Learning-Based NIDS Datasets}. \url{https://staff.itee.uq.edu.au/marius/NIDS_datasets/}
+\bibitem{luay} M. Luay et al., \emph{Time Matters: Temporal NetFlow Features for ML-Based Network Intrusion Detection}, IEEE Access, 2026. \url{https://doi.org/10.1109/ACCESS.2026.3688204}
+\bibitem{lo} W. W. Lo et al., \emph{E-GraphSAGE: A Graph Neural Network based Intrusion Detection System for IoT}, IEEE/IFIP NOMS, 2022. \url{https://doi.org/10.1109/NOMS54207.2022.9789878}
+\bibitem{bot} University of Queensland, \emph{NF-BoT-IoT-v3}, research data record. \url{https://doi.org/10.48610/73C4EBC}
+\bibitem{repo} V. Suresh and R. Kumaran J, research code and benchmark tables. \url{https://github.com/vki47/zero-day-network-ids/tree/3950a9468312f12e4e7b4daf2f9b3de1f7ee7174}
+\bibitem{transfer} R. Rayamajhi, \emph{Is It Transfer? A Target-Only Control Finds No Consistent Source Benefit in Few-Shot Cross-Dataset Intrusion Detection on NetFlow}, preprint, 2026. \url{https://doi.org/10.20944/preprints202610.1041.v1}
+\end{thebibliography}
+\end{document}

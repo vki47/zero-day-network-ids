@@ -1,0 +1,51 @@
+{
+  "base_commit": "3950a9468312f12e4e7b4daf2f9b3de1f7ee7174",
+  "frozen_manifest_entries_checked": 365,
+  "artifacts_restored": 286,
+  "base_checkpoint_replay": 120,
+  "partition_replays": 480,
+  "historic_metric_rows": [
+    720,
+    632,
+    8
+  ],
+  "clean_checkout_refit_matches": {
+    "host_scores.csv.gz": "82821d046c1ab666b10e76c7edef64e3b48b9d46c4514405c37b1f48de29662d",
+    "NF-CSE-CIC-IDS2018_control_scores.csv.gz": "2e682c6369bd7d9765b4f74447d5b4989c895dbf3f106413445920fd9b7817d9",
+    "NF-ToN-IoT_control_scores.csv.gz": "22fa366dcc84f60b8ca730c5044ba5b71b98068d4dff36ae74e458a70236fadb",
+    "score_verification.json": "43f3910ea0c3204d30f83a00c93eda77548471327e1306de51a70fd5cc57c90a",
+    "source_host_holdout.csv": "c7afaa4d247a1d49330cae9dd08686702bc84d183f5c9760843c737ccfff1629",
+    "ttl_scores.csv.gz": "abc11b71f90f8fef2653e435f7f6eadb15eaea0b3789bb60584945c8b2212147",
+    "v1_distributions.csv": "2b56e952dd44ddbc56e6a6b59169caab58b1f176c3a73e40aff780641935cd4c",
+    "v1_target_controls.csv": "1f62cb1b85a365d9f1eac93d89b952035f6706b1aa0027834ac92ec31d59babf",
+    "v3_external.csv": "a020250a1756858f8daa052cc6f74947c325d021a3d0bee1b6dca8a97e2c4cb6",
+    "v3_provenance.json": "668c84b97b41c500f78db9d52b2c3a80fc2ef97528d5d657e39e44303804c9d4",
+    "v3_scores.csv.gz": "2a8b35aef2d4660e64b2dadc81067e6fd8316fc5cfb403f0f280421de7393797",
+    "without_packet_ttl.csv": "7eda35ab1c22d79fb9d3d2f958e5c8f430fc17d1a6a5b3b36ed5c950abcfcd2d"
+  },
+  "gzip_comparison": "SHA-256 of decompressed contents excludes compression timestamp",
+  "followup_metrics": {
+    "ttl_metric_rows": 32,
+    "source_host_folds": 4,
+    "v1_target_controls": 2,
+    "v3_checkpoint_evaluations": 2,
+    "protocol_sha256": "958c499dffad4f7dbeec157235c2bd7004af523cd1cd58f1d68015143aee6825",
+    "all_passed": true
+  },
+  "packages": {
+    "verification-3950a94.zip": {
+      "bytes": 221762567,
+      "sha256": "7f41d60b584eacd9088f6718216c77d32fbe3e8de858699dcd275b83d9d5206c",
+      "members": 286
+    },
+    "followup-review.zip": {
+      "bytes": 7598185,
+      "sha256": "e1e6f936093847a36180d35cdbb67925ec1940322ea96e5a902d2b13c1b05136",
+      "members": 24
+    }
+  },
+  "handoff_test": "GitHub clone at base commit, Windows Expand-Archive, frozen manifest check and follow-up Scores entry point passed",
+  "environment": "Same computer and installed interpreter. Independent collaborator replication is pending.",
+  "paper_sha256": "a23e81d5df2c3ae74ec016e9101a191c377ebc9bafc56f549dd89328e0c8a614",
+  "pdf_checks": "All three pages rendered with Poppler and visually inspected; extracted word bounds and key figures checked."
+}

@@ -1,0 +1,12 @@
+{
+  "archive_sha256": "cd0d3eab5b2da73a377561492aafae078432e69c7932b6302a9fbd7f51429eca",
+  "official_record": "https://rdm.uq.edu.au/files/db0187cc-1f78-4215-8e34-303364498866",
+  "member": "d509c9db7490cf92_NFV3DATA-A11964_A11964/data/NF-BoT-IoT-v3.csv",
+  "raw_rows": 16933808,
+  "selection": 177538,
+  "cross_minute_removed": 80537,
+  "exact_duplicates_removed": 0,
+  "source_overlaps_removed": 0,
+  "retained": 97001,
+  "protocol_sha256": "958c499dffad4f7dbeec157235c2bd7004af523cd1cd58f1d68015143aee6825"
+}

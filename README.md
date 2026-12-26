@@ -1,34 +1,26 @@
-# Zero-day network IDS research
+# NetFlow benchmark shortcuts and threshold transfer
 
-## Sharing on GitHub
+A single split on minimum packet time-to-live (TTL) caught every held-out attack in four supported families with zero false alarms among 10,543 benign flows. Each family appeared in only three test minutes. After retraining without either packet TTL field, the graph model and random forest still achieved perfect recall on those families.
 
-The Git repository contains code, paper files, configurations, small result tables and verification documentation. Large datasets, checkpoints and per-flow predictions are intentionally excluded by `.gitignore` and remain on the local computer.
+The frozen thresholds failed on a separate BoT-IoT capture. The graph detector missed all 96,406 retained attacks. The autoencoder flagged every flow, including all 595 benign flows. The within-capture results alone cannot establish zero-day detection in a new network.
 
-A fresh clone needs the matching verification artifacts before checkpoint replay or full verification can run. Those artifacts should be distributed as a versioned GitHub Release attachment; that release package has not been published yet. The local-only `Archives/`, `case_study/` and presentation source folders below are also excluded from Git.
+## Read the papers
 
-## Start here
-
-- [Current IEEE paper](Final_Research/paper/Revision_20261208/Revised_IEEE_Paper.pdf)
-- [Revision findings, verification and remaining limitations](Final_Research/docs/REVISION_20261208.md)
-- [Cleanup record](Final_Research/docs/CLEANUP_20261208.md)
-
-## Folder guide
-
-| Folder | Contents |
+| Draft | What it covers |
 | --- | --- |
-| `Final_Research/` | Research code, configurations, datasets, checkpoints, results and papers. Existing research paths are preserved. |
-| `Presentations/Research_20261027/` | Research presentation. |
-| `Presentations/Legacy_Updated/` | Earlier updated presentation. |
-| `Presentations/Sources/` | Retained presentation source scripts and unique input assets. |
-| `Archives/Colab_20261015/` | Historical Colab starter notebook. The old Colab ZIP was already absent when cleanup was executed. |
-| `case_study/` | Separate student-performance case study; its deliverables are preserved. |
+| **[Current NetFlow audit](Final_Research/paper/Followup/NetFlow_Audit.pdf)** · 3 pages | TTL removal, host holdouts, target-trained controls and frozen transfer |
+| [Earlier full study](Final_Research/paper/Revision_20261208/Revised_IEEE_Paper.pdf) · 12 pages | Methods, model comparisons and sensitivity analyses |
 
-## Research files
+[Paper sources and version guide](Final_Research/paper/README.md) · [Research presentation](Presentations/Research_20261027/SRM_Research_Presentation.pptx)
 
-The latest paper and its LaTeX/Markdown sources are in `Final_Research/paper/Revision_20261208/`. Earlier papers remain in their original locations for comparison. The revision's measurements and verification reports are in `Final_Research/results/revision_20261208/`.
+## Check the evidence
 
-Original checkpoints remain in `Final_Research/models/`. Revision benign detectors use one shared checkpoint per detector and seed, with their family-specific scores retained separately. No distinct fitted model or experimental score file was discarded.
+- Read the [frozen protocol](Final_Research/configs/followup_protocol.md) and [aggregate results](Final_Research/results/followup/).
+- Inspect the [score checks](Final_Research/results/followup/score_verification.json) and [same-machine replay record](Final_Research/qa/followup_replay.json). Independent replication remains pending.
+- Follow the [reproduction guide](Final_Research/docs/FOLLOWUP_REPLAY.md) for archive requirements and the raw-data workflow.
 
-Official dataset ZIPs are retained. The expanded UNSW CSV was removed after proving it matches the ZIP member byte-for-byte. Full audits automatically restore it when required; replay and most verification use the retained processed data. To extract it manually, run `./run_python.ps1 src/fetch_dataset.py` from `Final_Research/`.
+The repository includes the follow-up code, manuscript and tables. The two local review archives contain per-flow scores and historical artifacts needed for exact replay. They are excluded from Git. The availability statement in the frozen manuscript predates this repository update.
 
-Use `Final_Research/reproduce_revision.ps1` for the current revision and `Final_Research/reproduce.ps1` for the original experiment. The older package manifests describe historical snapshots. The current revision manifest is `Final_Research/paper/Revision_20261208/Revision_Manifest.json`.
+## Earlier work
+
+The [revision notes](Final_Research/docs/REVISION_20261208.md) and [cleanup record](Final_Research/docs/CLEANUP_20261208.md) describe the earlier snapshot. Historical paths remain intact for scripts and manifests.
