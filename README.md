@@ -1,6 +1,6 @@
 # Detecting Unseen Network Intrusions Across Time and Networks
 
-**Vignesh Suresh and Rithish Kumaran J** · Research manuscript · [v2.0.0](Final_Research/VERSION2.md)
+**[Vignesh Suresh (@vki47)](https://github.com/vki47)** and **[Rithish Kumaran J (@rk47bg-svg)](https://github.com/rk47bg-svg)** · Research manuscript · [v2.0.0](Final_Research/VERSION2.md)
 
 [Read the paper](Final_Research/paper/Study/Manuscript.pdf) · [Plain-language guide](Final_Research/paper/Study/Defense_Guide.md) · [Verify the evidence](Final_Research/VERSION2.md) · [LaTeX source](Final_Research/paper/Study/Manuscript.tex)
 
