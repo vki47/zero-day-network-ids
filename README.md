@@ -2,16 +2,16 @@
 
 **[Vignesh Suresh (@vki47)](https://github.com/vki47)** and **[Rithish Kumaran J (@rk47bg-svg)](https://github.com/rk47bg-svg)** · Research manuscript · [v2.0.0](Final_Research/VERSION2.md)
 
-[Read the paper](Final_Research/paper/Study/Manuscript.pdf) · [Plain-language guide](Final_Research/paper/Study/Defense_Guide.md) · [Verify the evidence](Final_Research/VERSION2.md) · [LaTeX source](Final_Research/paper/Study/Manuscript.tex)
+[Read the preprint PDF](https://github.com/vki47/zero-day-network-ids-preprint/blob/main/Detecting_Unseen_Network_Intrusions_Preprint.pdf) · [Preprint source](preprint/main.tex) · [Plain-language guide](Final_Research/paper/Study/Defense_Guide.md) · [Verify the evidence](Final_Research/VERSION2.md)
 
 Can a detector recognize attack families it never saw in training? Can it reuse its alarm threshold on another network? We compare three detectors using University of Queensland NetFlow V3 data. A held-out category is a proxy for an unfamiliar attack. These tests do not establish discovery of unknown vulnerabilities.
-Research Status
+## Research status
 
-This manuscript is intended for public release as an arXiv preprint, making its research findings, methodology, and supporting evidence accessible to the research community.
+The manuscript is prepared for arXiv submission. No arXiv identifier has been assigned yet.
 
-* Publication status: Preprint preparation; not peer-reviewed.
+* Publication status: Preprint prepared for submission. It has not been peer reviewed.
 * Version: 2.0.0
-* Reproducibility: Verification code and aggregate evidence are publicly available.
+* Reproducibility: Verification code and aggregate evidence are available in this repository.
 * Independent validation: External replication is still pending.
 
 The authors welcome technical feedback, methodological suggestions, and independent attempts to reproduce the reported results. Future revisions and corrections will be reflected in subsequent versions of this repository.
