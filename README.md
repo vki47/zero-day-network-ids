@@ -1,8 +1,10 @@
 # Detecting Unseen Network Intrusions Across Time and Networks
 
-**[Vignesh Suresh (@vki47)](https://github.com/vki47)** and **[Rithish Kumaran J (@rk47bg-svg)](https://github.com/rk47bg-svg)** · Research manuscript · [v2.0.0](Final_Research/VERSION2.md)
+[![Software license: MIT](https://img.shields.io/badge/Software%20license-MIT-yellow.svg)](LICENSE)
 
-[Read the preprint PDF](https://github.com/vki47/zero-day-network-ids-preprint/blob/main/Detecting_Unseen_Network_Intrusions_Preprint.pdf) · [Preprint source](preprint/main.tex) · [Plain-language guide](Final_Research/paper/Study/Defense_Guide.md) · [Verify the evidence](Final_Research/VERSION2.md)
+**[Vignesh Suresh (@vki47)](https://github.com/vki47)** and **[Rithish Kumaran J (@rk47bg-svg)](https://github.com/rk47bg-svg)** � Research manuscript � [v2.0.0](Final_Research/VERSION2.md)
+
+[Read the preprint PDF](preprint/Detecting_Unseen_Network_Intrusions_Preprint.pdf) � [Preprint source](preprint/main.tex) � [Plain-language guide](Final_Research/paper/Study/Defense_Guide.md) � [Verify the evidence](Final_Research/VERSION2.md)
 
 Can a detector recognize attack families it never saw in training? Can it reuse its alarm threshold on another network? We compare three detectors using University of Queensland NetFlow V3 data. A held-out category is a proxy for an unfamiliar attack. These tests do not establish discovery of unknown vulnerabilities.
 ## Research status
@@ -11,8 +13,9 @@ The manuscript is prepared for arXiv submission. No arXiv identifier has been as
 
 * Publication status: Preprint prepared for submission. It has not been peer reviewed.
 * Version: 2.0.0
-* Reproducibility: Verification code and aggregate evidence are available in this repository.
+* Reproducibility: The manuscript, verification code and aggregate evidence are maintained in this repository. A curated research archive is being prepared for public deposit.
 * Independent validation: External replication is still pending.
+* Archive identifiers: Paper and verification-package DOIs have not yet been assigned. Exact release and DOI links will be added after deposit.
 
 The authors welcome technical feedback, methodological suggestions, and independent attempts to reproduce the reported results. Future revisions and corrections will be reflected in subsequent versions of this repository.
 ## Results from a later UNSW recording
@@ -43,3 +46,11 @@ python -B verify_v2.py
 The archive contains aggregate evidence, code and supporting studies. Raw traffic, per-flow predictions and model binaries are excluded. Independent replication remains pending. The [UQ catalog](https://staff.itee.uq.edu.au/marius/NIDS_datasets/) gives dataset access and terms.
 
 This edition reuses the frozen v1.2.0 experiments. See [earlier versions](Final_Research/paper/README.md), [analysis plan](Final_Research/configs/extension_plan.md) and [full replay instructions](Final_Research/TRANSFER.md). No journal has been selected or submission made.
+
+## Cite and reuse
+
+If you use the research, cite the authors, manuscript title and precise research version. See [CITATION.cff](CITATION.cff) for machine-readable citation metadata and [CHANGELOG.md](CHANGELOG.md) for version history. No DOI is asserted before one has been registered.
+
+This is a mixed-license project: the authors have approved [MIT](LICENSE) for their original software and [CC BY 4.0](LICENSE-PAPER.md) for their original manuscript and research documentation. Third-party material and data-derived evidence are subject to their applicable rights. See [license scope](LICENSING.md), [data rights](DATA_LICENSE.md) and [third-party notices](THIRD_PARTY_NOTICES.md). Confirm any remaining third-party and data permissions before the new public release.
+
+See the [publication checklist](PUBLICATION_CHECKLIST.md) for remaining release-readiness and archival steps.

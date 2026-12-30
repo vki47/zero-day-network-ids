@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this research software or its results, please cite the exact version and accompanying preprint."
+type: software
+title: "Detecting Unseen Network Intrusions Across Time and Networks: Research Software and Reproducibility Package"
+authors:
+  - given-names: Vignesh
+    family-names: Suresh
+  - given-names: Rithish
+    family-names: "Kumaran J"
+version: "2.0.0"
+date-released: 2026-12-26
+repository-code: "https://github.com/vki47/zero-day-network-ids"
+url: "https://github.com/vki47/zero-day-network-ids/releases/tag/v2.0.0"
+license: MIT
+keywords:
+  - network intrusion detection
+  - NetFlow
+  - E-GraphSAGE
+  - autoencoder
+  - Isolation Forest
+  - threshold calibration
+  - reproducibility
+preferred-citation:
+  type: unpublished
+  title: "Detecting Unseen Network Intrusions Across Time and Networks"
+  authors:
+    - given-names: Vignesh
+      family-names: Suresh
+    - given-names: Rithish
+      family-names: "Kumaran J"
+  year: 2026
+  url: "https://github.com/vki47/zero-day-network-ids/blob/main/preprint/Detecting_Unseen_Network_Intrusions_Preprint.pdf"
+  notes: "Preprint, not peer reviewed. DOI and archival link will be added when assigned."
