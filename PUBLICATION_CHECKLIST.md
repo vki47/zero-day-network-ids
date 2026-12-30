@@ -23,7 +23,7 @@
 - [ ] Verify the rebuilt PDF, then synchronize any separate preprint repository and arXiv preparation package with the final manuscript.
 - [ ] Approve the final archive after checking data rights. The prepared candidate includes the upstream Apache-2.0 license for attribution; its frozen evidence is intact and the original v2.0.0 ZIP remains unchanged. Do not simply relabel it as fully MIT.
 - [ ] Create a new packaging/documentation release (proposed v2.0.1, not a new experiment), rather than moving an existing tag.
-- [ ] Create the public preprint record and supporting archive record; cross-link the actual DOIs in the paper, README and citation metadata once assigned.
+- [x] Publish the preprint and verification package together in one [Zenodo record](https://zenodo.org/records/25791171), DOI `10.5281/zenodo.25791171`, on 2026-12-30. Both files, both licenses, and file checksums were verified against the local release files; the published manuscript and archive remain unchanged. Add the DOI to README and citation metadata.
 
 ## Proposed data-availability replacement
 
